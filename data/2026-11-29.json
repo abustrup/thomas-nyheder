@@ -1,0 +1,688 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-11-29",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T05:19:35Z",
+  "readingMinutes": 10,
+  "title": "Thomas' Nyheder",
+  "dek": "Søndag: DSB henter ny økonomichef efter hård kritik, EU strammer på hybridbiler og kompositter, en dansk pensionsdirektør får europæisk klimapost, og Mikkel Kessler vinder sit comeback.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-dsb-addis-20261129",
+      "eventKey": "dsb-oekonomidirektoer-maria-addis",
+      "materialFacts": [
+        "Statsrevisorerne rettede for under to måneder siden skarp kritik af DSB's styring af indkøbet af IC5-tog",
+        "Maria Addis kommer fra ti år hos PwC og tiltræder 1. januar 2027",
+        "Hun afløser Pernille Damm Nielsen",
+        "DSB's resultat før skat er mere end halveret, og IC5-forsinkelserne har kostet milliarder"
+      ],
+      "section": "Erhverv",
+      "headline": "Efter skarp kritik fra Statsrevisorerne får DSB ny økonomidirektør",
+      "primarySourceUrl": "https://www.altinget.dk/jobskifte/efter-skarp-kritik-fra-statsrevisorerne-faar-dsb-ny-oekonomidirektoer",
+      "subheadline": "Maria Addis kommer fra ti år hos PwC og tiltræder 1. januar 2027, mens DSB's bundlinje er mere end halveret af forsinkelserne på IC5-togene.",
+      "body": [
+        "Mindre end to måneder efter Statsrevisorernes skarpe kritik af DSB's styring af indkøbet af nye IC5-tog har selskabet fundet sin kommende økonomidirektør. Maria Addis, der har ti års erfaring fra PwC, tiltræder 1. januar 2027 og afløser Pernille Damm Nielsen.",
+        "Rigsrevisionens beretning fra oktober pegede på svagheder i DSB's styring af det forsinkede togkøb. Selskabets resultat før skat er mere end halveret, og IC5-forsinkelserne har ifølge Altinget kostet milliarder i ekstra udgifter og mistede besparelser."
+      ],
+      "whyItMatters": "For en statsejet infrastrukturvirksomhed under skarpt tilsyn er valget af ny økonomichef et signal om, hvordan DSB vil håndtere både kritikken og de fortsatte økonomiske konsekvenser af IC5-forsinkelserne. Rekrutteringen fra PwC peger på et ønske om stærkere økonomisk styring frem for en intern forfremmelse.",
+      "analysis": "Det er et eksempel på, hvordan statslige selskaber under politisk pres henter ledelseskompetencer udefra - og en påmindelse om, at svag governance i store indkøb koster både penge og toppersoner, uanset ejerform.",
+      "counterpoint": "En ny økonomidirektør er ingen garanti for bedre styring, hvis de grundlæggende forsinkelser på togleverancen fortsætter uafhængigt af DSB's interne organisation.",
+      "topics": [
+        "who-is-moving",
+        "erhverv",
+        "offentlig-virksomhed"
+      ],
+      "entities": [
+        "Maria Addis",
+        "Pernille Damm Nielsen",
+        "DSB",
+        "Statsrevisorerne",
+        "PwC"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 85,
+        "novelty": 75,
+        "sourceQuality": 80,
+        "personalRelevance": 90,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Maria Addis tiltræder som økonomidirektør i DSB 1. januar 2027 og afløser Pernille Damm Nielsen",
+          "sourceUrls": [
+            "https://www.altinget.dk/jobskifte/efter-skarp-kritik-fra-statsrevisorerne-faar-dsb-ny-oekonomidirektoer"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Statsrevisorerne rettede for under to måneder siden skarp kritik af DSB's styring af togindkøbet",
+          "sourceUrls": [
+            "https://www.altinget.dk/jobskifte/efter-skarp-kritik-fra-statsrevisorerne-faar-dsb-ny-oekonomidirektoer"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Efter skarp kritik fra Statsrevisorerne får DSB ny økonomidirektør",
+          "publisher": "Altinget",
+          "url": "https://www.altinget.dk/jobskifte/efter-skarp-kritik-fra-statsrevisorerne-faar-dsb-ny-oekonomidirektoer",
+          "publishedAt": "2026-11-28T08:05:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-eu-hybrid-quota-20261129",
+      "eventKey": "eu-hybrid-vehicle-import-quota-safeguard",
+      "materialFacts": [
+        "Kommissionen indfører foreløbige importkvoter for visse hybridbiler fra 1. december 2026",
+        "En undersøgelse viser, at importen af hybridbiler til EU er steget markant siden 2023"
+      ],
+      "section": "EU og handel",
+      "headline": "Commission imposes provisional import quotas on hybrid passenger vehicles",
+      "primarySourceUrl": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2564",
+      "subheadline": "EU indfører fra 1. december midlertidige importkvoter på hybridbiler efter en kraftig stigning i importen siden 2023.",
+      "body": [
+        "Europa-Kommissionen har offentliggjort foreløbige sikkerhedsforanstaltninger i form af importkvoter for visse hybridbiler. De skal beskytte EU's industri mod en kraftig, nylig stigning i importen, og de træder i kraft 1. december.",
+        "Beslutningen følger en undersøgelse, der viser, at importen af hybridbiler til EU er steget markant siden 2023. Kvoterne sættes efter landenes 2025-importniveau plus lidt over 15 procent, og foranstaltningen udmønter en aftale fra EU-Kinas handelskonsultationer om at dæmpe Kinas hybrideksport til EU."
+      ],
+      "whyItMatters": "Sagen viser, at EU bruger håndgribelige handelsbeskyttelsesinstrumenter - kvoter, ikke kun told - direkte rettet mod Kina. Det er den slags sag, BusinessEurope's amerikanske netværk ville følge tæt.",
+      "analysis": "Sagen understreger, at bilindustrien fortsat er politisk følsom i EU's Kina-politik, og at kvoter nu bruges som et forhandlet kompromis frem for ensidig told.",
+      "topics": [
+        "eu-handel",
+        "tariffs",
+        "automotive",
+        "eu-kina-handel"
+      ],
+      "entities": [
+        "Europa-Kommissionen",
+        "EU",
+        "Kina"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 82,
+        "novelty": 70,
+        "sourceQuality": 90,
+        "personalRelevance": 88,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Kommissionen indfører foreløbige importkvoter for visse hybridbiler fra 1. december 2026",
+          "sourceUrls": [
+            "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2564"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Importen af hybridbiler til EU er steget markant siden 2023, ifølge Kommissionens undersøgelse",
+          "sourceUrls": [
+            "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2564"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Foranstaltningen udmønter en forståelse fra EU-Kinas handelskonsultationer om at dæmpe Kinas eksport af hybridbiler til EU",
+          "sourceUrls": [
+            "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2564"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Commission imposes provisional import quotas on hybrid passenger vehicles",
+          "publisher": "European Commission",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2564",
+          "publishedAt": "2026-11-24T12:00:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-pka-johnsen-20261129",
+      "eventKey": "pka-johnsen-iigcc-formand",
+      "materialFacts": [
+        "Jon Johnsen, direktør i PKA siden 2020, bliver formand for IIGCC",
+        "IIGCC repræsenterer over 20 lande og 400 institutionelle investorer",
+        "Johnsen sidder også i bestyrelsen for GFANZ"
+      ],
+      "section": "Erhverv",
+      "headline": "Pensionskassetopchef skal stå i spidsen for stor europæisk klimaorganisation",
+      "primarySourceUrl": "https://www.altinget.dk/erhverv/artikel/pensionskassetopchef-skal-staa-i-spidsen-for-stor-europaeisk-klimaorganisation",
+      "subheadline": "Jon Johnsen, direktør i PKA siden 2020, bliver formand for IIGCC, der repræsenterer over 400 institutionelle investorer i mere end 20 lande.",
+      "body": [
+        "Jon Johnsen, direktør i pensionskassen PKA siden 2020, bliver formand for Institutional Investors Group on Climate Change (IIGCC), som repræsenterer over 20 lande og 400 institutionelle investorer.",
+        "Johnsen sidder i forvejen i bestyrelsen for klimaalliancen GFANZ. Om hvervet siger han: 'Verden har ændret sig markant på få år... Det handler også om vores sikkerhed, økonomi og konkurrenceevne.'"
+      ],
+      "whyItMatters": "En dansk pensionsdirektør i spidsen for Europas største investorklimaorganisation giver dansk kapital en stemme i klimadagsordenen - på et tidspunkt hvor flere amerikanske investorer trækker sig fra tilsvarende alliancer.",
+      "analysis": "Udnævnelsen viser, at dansk pensionskapital fortsat spiller en stor rolle i europæisk klimafinansiering, og at investormiljøet søger ledere, der taler om klima og konkurrenceevne i samme sætning.",
+      "image": {
+        "url": "https://legacy.altinget.dk/images/a10bbd36-cbad-48df-9410-950fe839a574.jpg",
+        "credit": "Kilde: Altinget",
+        "alt": "Jon Johnsen, administrerende direktør i PKA siden 2020, på et pressefoto anvendt af Altinget.",
+        "sourceUrl": "https://www.altinget.dk/erhverv/artikel/pensionskassetopchef-skal-staa-i-spidsen-for-stor-europaeisk-klimaorganisation"
+      },
+      "topics": [
+        "who-is-moving",
+        "eu-klimapolitik",
+        "finans"
+      ],
+      "entities": [
+        "Jon Johnsen",
+        "PKA",
+        "IIGCC",
+        "GFANZ"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 65,
+        "novelty": 70,
+        "sourceQuality": 80,
+        "personalRelevance": 72,
+        "contrast": 48
+      },
+      "claims": [
+        {
+          "text": "Jon Johnsen bliver formand for IIGCC, der repræsenterer over 20 lande og 400 institutionelle investorer",
+          "sourceUrls": [
+            "https://www.altinget.dk/erhverv/artikel/pensionskassetopchef-skal-staa-i-spidsen-for-stor-europaeisk-klimaorganisation"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pensionskassetopchef skal stå i spidsen for stor europæisk klimaorganisation",
+          "publisher": "Altinget",
+          "url": "https://www.altinget.dk/erhverv/artikel/pensionskassetopchef-skal-staa-i-spidsen-for-stor-europaeisk-klimaorganisation",
+          "publishedAt": "2026-11-25T10:45:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-eu-core-tax-20261129",
+      "eventKey": "eu-dropper-core-selskabsskat",
+      "materialFacts": [
+        "CORE-skatten er droppet fra EU's budgetforhandlinger for 2028-2034",
+        "Finansministeriet vurderede, at skatten ville koste dansk erhvervsliv ca. 1,5 mia. kr. om året",
+        "Rådspræsident António Costa har fjernet skatten fra den seneste ramme"
+      ],
+      "section": "EU og handel",
+      "headline": "EU dropper omstridt selskabsskat",
+      "primarySourceUrl": "https://www.altinget.dk/erhverv/artikel/eu-dropper-omstridt-selskabsskat",
+      "subheadline": "Den planlagte CORE-skat, som ville have kostet dansk erhvervsliv 1,5 mia. kr. årligt, er fjernet fra EU's budgetforhandlinger - men en ny teknologiskat bekymrer nu erhvervslivet.",
+      "body": [
+        "Den omstridte CORE-skat, som skulle ramme europæiske virksomheder med en omsætning over 100 mio. euro, er droppet fra EU's budgetforhandlinger for 2028-2034. Rådspræsident António Costa har fjernet skatten fra den seneste forhandlingsramme.",
+        "Det danske Finansministerium vurderede, at skatten ville have kostet dansk erhvervsliv omkring 1,5 mia. kr. om året. Erhvervslivet glæder sig over afgørelsen, men bekymrer sig nu for en ny teknologiskat, der omtales som mulig efterfølger."
+      ],
+      "whyItMatters": "For dansk erhvervsliv er fjernelsen en lettelse på bundlinjen, men sagen viser, at EU's søgen efter nye indtægtskilder til budgettet ikke er slut - den flytter sig til et nyt forslag.",
+      "analysis": "Mønsteret er velkendt fra Bruxelles: et skatteforslag mødes med modstand, skrottes og erstattes af et nyt forsøg under andet navn. For virksomheder er usikkerheden om EU's budgetfinansiering i sig selv en omkostning.",
+      "image": {
+        "url": "https://legacy.altinget.dk/images/article/307766/163572.jpg",
+        "credit": "Kilde: Altinget",
+        "alt": "Arkivfoto: Rådspræsident António Costa, hvis råd har fjernet CORE-skatten fra budgetforhandlingerne, fotograferet ved EU-UK-topmødet i Bruxelles i november 2026.",
+        "sourceUrl": "https://www.altinget.dk/erhverv/artikel/eu-dropper-omstridt-selskabsskat"
+      },
+      "topics": [
+        "eu-regulering",
+        "erhverv",
+        "konkurrenceevne"
+      ],
+      "entities": [
+        "António Costa",
+        "EU-Rådet",
+        "Finansministeriet"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 70,
+        "novelty": 55,
+        "sourceQuality": 80,
+        "personalRelevance": 75,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "CORE-skatten er droppet fra EU's budgetforhandlinger for 2028-2034",
+          "sourceUrls": [
+            "https://www.altinget.dk/erhverv/artikel/eu-dropper-omstridt-selskabsskat"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Finansministeriet vurderede, at skatten ville koste dansk erhvervsliv ca. 1,5 mia. kr. om året",
+          "sourceUrls": [
+            "https://www.altinget.dk/erhverv/artikel/eu-dropper-omstridt-selskabsskat"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "EU dropper omstridt selskabsskat",
+          "publisher": "Altinget",
+          "url": "https://www.altinget.dk/erhverv/artikel/eu-dropper-omstridt-selskabsskat",
+          "publishedAt": "2026-11-23T12:30:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-kessler-comeback-20261129",
+      "eventKey": "mikkel-kessler-comeback-2026",
+      "materialFacts": [
+        "Mikkel Kessler vandt alle otte omgange i sit comeback efter 13 års fravær",
+        "Han slog amerikanske Bernard Joseph sent lørdag aften i Brøndby Hallen",
+        "Alle tre dommere var enige om, at Kessler vandt samtlige otte runder"
+      ],
+      "section": "Danmark",
+      "headline": "Kessler føler sig 'meget, meget tæt på' sit gamle jeg",
+      "primarySourceUrl": "https://www.dr.dk/sporten/boksning/mikkel-kessler-goer-comeback-i-bokseringen-efter-13-aar",
+      "subheadline": "Mikkel Kessler vandt alle otte omgange, da han efter 13 års pause vendte tilbage til bokseringen lørdag aften i Brøndby Hallen.",
+      "body": [
+        "Mikkel Kessler vandt samtlige otte omgange i sit comeback i bokseringen efter 13 års fravær. Han slog den amerikanske modstander Bernard Joseph sent lørdag aften i Brøndby Hallen.",
+        "Sejren kom i hus på point, hvor alle tre dommere var enige om, at Kessler vandt samtlige otte runder. Bagefter sagde han, at han føler sig 'meget, meget tæt på' sit gamle jeg."
+      ],
+      "whyItMatters": "Et 13 år langt comeback fra en af dansk boksnings mest kendte skikkelser er en historie, der rækker langt ud over boksningens kernepublikum, og den siger noget om, hvor stor appetit der stadig er på Kesslers navn i Danmark.",
+      "analysis": "Hvorvidt comebacket fortsætter afhænger af, om Kessler kan finde modstandere på et højere niveau end lørdagens - men en enstemmig sejr i alle otte omgange er den bedst tænkelige start.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/kerbhra0/20261129-003152-l_crop001.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Mikkel Kessler jubler over sejren foran publikum i Brøndby Hallen efter sit comeback i bokseringen.",
+        "sourceUrl": "https://www.dr.dk/sporten/boksning/mikkel-kessler-goer-comeback-i-bokseringen-efter-13-aar"
+      },
+      "topics": [
+        "boksning",
+        "sport",
+        "danske-sportsfolk"
+      ],
+      "entities": [
+        "Mikkel Kessler",
+        "Bernard Joseph",
+        "Brøndby Hallen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 20,
+        "novelty": 85,
+        "sourceQuality": 85,
+        "personalRelevance": 25,
+        "contrast": 95
+      },
+      "claims": [
+        {
+          "text": "Mikkel Kessler vandt alle otte omgange mod Bernard Joseph i sit comeback efter 13 års pause",
+          "sourceUrls": [
+            "https://www.dr.dk/sporten/boksning/mikkel-kessler-goer-comeback-i-bokseringen-efter-13-aar"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kessler føler sig 'meget, meget tæt på' sit gamle jeg",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/sporten/boksning/mikkel-kessler-goer-comeback-i-bokseringen-efter-13-aar",
+          "publishedAt": "2026-11-29T00:02:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-manutd-brentford-20261129",
+      "eventKey": "manchester-united-brentford-4-0",
+      "materialFacts": [
+        "Manchester United tabte 4-0 på hjemmebane til Brentford",
+        "Ifølge Opta er det første gang siden 1963, at United taber to kampe i træk med mindst fire mål",
+        "United ligger nummer 19 i Premier League med en måldifference på -13",
+        "Klubben har ikke vundet en liga-kamp siden 30. august"
+      ],
+      "section": "Sport",
+      "headline": "Engelske medier slagter United efter ny ydmygelse",
+      "primarySourceUrl": "https://sport.tv2.dk/fodbold/2026-11-28-engelske-medier-slagter-united-efter-ny-ydmygelse",
+      "subheadline": "Manchester United tabte 4-0 hjemme til Brentford og satte ifølge Opta en række uheldige rekorder, der strækker sig tilbage til 1963.",
+      "body": [
+        "Manchester United tabte 4-0 på hjemmebane til Brentford lørdag. Klubben ligger nu nummer 19 i Premier League med en måldifference på minus 13 og har ikke vundet en ligakamp siden 30. august.",
+        "Ifølge statistikmediet Opta er det første gang siden 1963, at Manchester United taber to kampe i træk med mindst fire mål. Nederlaget fik engelske medier til hårdt at kritisere klubben."
+      ],
+      "whyItMatters": "For en læser, der følger Manchester United tæt, er nederlaget endnu et bevis på, at klubbens krise ikke er et enkeltstående udsving, men et problem, der nu sammenlignes med nogle af klubbens historisk set dårligste perioder.",
+      "analysis": "Rekorder, der refererer tilbage til 1963, understreger, hvor usædvanligt dårligt United præsterer i øjeblikket - og lægger pres på klubbens ledelse for at handle, før flere kampe går tabt.",
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/4/8/b/48bafcfd-babe-45f8-b621-e820c2d9e10f?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCw4OCwyOTEwLDE2Mzk&s=9c68be50486d166bef2664f8af3da252",
+        "credit": "Kilde: TV 2",
+        "alt": "Nedslåede Manchester United-spillere efter 4-0-nederlaget til Brentford på Old Trafford.",
+        "sourceUrl": "https://sport.tv2.dk/fodbold/2026-11-28-engelske-medier-slagter-united-efter-ny-ydmygelse"
+      },
+      "topics": [
+        "fodbold",
+        "sport",
+        "manchester-united"
+      ],
+      "entities": [
+        "Manchester United",
+        "Brentford",
+        "Bruno Fernandes"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 15,
+        "novelty": 60,
+        "sourceQuality": 80,
+        "personalRelevance": 80,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Manchester United tabte 4-0 hjemme til Brentford, og det er ifølge Opta første gang siden 1963 klubben taber to kampe i træk med mindst fire mål",
+          "sourceUrls": [
+            "https://sport.tv2.dk/fodbold/2026-11-28-engelske-medier-slagter-united-efter-ny-ydmygelse"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Engelske medier slagter United efter ny ydmygelse",
+          "publisher": "TV 2",
+          "url": "https://sport.tv2.dk/fodbold/2026-11-28-engelske-medier-slagter-united-efter-ny-ydmygelse",
+          "publishedAt": "2026-11-28T18:26:55Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-tobias-anker-20261129",
+      "eventKey": "tobias-anker-sirius-svensk-mesterskab",
+      "materialFacts": [
+        "Tobias Anker (25, Herning) skiftede i januar 2025 fra AGF til IK Sirius",
+        "Sirius kan vinde sit første svenske mesterskab i 119 år",
+        "Klubben har siden 2020-21 satset på dataanalyse til at finde talenter"
+      ],
+      "section": "Sport",
+      "headline": "Fra kulkælderen til kultfigur: Tobias har fået svensk mirakelklub til at drømme om guld",
+      "primarySourceUrl": "https://www.dr.dk/sporten/fodbold/fra-kulkaelderen-til-kultfigur-tobias-har-faaet-svensk-mirakelklub-til-droemme-om-guld",
+      "subheadline": "Tobias Anker fra Herning kan hjælpe IK Sirius til klubbens første svenske mesterskab i 119 år, hvis sidste runde går klubbens vej.",
+      "body": [
+        "Tobias Anker, 25 år fra Herning, skiftede i januar 2025 fra AGF til den svenske klub IK Sirius. Klubben kan vinde sit første svenske mesterskab i 119 år, hvis de vinder sæsonens sidste runde, og Hammarby samtidig taber point.",
+        "Sirius har siden 2020-21 satset på dataanalyse til at finde talenter som Anker, og hans udvikling i klubben fremhæves som et eksempel på, at strategien virker."
+      ],
+      "whyItMatters": "En dansker i centrum af en svensk klubs jagt på sit første mesterskab i over et århundrede er præcis den slags historie om danske sportsfolk i udlandet, der fortjener plads, selvom Allsvenskan normalt ikke følges tæt herhjemme.",
+      "analysis": "Hvis Sirius vinder, bliver det en af sæsonens største overraskelser i svensk fodbold, og Ankers rolle vil blive et af de tydeligste eksempler på en dansk spiller, der for alvor slår igennem uden for de store ligaer.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/zhalzxm5/20261122-160226-5_crop001.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Tobias Anker jubler i sne og regn i IK Sirius' trøje.",
+        "sourceUrl": "https://www.dr.dk/sporten/fodbold/fra-kulkaelderen-til-kultfigur-tobias-har-faaet-svensk-mirakelklub-til-droemme-om-guld"
+      },
+      "topics": [
+        "fodbold",
+        "sport",
+        "danske-sportsfolk"
+      ],
+      "entities": [
+        "Tobias Anker",
+        "IK Sirius"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 25,
+        "decisionValue": 5,
+        "novelty": 60,
+        "sourceQuality": 75,
+        "personalRelevance": 20,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Tobias Anker kan hjælpe IK Sirius til klubbens første svenske mesterskab i 119 år",
+          "sourceUrls": [
+            "https://www.dr.dk/sporten/fodbold/fra-kulkaelderen-til-kultfigur-tobias-har-faaet-svensk-mirakelklub-til-droemme-om-guld"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fra kulkælderen til kultfigur: Tobias har fået svensk mirakelklub til at drømme om guld",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/sporten/fodbold/fra-kulkaelderen-til-kultfigur-tobias-har-faaet-svensk-mirakelklub-til-droemme-om-guld",
+          "publishedAt": "2026-11-28T12:05:00Z",
+          "kind": "reporting"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "EU launches Supply Chain Early Warning Network with Trans-Pacific bloc",
+      "headline": "EU launches Supply Chain Early Warning Network with Trans-Pacific bloc",
+      "summary": "EU og CPTPP-landene lancerer et tidlig-varslingsnetværk for forsyningskæder, med første møde tidligt i 2027.",
+      "url": "https://policy.trade.ec.europa.eu/news/eu-launches-supply-chain-early-warning-network-trans-pacific-bloc-2026-11-26_en",
+      "publisher": "Europa-Kommissionen",
+      "section": "eu-handel",
+      "publishedAt": "2026-11-26T12:00:00Z"
+    },
+    {
+      "text": "Store virksomheder dominerer dansk eksport",
+      "headline": "Store virksomheder dominerer dansk eksport",
+      "summary": "Virksomheder med 250 eller flere ansatte eksporterede varer for 496 mia. kr. i 2025, en stigning på 79 mia. kr. siden 2023, og tegner sig for lidt over halvdelen af Danmarks vareeksport.",
+      "url": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=58439",
+      "publisher": "Danmarks Statistik",
+      "section": "oekonomi",
+      "publishedAt": "2026-11-09T07:00:00Z"
+    },
+    {
+      "text": "Hun tog det 'forbudte skifte'. Men DA og FH er ikke i krig, siger Mina Bernardini",
+      "headline": "Hun tog det 'forbudte skifte'. Men DA og FH er ikke i krig, siger Mina Bernardini",
+      "summary": "Mina Bernardini skifter fra forhandlingschef i FH til direktør i DA - en krydsning af en traditionelt lukket grænse mellem arbejdsmarkedets parter.",
+      "url": "https://www.altinget.dk/arbejdsmarked/artikel/hun-tog-det-forbudte-skifte-men-da-og-fh-er-ikke-i-en-krigsrelation-siger-mina-bernardini",
+      "publisher": "Altinget",
+      "section": "arbejdsmarked",
+      "publishedAt": "2026-11-18T01:00:00Z"
+    },
+    {
+      "text": "Lars Løkke i Indien: Vil have mere indisk arbejdskraft til Danmark",
+      "headline": "Lars Løkke i Indien: Vil have mere indisk arbejdskraft til Danmark",
+      "summary": "Udenrigsminister Lars Løkke Rasmussen er i Indien og ønsker at tiltrække mere indisk arbejdskraft til Danmark.",
+      "url": "https://www.dr.dk/nyheder/udland/lars-loekke-i-indien-vil-have-mere-indisk-arbejdskraft-til-danmark",
+      "publisher": "DR",
+      "section": "udland",
+      "publishedAt": "2026-11-28T18:02:00Z"
+    },
+    {
+      "text": "Firmacykler med skatterabat på finansloven",
+      "headline": "Firmacykler med skatterabat på finansloven",
+      "summary": "De første 10.000 kr. af en firmacykels værdi bliver skattefri fra 1. januar 2028, en del af Alternativets første sejr i finanslovsforhandlingerne.",
+      "url": "https://nyheder.tv2.dk/politik/2026-11-28-firmacykler-med-skatterabat-paa-finansloven",
+      "publisher": "TV 2",
+      "section": "politik",
+      "publishedAt": "2026-11-28T14:07:17Z"
+    },
+    {
+      "text": "3,2 millioner husstande får kriseråd direkte i postkassen",
+      "headline": "3,2 millioner husstande får kriseråd direkte i postkassen",
+      "summary": "Inden nytår bliver 3,2 mio. eksemplarer af en opdateret beredskabspjece sendt til danske husstande, fordi 'trusselsniveauet stiger'.",
+      "url": "https://www.dr.dk/nyheder/seneste/3-2-millioner-husstande-faar-kriseraad-direkte-i-postkassen",
+      "publisher": "DR",
+      "section": "indland",
+      "publishedAt": "2026-11-28T13:22:21Z"
+    },
+    {
+      "text": "Dagrofa Foodservice henter logistikdirektør hos Arla",
+      "headline": "Dagrofa Foodservice henter logistikdirektør hos Arla",
+      "summary": "Bo Svane Kepler skifter fra Arla Foods til Dagrofa Foodservice som logistikdirektør fra 4. januar 2027.",
+      "url": "https://www.altinget.dk/erhverv/jobskifte/dagrofa-foodservice-henter-logistikdirektoer-hos-arla",
+      "publisher": "Altinget",
+      "section": "erhverv",
+      "publishedAt": "2026-11-28T10:20:00Z"
+    },
+    {
+      "text": "TDC og billetudbyder også ramt af datalæk hos teleudbyder",
+      "headline": "TDC og billetudbyder også ramt af datalæk hos teleudbyder",
+      "summary": "TDC Brands og billetudbyderen billetten.dk bekræfter at være ramt af datalæk hos samme sms-leverandør, OnlineCity.io, som også ramte Semler.",
+      "url": "https://www.dr.dk/nyheder/indland/tdc-og-billetudbyder-ogsaa-ramt-af-datalaek-hos-teleudbyder",
+      "publisher": "DR",
+      "section": "indland",
+      "publishedAt": "2026-11-28T18:26:53Z"
+    },
+    {
+      "text": "30.000 kunder hos elnetselskab kan være ramt af datalæk",
+      "headline": "30.000 kunder hos elnetselskab kan være ramt af datalæk",
+      "summary": "Omkring 30.000 kunder hos elnetselskabet Trefor kan have fået telefonnumre og adresser eksponeret via samme sms-leverandørbrud.",
+      "url": "https://www.dr.dk/nyheder/seneste/30-000-kunder-hos-elnetselskab-kan-vaere-ramt-af-datalaek",
+      "publisher": "DR",
+      "section": "indland",
+      "publishedAt": "2026-11-28T09:57:29Z"
+    },
+    {
+      "text": "To danskermål på to minutter",
+      "headline": "To danskermål på to minutter",
+      "summary": "Oliver Provstgaard og Gustav Isaksen scorede to mål på to minutter, da Lazio vandt 2-1 ude over Torino.",
+      "url": "https://tv2.dk/reel/2026-11-28-to-danskermaal-paa-to-minutter-6408987550112",
+      "publisher": "TV 2",
+      "section": "sport",
+      "publishedAt": "2026-11-28T18:14:35Z"
+    },
+    {
+      "text": "Varetægtsfængslet for knivtrussel mod fynsk familie",
+      "headline": "Varetægtsfængslet for knivtrussel mod fynsk familie",
+      "summary": "En 35-årig mand og en 44-årig kvinde er varetægtsfængslet efter at have truet en familie med kniv under et hjemmerøveri i Ringe på Midtfyn.",
+      "url": "https://www.dr.dk/nyheder/seneste/varetaegtsfaengslet-knivtrussel-mod-fynsk-familie",
+      "publisher": "DR",
+      "section": "indland",
+      "publishedAt": "2026-11-28T20:57:41Z"
+    },
+    {
+      "text": "Commission initiates safeguard investigation into imports of certain composites",
+      "headline": "Commission initiates safeguard investigation into imports of certain composites",
+      "summary": "Kommissionen indleder en sikkerhedsundersøgelse af import af glasfiberkompositter og kemiske input, der bruges i blandt andet vindmøller og forsvarsmateriel.",
+      "url": "https://policy.trade.ec.europa.eu/news/commission-initiates-safeguard-investigation-imports-certain-composites-2026-11-23_en",
+      "publisher": "Europa-Kommissionen",
+      "section": "eu-handel",
+      "publishedAt": "2026-11-23T12:00:00Z"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-china-growth-machine-20261129",
+      "mode": "read",
+      "kind": "essay",
+      "status": "available",
+      "title": "China's growth machines",
+      "creator": "Robin Rivaton & Ben Southwood",
+      "provider": "Works in Progress",
+      "url": "https://worksinprogress.co/issue/chinas-growth-machine/",
+      "availability": "Gratis, åbent web",
+      "commitment": "20 minutters læsning",
+      "description": "Essayet argumenterer for, at Kinas industrielle dominans ikke primært skyldes central planlægning fra Beijing, men konkurrerende kommunale myndigheder, der handler som venturekapitalfirmaer, fordi forfremmelse er knyttet til lokal vækst.",
+      "rationale": "Fodrer direkte hans erfaring med at opbygge DI's Kina-kontor og hans interesse i markedsadgang og de-risking - som strukturel analyse snarere end nyhedsstof, og uden overlap med dagens historier.",
+      "topics": [
+        "kina",
+        "industripolitik",
+        "oekonomi"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://assets.worksinprogress.co/wp-content/uploads/2026/10/China_Growth_Machine_Feature_Image-scaled.jpg",
+        "credit": "Kilde: Works in Progress",
+        "alt": "Illustration til essayet 'China's growth machine' om kommunal konkurrence i Kinas industripolitik.",
+        "sourceUrl": "https://worksinprogress.co/issue/chinas-growth-machine/"
+      }
+    },
+    {
+      "id": "rec-peace-and-goodwill-20261129",
+      "mode": "read",
+      "kind": "boganmeldelse",
+      "status": "new",
+      "title": "Peace and Goodwill",
+      "creator": "Alexander Zevin",
+      "provider": "London Review of Books",
+      "url": "https://www.lrb.co.uk/the-paper/v48/n21/alexander-zevin/peace-and-goodwill",
+      "availability": "Gratis tilgængelig artikel, åbent web",
+      "commitment": "15 minutters læsning",
+      "description": "En anmeldelse af Marc-William Palens bog 'Pax Economica', der sporer den progressive 1800- og 1900-tals-tanke om fri handel som vej til fred, og udfordrer den ved at pege på laissez-fairens reelle skadevirkninger.",
+      "rationale": "En intellektuel historie om frihandel-for-fred-argumentet, som han selv har brugt en karriere på at omsætte i praksis hos DI og BusinessEurope.",
+      "topics": [
+        "frihandel",
+        "oekonomisk-historie"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-horse-made-state-20261129",
+      "mode": "read",
+      "kind": "essay",
+      "status": "new",
+      "title": "The horse made the state",
+      "creator": "Lhamsuren Munkh-Erdene",
+      "provider": "Aeon",
+      "url": "https://aeon.co/essays/the-origins-of-the-state-are-not-agrarian-but-pastoralist",
+      "availability": "Gratis, åbent web",
+      "commitment": "20 minutters læsning",
+      "description": "Essayet argumenterer for, at mobilitet via heste og husdyr - ikke kornlandbrug - drev tidlig statsdannelse, og udfordrer det 'sinocentriske' kornparadigme centreret om Den Gule Flods dal.",
+      "rationale": "Et paradigmeudfordrende historie- og geopolitikessay, der matcher hans analytiske register som cand.polit.",
+      "topics": [
+        "historie",
+        "geopolitik"
+      ],
+      "isFeatured": false,
+      "image": {
+        "url": "https://images.aeonmedia.co/images/60bea515-b55f-48e9-9e81-4fe8bf8afde7/essay-uncavaliersurunepetiteeminencesurlagrandeplacedumarche_cadrageplusserre_a70091x.jpg?width=3840&quality=75&format=auto",
+        "credit": "Kilde: Aeon",
+        "alt": "Illustration til essayet 'The horse made the state' om hestens rolle i tidlig statsdannelse.",
+        "sourceUrl": "https://aeon.co/essays/the-origins-of-the-state-are-not-agrarian-but-pastoralist"
+      }
+    },
+    {
+      "id": "rec-remedios-varo-20261129",
+      "mode": "experience",
+      "kind": "udstilling",
+      "status": "upcoming",
+      "title": "Remedios Varo",
+      "creator": "Remedios Varo",
+      "provider": "Louisiana Museum of Modern Art",
+      "url": "https://louisiana.dk/en/exhibition/remedios-varo/",
+      "availability": "Humlebæk, åben til 10. januar 2027",
+      "commitment": "Museumsbesøg",
+      "description": "Første store europæiske museumsretrospektiv med over 70 værker af den spansk-mexicanske surrealist Remedios Varo (1908-1963), hvis præcise, alkymistiske malerier forener drømmebilleder med videnskabelig nysgerrighed.",
+      "rationale": "Den bevidste serendipitetspick - helt uden for hans faglige profil, men en nærliggende udstilling han faktisk kan nå at besøge inden den slutter.",
+      "topics": [
+        "kunst",
+        "serendipitet"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceQuality": 80,
+    "balance": 70,
+    "clarity": 80
+  }
+}
