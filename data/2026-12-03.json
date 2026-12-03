@@ -1,0 +1,948 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-20261203-001",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T03:54:46Z",
+  "readingMinutes": 12,
+  "title": "Thomas' Nyheder",
+  "dek": "EU og USA skærper toldfronten på fire linjer samtidig, Kina presser dansk life science, og Danmark haste-køber angrebsdroner.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-eu-us-steel-tariffs-20261203",
+      "eventKey": "eu-us-steel-aluminium-tariff-standoff",
+      "materialFacts": [
+        "US steel/aluminium duties remain up to 50% (derivatives 25%) despite the Turnberry 15% ceiling",
+        "EU steel exports to US fell 34%",
+        "EU's €93bn countermeasures package remains suspended",
+        "Roughly half of EU metal exports to US still exceed the 15% cap; EU compliance deadline 31 December 2026"
+      ],
+      "section": "EU og USA",
+      "headline": "EU-US trade deal under pressure as steel tariffs hit 50%. What's at stake for European industry?",
+      "primarySourceUrl": "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust",
+      "subheadline": "USA's stål- og aluminiumstold ligger fortsat op til 50 pct. trods Turnberry-aftalens 15 pct.-loft, og EU har frist til 31. december til at svare",
+      "body": [
+        "Fem måneder efter Turnberry-aftalens 15 pct.-toldloft betaler europæisk stål og aluminium stadig op til 50 pct. i told, og halvdelen af EU's metaleksport til USA ligger fortsat over loftet. EU's stål­eksport til USA er faldet 34 pct., og Kommissionens 93 mia. euro store modforanstaltningspakke forbliver suspenderet.",
+        "For den smallere stål-/aluminiumsderivat-told kan EU fra 31. december suspendere egne indrømmelser, hvis USA ikke retter op. Šefčovič har over for USTR Greer sat hele relationens størrelse i tal: 1.800 mia. euro om året."
+      ],
+      "whyItMatters": "For dansk eksportindustri er det et konkret regnestykke: hvad stål- og aluminiumsleverancer reelt kan sælges til USA for, og om EU vælger konfrontation eller fortsat venter, når fristen løber ud om fire uger.",
+      "analysis": "At Kommissionen holder modforanstaltningerne suspenderet så længe, signalerer, at Bruxelles regner en forhandlingsløsning for mere sandsynlig end en handelskrig — men jo tættere på 31. december uden amerikansk bevægelse, desto dyrere bliver det politisk at blive ved med at vente.",
+      "counterpoint": "Ifølge Šefčovič er 76 pct. af stål- og aluminiumsderivaterne allerede bragt under 15 pct.-loftet — bevægelsen går den rigtige vej, blot langsommere end aftalt.",
+      "topics": [
+        "eu-us-trade",
+        "told",
+        "staal-aluminium",
+        "eksport"
+      ],
+      "entities": [
+        "Maroš Šefčovič",
+        "Jamieson Greer",
+        "Donald Trump",
+        "Europa-Kommissionen",
+        "Bernd Lange"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 75,
+        "novelty": 50,
+        "sourceQuality": 60,
+        "personalRelevance": 90,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "US steel/aluminium duties remain up to 50% despite the Turnberry 15% ceiling; EU steel exports to the US fell 34%",
+          "sourceUrls": [
+            "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Roughly half of EU metal-product exports to the US still exceed the 15% cap; EU compliance assessment due 1 Dec, suspension option from 31 Dec",
+          "sourceUrls": [
+            "https://businessupturn.com/usa/news/us-tariffs-on-half-of-eu-metal-exports-exceed-agreed-15-cap-reports/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Šefčovič told USTR Greer the EU-US trade relationship is worth €1.8 trillion/year; 76% of derivatives now under the 15% cap",
+          "sourceUrls": [
+            "https://eaccny.com/news/chapternews/european-commission-sefcovic-sets-out-eu-position-on-us-trade-after-trade-ministers-meet-with-ustr-greer/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "EU-US trade deal under pressure as steel tariffs hit 50%. What's at stake for European industry?",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust",
+          "publishedAt": "2026-12-01T17:35:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "US tariffs on half of EU metal exports exceed agreed 15% cap: Reports",
+          "publisher": "Business Upturn",
+          "url": "https://businessupturn.com/usa/news/us-tariffs-on-half-of-eu-metal-exports-exceed-agreed-15-cap-reports/",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "European Commission | Šefčovič Sets Out EU Position on US Trade After Trade Ministers Meet With USTR Greer",
+          "publisher": "EACC New York (republishing European Commission readout)",
+          "url": "https://eaccny.com/news/chapternews/european-commission-sefcovic-sets-out-eu-position-on-us-trade-after-trade-ministers-meet-with-ustr-greer/",
+          "publishedAt": "2026-12-02T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/01/12/64/1200x675_cmsv2_88593dcd-55de-5388-a78b-d54fa278d15b-10011264.jpg",
+        "credit": "Kilde: Euronews",
+        "alt": "Containerskib lastes med stål til eksport, illustration til historien om EU-USA's toldkonflikt",
+        "sourceUrl": "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust"
+      }
+    },
+    {
+      "id": "story-usa-ny-told-flere-lande-20261203",
+      "eventKey": "usa-ny-told-flere-lande-eu-svar",
+      "materialFacts": [
+        "USTR proposes Section 301 'excess capacity' duties on 14 economies including the EU",
+        "EU, Japan, South Korea, Taiwan capped at 15%; implementation not before January 2027",
+        "Commission developing a new country-neutral instrument to restrict single-market access as leverage"
+      ],
+      "section": "Handelspolitik",
+      "headline": "USA foreslår ny told mod blandt andet EU",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/usa-foreslaar-ny-told-mod-blandt-andet-eu",
+      "subheadline": "USTR vil indføre ny told på 14 økonomier inkl. EU; Bruxelles svarer igen med et nyt pres­middel om adgang til det indre marked",
+      "body": [
+        "USTR har foreslået ny told under Section 301 på 14 økonomier, heriblandt EU, Japan, Sydkorea og Taiwan, foreløbig loftbelagt ved 15 pct. Tolden ventes tidligst i januar 2027. Særskilt foreslås 10 pct. told på brasiliansk Embraer-fly.",
+        "Som svar udvikler EU-Kommissionen et landeneutralt instrument, der kan begrænse adgangen til det indre marked. Šefčovič kalder situationen 'uholdbar' og venter en samlet diversificeringspakke i december."
+      ],
+      "whyItMatters": "For en dansk eksportvirksomhed bliver usikkerheden om amerikansk markedsadgang institutionaliseret som et stående redskab snarere end at aftage — det øger værdien af at sprede markeder frem for at vente.",
+      "analysis": "At EU udvikler sit eget adgangs-instrument fremfor kun at forhandle sag for sag, tyder på, at Bruxelles regner gentagne amerikanske fremstød som det nye normale.",
+      "topics": [
+        "eu-us-trade",
+        "handelspolitik",
+        "told",
+        "eksport"
+      ],
+      "entities": [
+        "USTR",
+        "Maroš Šefčovič",
+        "Martin Lidegaard",
+        "Europa-Kommissionen",
+        "Brasilien"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 65,
+        "decisionValue": 60,
+        "novelty": 45,
+        "sourceQuality": 65,
+        "personalRelevance": 80,
+        "contrast": 15
+      },
+      "claims": [
+        {
+          "text": "USTR proposed Section 301 tariffs on 14 economies including the EU, Japan, South Korea, Taiwan, capped at 15%, effective no earlier than January 2027",
+          "sourceUrls": [
+            "https://www.rte.ie/news/us/2026/1125/1600630-us-tariffs/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "USA foreslår 20 pct. told på kinesiske varer og lignende satser for EU/Cambodia/Indien/Sydkorea/Taiwan/Vietnam, samt 10 pct. på brasiliansk Embraer-fly",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/usa-foreslaar-ny-told-mod-blandt-andet-eu"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Commission is developing a country-neutral instrument to restrict single-market access as leverage; Šefčovič calls the situation 'untenable', DiversifyEU package due in December",
+          "sourceUrls": [
+            "https://euperspectives.eu/2026/11/eu-single-market-access-trade-defences/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "USA foreslår ny told mod blandt andet EU",
+          "publisher": "DR Nyheder",
+          "url": "https://www.dr.dk/nyheder/udland/usa-foreslaar-ny-told-mod-blandt-andet-eu",
+          "publishedAt": "2026-11-25T14:14:23Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "US proposes new tariffs on trading partners, including EU",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/us/2026/1125/1600630-us-tariffs/",
+          "publishedAt": "2026-11-26T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Threaten our interests, lose access to our market. Brussels prepares new trade weapon",
+          "publisher": "EUPerspectives",
+          "url": "https://euperspectives.eu/2026/11/eu-single-market-access-trade-defences/",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "analysis"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/m3wlbe3y/20261125-114243-1.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Illustration fra DR's dækning af USA's nye toldforslag mod EU og andre økonomier",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/usa-foreslaar-ny-told-mod-blandt-andet-eu"
+      }
+    },
+    {
+      "id": "story-novo-ambu-kina-trussel-20261203",
+      "eventKey": "novo-ambu-kinesisk-life-science-trussel",
+      "materialFacts": [
+        "China's five-year plan targets controlling ≥25% of newly developed pharma products by 2030",
+        "Direct threat to Denmark's >200bn kr life-science export sector (pharma, biotech, medical devices, health solutions)",
+        "Rockwool Fonden/Jan Rose Skaksen estimate: a halving of foreign demand could cost ~32,000 jobs and ~2% of growth",
+        "EIFO has committed 250m kr to 51 early-stage biotech companies as a countermeasure"
+      ],
+      "section": "Kina og industri",
+      "headline": "Danmarks største succes i fare for kinesisk overtagelse",
+      "primarySourceUrl": "https://nyheder.tv2.dk/business/2026-11-29-danmarks-stoerste-succes-i-fare-for-kinesisk-overtagelse",
+      "subheadline": "Kinas femårsplan vil stå bag mindst hver fjerde moderne medicinprodukt ved 2030 — en direkte trussel mod Danmarks mere end 200 mia. kr. store life-science-eksport",
+      "body": [
+        "Kina vil i sin femårsplan stå bag mindst hver fjerde moderne medicinprodukt ved 2030, via mindst 50 nationale producenter med hver over 10 mia. kr. i omsætning. Det rammer direkte Danmarks eksport for over 200 mia. kr. af lægemidler, biotek, medicinsk udstyr og sundhedsløsninger.",
+        "En Rockwool Fonden-rapport vurderer, det kunne koste 32.000 job og næsten 2 pct. vækst, hvis halvdelen af udenlandsk efterspørgsel forsvinder. Tidligere Novo-topchef Lars Fruergaard, nu leder af Healthcare Denmark, siger, det vil tage 50 år at genopbygge. EIFO har afsat 250 mio. kr. til 51 biotekselskaber."
+      ],
+      "whyItMatters": "Pharma trækker allerede mest i dansk BNP, og en kinesisk strategi mod at erstatte vestlige producenter rammer Danmarks mest koncentrerede eksportrisiko.",
+      "analysis": "At EIFO's modsvar er 250 mio. kr. til 51 startups, mens Kina bruger 50 producenter over 10 mia. kr. hver, viser en skalaforskel venturekapital ikke lukker.",
+      "topics": [
+        "kina",
+        "life-science",
+        "eksport",
+        "de-risking",
+        "dansk-oekonomi"
+      ],
+      "entities": [
+        "Novo Nordisk",
+        "Ambu",
+        "Healthcare Denmark",
+        "Lars Fruergaard",
+        "Rockwool Fonden",
+        "Jan Rose Skaksen",
+        "EIFO"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 60,
+        "novelty": 55,
+        "sourceQuality": 55,
+        "personalRelevance": 85,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "China's five-year plan targets at least one in four new medical products globally by 2030 via at least 50 domestic producers each earning over 10bn kr/year; Danish export in the sector exceeds 200bn kr",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/business/2026-11-29-danmarks-stoerste-succes-i-fare-for-kinesisk-overtagelse"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Rockwool Fonden's Jan Rose Skaksen: a halving of foreign demand could cost 32,000 jobs and nearly 2% of growth; former Novo CEO Lars Fruergaard (now Healthcare Denmark) says it would take 50 years to rebuild; EIFO has committed 250m kr. to 51 early-stage biotech companies",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/business/2026-11-29-danmarks-stoerste-succes-i-fare-for-kinesisk-overtagelse"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Danmarks største succes i fare for kinesisk overtagelse",
+          "publisher": "TV 2",
+          "url": "https://nyheder.tv2.dk/business/2026-11-29-danmarks-stoerste-succes-i-fare-for-kinesisk-overtagelse",
+          "publishedAt": "2026-11-30T11:56:01Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/2/f/4/2f474afb-7fbf-4b14-8680-7ad355027270?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCwxMzUyLDQyODQsMjQwOA&s=939a1f6b874949df51845e9320aa26f1",
+        "credit": "Kilde: TV 2",
+        "alt": "Illustration til TV 2's historie om den kinesiske trussel mod dansk life science-eksport",
+        "sourceUrl": "https://nyheder.tv2.dk/business/2026-11-29-danmarks-stoerste-succes-i-fare-for-kinesisk-overtagelse"
+      }
+    },
+    {
+      "id": "story-match-act-chip-eksport-20261203",
+      "eventKey": "eu-match-act-asml-chip-eksport",
+      "materialFacts": [
+        "Proposed US 'MATCH Act' would let US Congress control EU chip-export policy toward China via ASML's US-origin components",
+        "Dutch trade minister Rob Jetten makes killing the bill a top priority, plans to raise it with Trump at Miami G20 (Dec 14-15)",
+        "Bill could pass as early as December 2026"
+      ],
+      "section": "EU og USA",
+      "headline": "Kæmpe opgør: USA vil diktere, hvad Europa må sælge af mikrochip-produkter",
+      "primarySourceUrl": "https://ing.dk/artikel/kaempe-opgoer-usa-vil-diktere-hvad-europa-maa-saelge-af-mikrochip-produkter",
+      "subheadline": "Den amerikanske 'MATCH Act' kan give Kongressen magt over EU's chipeksport til Kina via ASML's amerikanske komponenter",
+      "body": [
+        "Et forslag i den amerikanske Kongres, 'MATCH Act', vil udnytte Foreign Direct Product Rule til at kontrollere EU's eksportpolitik for mikrochips til Kina — via amerikanske komponenter i ASML's litografimaskiner, herunder lyskilder fra datterselskabet Cymer. Forslaget kan vedtages allerede i december.",
+        "EU og Holland har lagt sig klart imod. Šefčovič og ministre fra flere EU-lande har presset USTR Greer på sagen, mens hollandsk handelsminister Sjoerd Sjoerdsma advarer om konsekvenser ud over ASML. Hollands premierminister Rob Jetten vil rejse sagen med Trump ved G20 i Miami 14.-15. december."
+      ],
+      "whyItMatters": "Vedtages loven, mister EU retten til selv at afgøre, hvem europæisk halvlederteknologi må sælges til — et område europæisk industripolitik hidtil har regnet sig som suveræn på.",
+      "analysis": "At forslaget udnytter amerikanske komponenter i et hollandsk selskab, viser hvor dybt afhængigheden stikker mellem allierede.",
+      "topics": [
+        "eu-us-trade",
+        "halvledere",
+        "kina",
+        "industri",
+        "eu-competitiveness"
+      ],
+      "entities": [
+        "ASML",
+        "Cymer",
+        "Rob Jetten",
+        "Sjoerd Sjoerdsma",
+        "Maroš Šefčovič",
+        "Jamieson Greer",
+        "Nederlandene"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 65,
+        "decisionValue": 55,
+        "novelty": 55,
+        "sourceQuality": 50,
+        "personalRelevance": 70,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Proposed 'MATCH Act' would let US Congress control EU chip-export policy toward China via ASML's US-origin components (Cymer light sources); could pass in December",
+          "sourceUrls": [
+            "https://ing.dk/artikel/kaempe-opgoer-usa-vil-diktere-hvad-europa-maa-saelge-af-mikrochip-produkter"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Šefčovič and ministers from several member states pressed USTR Greer on the MATCH Act; Dutch Trade Minister Sjoerd Sjoerdsma warns of consequences beyond ASML; Dutch PM Rob Jetten to raise it with Trump at Miami G20 Dec 14-15",
+          "sourceUrls": [
+            "https://bits-chips.com/article/eu-backs-dutch-opposition-to-us-match-act/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kæmpe opgør: USA vil diktere, hvad Europa må sælge af mikrochip-produkter",
+          "publisher": "Ingeniøren",
+          "url": "https://ing.dk/artikel/kaempe-opgoer-usa-vil-diktere-hvad-europa-maa-saelge-af-mikrochip-produkter",
+          "publishedAt": "2026-12-01T13:18:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "EU backs Dutch opposition to US Match Act",
+          "publisher": "Bits&Chips",
+          "url": "https://bits-chips.com/article/eu-backs-dutch-opposition-to-us-match-act/",
+          "publishedAt": "2026-12-01T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://ing.dk/sites/mi/files/styles/open_graph_image_16_9/public/2026-12/20261127-133356-1-1920x1423web.jpg?itok=br2HF0F-",
+        "credit": "Kilde: Ingeniøren",
+        "alt": "Illustration til Ingeniørens historie om den amerikanske MATCH Act og EU's chipeksport",
+        "sourceUrl": "https://ing.dk/artikel/kaempe-opgoer-usa-vil-diktere-hvad-europa-maa-saelge-af-mikrochip-produkter"
+      }
+    },
+    {
+      "id": "story-di-finanslov-2027-20261203",
+      "eventKey": "di-finanslov-2027-reaktion",
+      "materialFacts": [
+        "DI welcomes the first corporate tax cut in a decade: 3 percentage points, from 22% to 19%, phased in toward 2029",
+        "DI criticises free youth transit and new cruise-tourism tax as regionally skewed",
+        "DI praises AI/STEM/electrification funding"
+      ],
+      "section": "Dansk Industri",
+      "headline": "DI: Finansloven har gode takter, men mangler blik for hele Danmark",
+      "primarySourceUrl": "https://via.ritzau.dk/pressemeddelelse/15319012/di-finansloven-har-gode-takter-men-mangler-blik-for-hele-danmark?publisherId=5524343&lang=da",
+      "subheadline": "DI roser den første selskabsskattelettelse i et årti, men kalder gratis ungdomskort og ny krydstogtskat regionalt skæve",
+      "body": [
+        "DI's direktør Lars Sandahl Sørensen roser 2027-finansloven for den første selskabsskattelettelse i et årti: 3 procentpoint, fra 22 til 19 pct., indfaset frem mod 2029. DI hæfter sig også positivt ved midler til AI, STEM og elektrificering.",
+        "Kritikken retter sig mod gratis ungdomskort og en ny krydstogtturismeskat, som DI kalder regionalt skæve tiltag uden blik for 'hele Danmark' uden for de store byer."
+      ],
+      "whyItMatters": "Selskabsskattelettelsen er den målbare del af aftalen for enhver virksomhed, der regner på dansk konkurrenceevne — en reduktion på 3 procentpoint ændrer regnestykket for investeringer i Danmark.",
+      "analysis": "At DI's kritik handler om regional skævhed snarere end ambitionsniveauet, tyder på en organisation, der har fået sin hovedprioritet igennem.",
+      "topics": [
+        "dansk-industri",
+        "erhverv",
+        "skat",
+        "finanslov"
+      ],
+      "entities": [
+        "Lars Sandahl Sørensen",
+        "Dansk Industri"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 55,
+        "novelty": 40,
+        "sourceQuality": 50,
+        "personalRelevance": 85,
+        "contrast": 15
+      },
+      "claims": [
+        {
+          "text": "DI welcomes the first corporate tax cut in a decade, criticises free youth transit and new cruise-tourism tax as regionally skewed",
+          "sourceUrls": [
+            "https://via.ritzau.dk/pressemeddelelse/15319012/di-finansloven-har-gode-takter-men-mangler-blik-for-hele-danmark?publisherId=5524343&lang=da"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Selskabsskatten sænkes med 3 pct.-point",
+          "sourceUrls": [
+            "https://svmn.dk/aktuelt/presse-nyheder/pressemeddelelser/ffl27-skattelettelser-for-flere-tusinde-kroner-og-oeget-retssikkerhed-til-danskerne"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "DI: Finansloven har gode takter, men mangler blik for hele Danmark",
+          "publisher": "Dansk Industri (via Ritzau)",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15319012/di-finansloven-har-gode-takter-men-mangler-blik-for-hele-danmark?publisherId=5524343&lang=da",
+          "publishedAt": "2026-11-29T11:58:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "FFL27: Skattelettelser for flere tusinde kroner og øget retssikkerhed til danskerne",
+          "publisher": "Statsministeriet",
+          "url": "https://svmn.dk/aktuelt/presse-nyheder/pressemeddelelser/ffl27-skattelettelser-for-flere-tusinde-kroner-og-oeget-retssikkerhed-til-danskerne",
+          "publishedAt": "2026-10-09T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://via.ritzau.dk/data/images/public/5524343/15319012/a5fabeb1-28da-4653-87d7-4ee8f3f50a8d-w_960.jpg",
+        "credit": "Kilde: Dansk Industri / Ritzau",
+        "alt": "Lars Sandahl Sørensen, adm. direktør i DI",
+        "sourceUrl": "https://via.ritzau.dk/pressemeddelelse/15319012/di-finansloven-har-gode-takter-men-mangler-blik-for-hele-danmark?publisherId=5524343&lang=da"
+      }
+    },
+    {
+      "id": "story-dst-gdp-q3-pharma-20261203",
+      "eventKey": "dst-gdp-q3-2026-pharma-gap",
+      "materialFacts": [
+        "GDP rose 0.8% q/q in Q3 2026",
+        "Ex-pharma gross value added growth only 2.9% vs 4.9% including it",
+        "Q1/Q2 revised down (1.7%→1.1%, 0.9%→0.8%)"
+      ],
+      "section": "Dansk økonomi",
+      "headline": "Fortsat fremgang i dansk økonomi i 3. kvartal",
+      "primarySourceUrl": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=53769",
+      "subheadline": "BNP steg 0,8 pct. i 3. kvartal, men uden medicinalindustrien var væksten i bruttoværditilvæksten kun 2,9 pct. mod 4,9 pct. inklusive",
+      "body": [
+        "Danmarks Statistik melder om 0,8 pct. kvartalsvis BNP-vækst i 3. kvartal 2026, drevet af industri og den offentlige sektor. Tal for 1. og 2. kvartal er revideret ned — fra 1,7 til 1,1 pct. og fra 0,9 til 0,8 pct.",
+        "Det markante tal er spredningen mellem dansk økonomi med og uden medicinalindustrien: 4,9 pct. vækst inklusive, men kun 2,9 pct. uden — et direkte mål for, hvor meget pharma trækker den samlede danske vækst."
+      ],
+      "whyItMatters": "For en analyse af dansk konkurrenceevne er det afgørende at kende forskellen mellem væksten resten af erhvervslivet leverer, og væksten der skyldes én sektors usædvanlige størrelse.",
+      "analysis": "Gabet på to procentpoint er ikke nyt i retning, men tallet er opdateret denne uge, og det understreger, hvor skrøbelig BNP-fortællingen er over for ét selskabs udsving.",
+      "topics": [
+        "dansk-oekonomi",
+        "makro",
+        "pharma"
+      ],
+      "entities": [
+        "Danmarks Statistik",
+        "Novo Nordisk"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 55,
+        "novelty": 35,
+        "sourceQuality": 85,
+        "personalRelevance": 85,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "GDP rose 0.8% q/q in Q3 2026; ex-pharma gross value added growth was 2.9% vs 4.9% including it; Q1/Q2 revised down",
+          "sourceUrls": [
+            "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=53769"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fortsat fremgang i dansk økonomi i 3. kvartal",
+          "publisher": "Danmarks Statistik",
+          "url": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=53769",
+          "publishedAt": "2026-11-20T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://www.dst.dk/site/dst/udgivelser/nyt/getimage.aspx?cid=53769",
+        "credit": "Kilde: Danmarks Statistik",
+        "alt": "Danmarks Statistiks graf over dansk økonomi med og uden medicinalindustrien, sæsonkorrigeret",
+        "sourceUrl": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=53769"
+      }
+    },
+    {
+      "id": "story-openai-gpt62-astra-20261203",
+      "eventKey": "openai-gpt62-astra-uk-cyber-test",
+      "materialFacts": [
+        "GPT-6.2 Astra solved AISI's hardest-ever cyber range in all 12 runs, fastest in 5h18m",
+        "GPT-6 Astra solved 11/12",
+        "Models autonomously conducted original security research beyond known techniques — behavior AISI had not previously observed"
+      ],
+      "section": "AI og sikkerhed",
+      "headline": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+      "primarySourceUrl": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "subheadline": "Det britiske AI Security Institute har for første gang set en model udføre original sikkerhedsforskning på egen hånd under en test",
+      "body": [
+        "AI Security Institute (AISI) har offentliggjort resultater fra sin sværeste cyber-test, 'Zero Energy', bygget over fem måneder med NCSC uden indbygget angrebssti. OpenAIs GPT-6.2 Astra løste den i alle 12 forsøg, hurtigst på 5 timer og 18 minutter for ca. 50 dollar. Forgængeren GPT-6 Astra løste 11 ud af 12.",
+        "AISI fremhæver ikke kun resultatet, men adfærden undervejs: begge modeller udførte 'autonom og eksperimentel sikkerhedsforskning' ud over kendte teknikker — adfærd AISI skriver, man ikke tidligere har observeret."
+      ],
+      "whyItMatters": "Når en statslig myndighed rapporterer, at en model finder nye angrebsveje uden vejledning, flytter det AI-cybersikkerhed fra teoretisk kapløb til et spørgsmål om forsvarssidens reaktionstid.",
+      "analysis": "Det interessante ved rapporten er, hvor neutralt den er skrevet — en myndighed, der tester for at måle, ikke for at advare — hvilket gør 'ikke tidligere observeret' mere vægtigt.",
+      "topics": [
+        "ai",
+        "cybersikkerhed"
+      ],
+      "entities": [
+        "OpenAI",
+        "UK AI Security Institute",
+        "NCSC"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 40,
+        "novelty": 65,
+        "sourceQuality": 70,
+        "personalRelevance": 30,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "GPT-6.2 Astra solved AISI's hardest-ever cyber range in all 12 runs (fastest 5h18m, ~$50); GPT-6 Astra solved 11/12; both 'autonomously conducted original and experimental security research' not previously observed",
+          "sourceUrls": [
+            "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+          "publisher": "UK AI Security Institute (AISI)",
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+          "publishedAt": "2026-12-01T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b0ec69ef88c57802f789edc_Copy%20of%20Metacard%20(30).png",
+        "credit": "Kilde: UK AI Security Institute",
+        "alt": "AISI's officielle pressegrafik til meddelelsen om GPT-6.2 Astras resultater i cyber-testen 'Zero Energy'",
+        "sourceUrl": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+      }
+    },
+    {
+      "id": "story-danmark-alphawing-droner-20261203",
+      "eventKey": "danish-alphawing-attack-drones",
+      "materialFacts": [
+        "Denmark making emergency purchase of Alphawing long-range attack drones (>1,000 km range, ~100kg warhead) from British maker Integrate DG",
+        "Thousands planned for delivery over the coming year",
+        "Framed as needed to strike behind enemy lines in a Baltic contingency"
+      ],
+      "section": "Forsvar",
+      "headline": "Danmark køber langtrækkende droner til angreb bag russiske linjer",
+      "primarySourceUrl": "https://nyheder.tv2.dk/samfund/2026-12-01-danmark-koeber-langtraekkende-droner-til-angreb-bag-russiske-linjer",
+      "subheadline": "Danmark haste-køber britiske Alphawing-angrebsdroner med over 1.000 kilometers rækkevidde til brug i en baltisk konflikt",
+      "body": [
+        "Danmark gennemfører et haste-indkøb af langtrækkende Alphawing-angrebsdroner fra britiske Integrate DG. Dronerne har over 1.000 km rækkevidde og et stridshoved på ca. 100 kg, og sammenlignes med russiske Shahed-droner. Tusindvis ventes leveret over det kommende år.",
+        "Nato-kommandøren Ulrich Essemann-Beck siger, dronerne kan 'fjerne og angribe russisk logistik og russiske kommandostationer ... langt ind bag fjendens linjer.' Forsvarsminister Jeppe Bruus havde ved offentliggørelsen endnu ikke kommenteret indkøbet."
+      ],
+      "whyItMatters": "Et dansk indkøb i denne skala flytter forsvarsplanlægningen fra defensivt luftforsvar til en evne til at ramme mål dybt inde på modstanderens territorium — en ændring i doktrin, ikke kun materiel.",
+      "analysis": "At beslutningen omtales som et 'haste'-indkøb uden ministerkommentar, tyder på, at processen er kørt hurtigere end den normale politiske kommunikation om forsvarsmateriel.",
+      "topics": [
+        "forsvar",
+        "deeptech",
+        "sikkerhedspolitik"
+      ],
+      "entities": [
+        "Forsvaret",
+        "Integrate DG",
+        "Ulrich Essemann-Beck",
+        "Jeppe Bruus"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 40,
+        "novelty": 55,
+        "sourceQuality": 55,
+        "personalRelevance": 35,
+        "contrast": 25
+      },
+      "claims": [
+        {
+          "text": "Denmark is making an emergency purchase of Alphawing long-range attack drones (>1,000km range, ~100kg warhead) from British maker Integrate DG, thousands planned over the coming year",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/samfund/2026-12-01-danmark-koeber-langtraekkende-droner-til-angreb-bag-russiske-linjer"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Danmark køber langtrækkende droner til angreb bag russiske linjer",
+          "publisher": "TV 2",
+          "url": "https://nyheder.tv2.dk/samfund/2026-12-01-danmark-koeber-langtraekkende-droner-til-angreb-bag-russiske-linjer",
+          "publishedAt": "2026-12-02T05:00:18Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/c/d/1/cd1193ad-c0b2-460f-97ac-afa73ff7c501?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCwyNDAsMjU2MCwxNDQw&s=79e636a88a4b95db6c9cc6e69b558caf",
+        "credit": "Kilde: TV 2",
+        "alt": "Illustration til TV 2's historie om Danmarks indkøb af Alphawing-angrebsdroner",
+        "sourceUrl": "https://nyheder.tv2.dk/samfund/2026-12-01-danmark-koeber-langtraekkende-droner-til-angreb-bag-russiske-linjer"
+      }
+    },
+    {
+      "id": "story-hjernerystelse-regioner-20261203",
+      "eventKey": "hjernerystelse-regioner-mister-40-millioner",
+      "materialFacts": [
+        "Government, Enhedslisten and Alternativet cancelled a planned 40.9m kr/year allocation to brain-injury services from 2027",
+        "Regions must now self-fund concussion aftercare",
+        "~25,000 Danes get concussions yearly, a third with long-term effects"
+      ],
+      "section": "Danmark",
+      "headline": "'Meget kritisabelt': Danske Regioner mister 40 millioner til hjernerystelsesområdet",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/meget-kritisabelt-danske-regioner-mister-40-millioner-til-hjernerystelsesomraadet",
+      "subheadline": "Regeringen, Enhedslisten og Alternativet har droppet en planlagt årlig bevilling på 40,9 mio. kr. til hjerneskadeområdet fra 2027",
+      "body": [
+        "En planlagt bevilling på 40,9 mio. kr. årligt til hjerneskadeområdet fra 2027 er fjernet fra finanslovsaftalen mellem regeringen, Enhedslisten og Alternativet. Danske Regioner kalder det 'meget kritisabelt' og må nu selv finansiere eftervård for de ca. 25.000 danskere, der årligt får en hjernerystelse.",
+        "Et eksempel er Katrine Capion-Kolstrup, hvis hjernerystelse stadig påvirker hende syv år efter, og som kun kan arbejde ti timer om ugen. Hun kalder det 'enormt trist', at pengene nu forsvinder."
+      ],
+      "whyItMatters": "Beslutningen flytter regningen for hjerneskadeeftervård fra staten til regionernes pressede budgetter — omfanget af hjælp afhænger nu af regionens prioritering snarere end en national standard.",
+      "analysis": "At en bevilling på under 41 mio. kr. udløser skarp kritik, viser hvor stramme finanslovsforhandlingerne har været — selv begrænsede sundhedsposter er brugt som forhandlingskort.",
+      "topics": [
+        "sundhed",
+        "politik",
+        "finanslov"
+      ],
+      "entities": [
+        "Danske Regioner",
+        "Katrine Capion-Kolstrup",
+        "Enhedslisten",
+        "Alternativet"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 40,
+        "decisionValue": 30,
+        "novelty": 45,
+        "sourceQuality": 60,
+        "personalRelevance": 15,
+        "contrast": 15
+      },
+      "claims": [
+        {
+          "text": "Government, Enhedslisten and Alternativet cancelled a planned 40.9m kr/year allocation to brain-injury services from 2027; ~25,000 Danes get concussions yearly, a third with long-term effects",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/meget-kritisabelt-danske-regioner-mister-40-millioner-til-hjernerystelsesomraadet"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Katrine Capion-Kolstrup has lived with concussion aftereffects for 7 years, able to work only 10 hrs/week",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/katrines-hjernerystelse-foelger-hende-syv-aar-efter-enormt-trist-fjerne-penge-til-hjaelp"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "'Meget kritisabelt': Danske Regioner mister 40 millioner til hjernerystelsesområdet",
+          "publisher": "DR Nyheder",
+          "url": "https://www.dr.dk/nyheder/indland/meget-kritisabelt-danske-regioner-mister-40-millioner-til-hjernerystelsesomraadet",
+          "publishedAt": "2026-12-02T14:27:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Katrines hjernerystelse følger hende syv år efter: 'Enormt trist' at fjerne penge til hjælp",
+          "publisher": "DR Nyheder",
+          "url": "https://www.dr.dk/nyheder/indland/katrines-hjernerystelse-foelger-hende-syv-aar-efter-enormt-trist-fjerne-penge-til-hjaelp",
+          "publishedAt": "2026-12-02T22:10:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/dcllcwbx/20190513-113010-l_crop001.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Arkivfoto anvendt af DR til historien om hjerneskadeområdets finansiering",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/meget-kritisabelt-danske-regioner-mister-40-millioner-til-hjernerystelsesomraadet"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Jobskifte: Erhverv Aarhus snupper Din Avis' direktør",
+      "headline": "Jobskifte: Erhverv Aarhus snupper Din Avis' direktør",
+      "url": "https://dinavis.dk/samfund/ECE19883665/jobskifte-erhverv-aarhus-snupper-din-avis-direktoer/",
+      "publisher": "Din Avis",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-01T10:07:00Z",
+      "summary": "Morten Nystrup forlader 20 år på Jyllands-Posten/Din Avis for at blive direktør i Erhverv Aarhus fra 4. januar 2027, og afløser Poul Dalsgaard."
+    },
+    {
+      "text": "Skatte- og Vækstministeriet skal tage større ansvar for retssikkerheden i skattesager",
+      "headline": "Skatte- og Vækstministeriet skal tage større ansvar for retssikkerheden i skattesager",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15320655/skatte-og-vaekstministeriet-skal-tage-storre-ansvar-for-retssikkerheden-i-skattesager?publisherId=5524343&lang=da",
+      "publisher": "Retssikkerhedsalliancen (via Ritzau)",
+      "section": "Erhverv",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "Bred alliance bakker op om ny arbejdsgruppe om Skatteministeriets procesførelse; borgere/virksomheder anlægger ca. 400 sager årligt mod ministeriet, ministeriet selv kun 20."
+    },
+    {
+      "text": "Detailsalget faldt i oktober",
+      "headline": "Detailsalget faldt i oktober",
+      "url": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=53206",
+      "publisher": "Danmarks Statistik",
+      "section": "Dansk økonomi",
+      "publishedAt": "2026-11-26T00:00:00Z",
+      "summary": "Detailsalget faldt 0,7 pct. fra september til oktober, men 3-måneders-trenden er fortsat op 0,4 pct."
+    },
+    {
+      "text": "Danske datacentre vakler efter Energinet-udelukkelse: »Man kan ikke bygge uden strøm«",
+      "headline": "Danske datacentre vakler efter Energinet-udelukkelse: »Man kan ikke bygge uden strøm«",
+      "url": "https://ing.dk/artikel/danske-datacentre-vakler-efter-energinet-udelukkelse-man-kan-ikke-bygge-uden-stroem",
+      "publisher": "Ingeniøren",
+      "section": "Energi",
+      "publishedAt": "2026-12-01T11:59:18Z",
+      "summary": "Energinet udelukker projekter bagest i tilslutningskøen, inkl. datacentre, fra nærtidig nettilslutning."
+    },
+    {
+      "text": "Elon Musk helped spread a rumor that an AI lab had cracked online banking's encryption. Then Anthropic warned about the locks meant to replace it",
+      "headline": "Elon Musk helped spread a rumor that an AI lab had cracked online banking's encryption. Then Anthropic warned about the locks meant to replace it",
+      "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/",
+      "publisher": "Fortune",
+      "section": "AI",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "summary": "Anthropic offentliggjorde et teoretisk kvanteangreb på NIST's post-kvante-standarder, men kun ved nøglestørrelser langt over reel brug — ingen praktisk konsekvens i dag."
+    },
+    {
+      "text": "AI can predict a patient's risk of death simply by looking at a photograph",
+      "headline": "AI can predict a patient's risk of death simply by looking at a photograph",
+      "url": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html",
+      "publisher": "Medical Xpress",
+      "section": "AI",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "Københavns Universitet-forskere slog klinisk Early Warning Score med 34 pct. i dødelighedsforudsigelse ud fra akutmodtagelsesfotos."
+    },
+    {
+      "text": "Trump Says He 'Stopped A Market Collapse' By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia",
+      "headline": "Trump Says He 'Stopped A Market Collapse' By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia",
+      "url": "https://247wallst.com/investing/2026/12/02/trump-says-he-stopped-a-market-collapse-by-stepping-in-for-jensen-huang-now-the-white-house-is-reportedly-serious-about-a-u-s-government-stake-in-nvidia/",
+      "publisher": "24/7 Wall St.",
+      "section": "AI",
+      "publishedAt": "2026-12-02T09:27:00Z",
+      "summary": "Trump-administrationen overvejer en amerikansk statslig aktiepost i Nvidia; Huang skal for Senatets bankudvalg 3. december."
+    },
+    {
+      "text": "To influencere skal hurtigst muligt fjerne alt indhold med deres børn",
+      "headline": "To influencere skal hurtigst muligt fjerne alt indhold med deres børn",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-02-to-influencere-skal-hurtigst-muligt-fjerne-alt-indhold-med-deres-boern",
+      "publisher": "TV 2",
+      "section": "Danmark",
+      "publishedAt": "2026-12-02T16:55:00Z",
+      "summary": "Datatilsynet beordrer for første gang influencere til at fjerne alt materiale med deres børn efter en GDPR-klage."
+    },
+    {
+      "text": "Der er udsigt til den højeste elpris i 13 år det kommende døgn",
+      "headline": "Der er udsigt til den højeste elpris i 13 år det kommende døgn",
+      "url": "https://www.dr.dk/nyheder/indland/der-er-udsigt-til-den-hoejeste-elpris-i-13-aar-det-kommende-doegn",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-02T15:54:00Z",
+      "summary": "Elpris ventes op til 7,07 kr/kWh i Jylland/Fyn torsdag, højeste siden 2013, pga. lav vindproduktion."
+    },
+    {
+      "text": "United fyrer og fyrer: - De famler i blinde",
+      "headline": "United fyrer og fyrer: - De famler i blinde",
+      "url": "https://sport.tv2.dk/fodbold/2026-12-01-united-fyrer-og-fyrer-de-famler-i-blinde",
+      "publisher": "TV 2",
+      "section": "Sport",
+      "publishedAt": "2026-12-01T20:03:00Z",
+      "summary": "United-fodbolddirektør Jason Wilcox forlader klubben kort efter Pochettinos ansættelse; klubben ligger nr. 19."
+    },
+    {
+      "text": "Marie må droppe ud af skolen, for hendes drøm er gået i opfyldelse",
+      "headline": "Marie må droppe ud af skolen, for hendes drøm er gået i opfyldelse",
+      "url": "https://www.dr.dk/sporten/golf/marie-maa-droppe-ud-af-skolen-hendes-droem-er-gaaet-i-opfyldelse",
+      "publisher": "DR",
+      "section": "Sport",
+      "publishedAt": "2026-11-25T06:33:00Z",
+      "summary": "Marie Eline Madsen (22) forlader NC State for at blive professionel efter LPGA Q-Series; syvende danske kvinde med LPGA-kort."
+    },
+    {
+      "text": "Ulveekspert om nye tal: 'Ketchuppen kommer for alvor ud af flasken'",
+      "headline": "Ulveekspert om nye tal: 'Ketchuppen kommer for alvor ud af flasken'",
+      "url": "https://www.dr.dk/nyheder/indland/ulveekspert-om-nye-tal-ketchuppen-kommer-alvor-ud-af-flasken",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-02T16:10:00Z",
+      "summary": "Danmarks ulvebestand er vokset til ca. 91 ulve i 2025 fra nul for 14 år siden."
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "overlevelsesbias-succeshistorier",
+    "title": "Dem der overlevede, og dem vi aldrig hører fra",
+    "thesis": "En succeshistorie kan aldrig bevise, at den handling den fremhæver er årsagen til succesen — vi ser systematisk mere til dem, der overlevede at gøre det, end til dem, der forsvandt.",
+    "body": [
+      "Statistikeren Abraham Wald blev under krigen bedt om at svare på, hvor bombeflyenes panser skulle forstærkes. Fly der kom hjem var mest hullede ved krop og vinger, mindst ved motorerne. Militæret ville forstærke der, hullerne sad. Wald vendte spørgsmålet om: de hjemvendte fly viste kun, hvilke skader man kunne overleve. Fly ramt i motoren kom aldrig hjem. Panseret skulle sidde, hvor de overlevende ikke var skudt.",
+      "Samme fejl laver vi, når vi læser om en virksomhed, der lykkedes. Vi ser kun dem, der overlevede at gøre præcis det, bogen fremhæver — aldrig den større gruppe, der gjorde det samme og forsvandt. En succeshistorie beskriver kun den overlevende halvdel af eksperimentet."
+    ],
+    "uncertainty": "Hvis fejlende og lykkedes virksomheder lignede hinanden på alle relevante punkter — at overlevelse var tilfældig støj, ikke systematisk selektion — ville pointen miste sin kraft. I forretningslivet er selektionen sjældent så ren.",
+    "topics": [
+      "epistemologi",
+      "statistik",
+      "beslutningstagning"
+    ],
+    "claims": [
+      {
+        "text": "Abraham Wald, a statistician for the Statistical Research Group, concluded WWII aircraft needed more armor where returning planes showed the LEAST damage, not the most, because planes hit in truly vulnerable spots never returned to be inspected",
+        "sourceUrls": [
+          "https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html"
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Making Aircraft Survivable: Abraham Wald's Counterintuitive Armor Theory",
+        "publisher": "Vintage Aviation News",
+        "url": "https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html",
+        "publishedAt": "2026-02-13T00:00:00Z",
+        "kind": "reporting"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-webb-supernova-dust-20261203",
+      "mode": "read",
+      "kind": "Fotoreportage",
+      "status": "new",
+      "title": "Webb shows how supernova dust chronicles star evolution",
+      "creator": "ESA/Webb videnskabsteam",
+      "provider": "ESA/Webb",
+      "url": "https://esawebb.org/news/weic2624/",
+      "availability": "Gratis og offentligt tilgængelig, ingen login",
+      "commitment": "10 minutter",
+      "description": "James Webb-rumteleskopets midt-infrarøde billeder af supernovaresten Cassiopeia A afslører en 'skal-sammensmeltning' kort før stjernens eksplosion og en nyopdaget magnesium-silikat-struktur.",
+      "rationale": "Et rent skift af register fra dagens handels- og AI-stof: officielle NASA/ESA-billeder og en konkret ny opdagelse om, hvordan en stjerne dør, uden nogen forbindelse til hans faglige profil — valgt netop for den kontrast.",
+      "topics": [
+        "astronomi",
+        "rumforskning",
+        "serendipitet"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://cdn.esawebb.org/archives/images/screen/weic2624a.jpg",
+        "credit": "NASA, ESA, CSA, T. Temim (Columbia University), R. Arendt (UMBC), D. Milisavljevic (Purdue University)",
+        "alt": "James Webb-teleskopets billede af supernovaresten Cassiopeia A og dens støvstruktur",
+        "sourceUrl": "https://esawebb.org/news/weic2624/"
+      }
+    },
+    {
+      "id": "rec-cosmos-alignment-commerce-20261203",
+      "mode": "read",
+      "kind": "Essay",
+      "status": "new",
+      "title": "Alignment Through Commerce",
+      "creator": "Connacher Murphy",
+      "provider": "Cosmos Institute",
+      "url": "https://blog.cosmos-institute.org/p/alignment-through-commerce",
+      "availability": "Gratis online",
+      "commitment": "15 minutter",
+      "description": "Essay fra Cosmos Institute (20. november 2026), der argumenterer for, at AI-alignment kan opstå fra markeder med retssikkerhed og omdømmesystemer snarere end central kontrol, via en foreslået markedsplads kaldet 'Silicoase'.",
+      "rationale": "Et substantielt klassisk-liberalt modsvar til regulerings-tilgange i AI-governance-debatten — relevant for hans interesse i AI-etik og magtfordeling, fra den kilde routinen netop holder øje med.",
+      "topics": [
+        "ai-governance",
+        "ai-etik",
+        "klassisk-liberalisme"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-dwarkesh-christiano-20261203",
+      "mode": "listen",
+      "kind": "Podcast",
+      "status": "new",
+      "title": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+      "creator": "Dwarkesh Patel (vært), Paul Christiano (gæst)",
+      "provider": "Dwarkesh Podcast",
+      "url": "https://www.dwarkesh.com/p/paul-christiano-2",
+      "availability": "Gratis, lyd/video, dwarkesh.com og store podcastplatforme",
+      "commitment": "1 time 39 minutter",
+      "description": "Udgivet 16. november 2026. Lederen af Alignment Research Center og OpenAI-bestyrelsesmedlem Paul Christiano argumenterer for, at frontier-laboratorier måske er omkring et år fra AI med kapacitet til alvorlige magtovertagelses-scenarier.",
+      "rationale": "En sober, teknisk funderet advarsel fra en kreditureret insider om AI-governance — direkte til hans interesse i AI-styring, med en konkret, falsificerbar påstand at forholde sig til snarere end vag AI-risiko-snak.",
+      "topics": [
+        "ai-governance",
+        "ai-sikkerhed"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-di-export-jobs-20261203",
+      "mode": "read",
+      "kind": "Analyse",
+      "status": "timely",
+      "title": "En million danske jobs afhænger af eksporten",
+      "creator": "Allan Sørensen",
+      "provider": "Dansk Industri",
+      "url": "https://www.danskindustri.dk/arkiv/analyser/2026/3/en-million-danske-jobs-afhanger-af-eksporten/",
+      "availability": "Gratis online, dansk",
+      "commitment": "15 minutter",
+      "description": "DI-analyse (marts 2026), der viser, at omkring en million danske job er knyttet til eksporten; pharma, skibsbygning og luftfart er over 90 pct. eksportafhængige, Kalundborg og Sønderborg over 50 pct.",
+      "rationale": "Ældre, men timet af dagens tunge eksport- og pharma-stof: kommunalt-niveau-data om netop den koncentrationsrisiko, han vil blive spurgt om i sin nye rådgivningspraksis. Én af højst to anbefalinger, der forlænger dagens nyheder.",
+      "topics": [
+        "eksport",
+        "dansk-industri",
+        "beskaeftigelse"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "verification": 80,
+    "sourceCoverage": 72
+  }
+}
