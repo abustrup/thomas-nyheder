@@ -1,0 +1,1055 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-20261204-001",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:23:38Z",
+  "readingMinutes": 12,
+  "title": "Thomas' Nyheder",
+  "dek": "NSA slår alarm om AI og kryptografi, Danmark binder sig til fransk atomafskrækkelse, og dansk kvantefysik rammer et reelt gennembrud.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "quality": {
+    "verification": 86,
+    "sourceCoverage": 78
+  },
+  "stories": [
+    {
+      "id": "story-nsa-quantum-crypto",
+      "eventKey": "nsa-ai-quantum-crypto-alarm",
+      "section": "Teknologi",
+      "headline": "NSA slår alarm: AI har fundet svagheder i krypteringen internettet hviler på",
+      "primarySourceUrl": "https://ing.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa",
+      "subheadline": "NSA kræver omgående skift til postkvante-kryptografi efter AI-fund – men CIRG og Valsorda strides om hvilken trussel der reelt haster.",
+      "body": [
+        "NSA krævede, sammen med CISA, en »omgående« overgang til kvantesikker kryptografi (ML-KEM/ML-DSA). Begrundelsen er ikke kvantecomputeren, men opdagelser fra AI-selskaber, skriver Ingeniøren. Samme dag bakkede otte techgiganter, heriblandt Anthropic og Cloudflare, op om hurtig NIST-migrering, skriver Computerworld.",
+        "Baggrunden: Anthropic delte 30. november en kvante-algoritme mod ML-KEM/ML-DSA. CIRG kalder omkostningen »galaktisk« og fandt ingen forbedring af klassiske angreb. Valsorda læser NSA anderledes: det akutte er en klassisk svækkelse af 256-bit kurver, fx P-256 og Curve25519."
+      ],
+      "whyItMatters": "Professor Ivan Bjerre Damgård, Aarhus Universitet, vurderer, at situationen ikke er så farlig som alarmen antyder. EU kræver migrering fra 2026, fuld udrulning senest 2030.",
+      "analysis": "CIRG og Valsorda peger på to adskilte trusler: et teoretisk gitterresultat uden praktisk rækkevidde over for en klassisk svaghed i udbredte kurver. Sårbarheden ligger i tempoet for at udfase P-256/Curve25519 – ikke dommedag.",
+      "counterpoint": "Valsorda: alarmen handler om en klassisk svækkelse af P-256/Curve25519, ikke Anthropics gitterangreb, som CIRG kalder ubrugeligt i praksis.",
+      "topics": [
+        "ai",
+        "kvantecomputere",
+        "kryptografi",
+        "cybersikkerhed"
+      ],
+      "entities": [
+        "NSA",
+        "CISA",
+        "NIST",
+        "Anthropic",
+        "Ivan Bjerre Damgård",
+        "Aarhus Universitet",
+        "Filippo Valsorda",
+        "CIRG",
+        "Cloudflare"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 82,
+        "decisionValue": 70,
+        "novelty": 75,
+        "sourceQuality": 85,
+        "personalRelevance": 70,
+        "contrast": 40
+      },
+      "materialFacts": [
+        "NSA og CISA udsendte et fælles opråb om 'omgående' overgang til ML-KEM/ML-DSA, med AI-fund som ny begrundelse for et fremskyndet tidspunkt",
+        "Otte techgiganter bakkede samme dag op om hurtigere NIST-migrering",
+        "Anthropic afslørede 30. november en kvante-algoritme mod modul-gitter-problemer bag ML-KEM/ML-DSA",
+        "CIRG vurderer angrebets omkostning som 'galaktisk' og fandt ingen forbedring i klassiske angreb",
+        "Filippo Valsorda vurderer, at den reelt akutte trussel er en klassisk svækkelse af 256-bit kurver (P-256, Curve25519), ikke gitterresultatet",
+        "Dansk ekspert Ivan Bjerre Damgård (Aarhus Universitet) siger, situationen 'ikke er så farlig' for dansk infrastruktur",
+        "EU kræver migrering til kvantesikker kryptografi fra udgangen af 2026, fuld kritisk-infrastruktur-udrulning senest 2030"
+      ],
+      "claims": [
+        {
+          "text": "NSA, sammen med CISA, krævede en 'omgående' overgang til postkvante-kryptografi (ML-KEM/ML-DSA), og angiver AI-selskabers opdagelser som årsag til det fremskyndede tidspunkt.",
+          "sourceUrls": [
+            "https://ing.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Otte techgiganter (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) bakkede i en fælles udmelding op om hurtigere migrering til NIST's postkvante-standarder.",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/297953"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "EU kræver, at medlemslandene påbegynder migrering til kvantesikker kryptering inden udgangen af 2026, og fuld anvendelse i kritisk infrastruktur senest ved udgangen af 2030.",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/297953"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Anthropic fandt en kvante, kvasi-polynomisk-tids algoritme mod modul-gitter-problemer (Ring-/Module-LWE) bag ML-KEM og ML-DSA; CIRG vurderer omkostningen som 'galaktisk' og fandt ingen forbedring i klassiske angreb.",
+          "sourceUrls": [
+            "https://cirg.org/statements/1/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Filippo Valsorda vurderer ud fra NSA's egen advisory, at den reelle, mere akutte trussel er klassisk og rammer 256-bit elliptiske kurver (P-256, Curve25519), mens han kalder gitterresultatet 'completely theoretical'.",
+          "sourceUrls": [
+            "https://words.filippo.io/nsa-advisory/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Professor Ivan Bjerre Damgård fra Aarhus Universitet vurderer, at situationen ikke er så farlig, efter Anthropics resultater fra 30. november.",
+          "sourceUrls": [
+            "https://ing.dk/artikel/kan-ai-bryde-internettets-kryptering-dansk-topekspert-er-ikke-bekymret"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NSA slår alarm: AI har fundet svagheder i krypteringen internettet hviler på",
+          "publisher": "Ingeniøren",
+          "url": "https://ing.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa",
+          "publishedAt": "2026-12-03T12:55:15Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Kan AI bryde internettets kryptering? Dansk topekspert er ikke bekymret",
+          "publisher": "Ingeniøren",
+          "url": "https://ing.dk/artikel/kan-ai-bryde-internettets-kryptering-dansk-topekspert-er-ikke-bekymret",
+          "publishedAt": "2026-12-01T12:08:31Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Amerikanske myndigheder og tech-giganter i fælles opråb: Skift til kvantesikker kryptering hurtigst muligt",
+          "publisher": "Computerworld.dk",
+          "url": "https://www.computerworld.dk/art/297953",
+          "publishedAt": "2026-12-03T10:07:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "publisher": "CIRG",
+          "url": "https://cirg.org/statements/1/",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "analysis"
+        },
+        {
+          "title": "What to Make of the NSA Advisory",
+          "publisher": "Filippo Valsorda",
+          "url": "https://words.filippo.io/nsa-advisory/",
+          "publishedAt": "2026-12-02T19:03:44Z",
+          "kind": "analysis"
+        }
+      ],
+      "image": {
+        "url": "https://ing.dk/sites/mi/files/styles/open_graph_image_16_9/public/2026-12/ofn.au_.jpg?itok=TiVVqQ_h",
+        "credit": "Illustration: Sebastian Krog Knudsen / Ingeniøren",
+        "alt": "Ivan Bjerre Damgård, professor på Aarhus Universitet",
+        "sourceUrl": "https://ing.dk/artikel/kan-ai-bryde-internettets-kryptering-dansk-topekspert-er-ikke-bekymret"
+      }
+    },
+    {
+      "id": "story-dk-fr-nuclear-deterrence",
+      "eventKey": "denmark-france-nuclear-deterrence-declaration",
+      "section": "Forsvar",
+      "headline": "Fælleserklæring om dansk-fransk samarbejde om nuklear afskrækkelse",
+      "primarySourceUrl": "https://stm.dk/statsministeriet/publikationer/faelleserklaering-om-dansk-fransk-samarbejde-om-nuklear-afskraekkelse",
+      "subheadline": "Danmark og Frankrig har indgået en fælleserklæring om samarbejde om nuklear afskrækkelse og opretter en fælles styringsgruppe – uden at Danmark får egne atomvåben eller ændrer NATO's rolle.",
+      "body": [
+        "Mette Frederiksen og Emmanuel Macron underskrev 3. december en fælleserklæring i Paris om nuklear afskrækkelse, der bygger på partnerskabet fra 2025 og opretter en \"Nuclear Steering Group\" med første møde i Paris.",
+        "Aftalen følger Macrons Île Longue-tale 2. marts, som Danmark accepterede samme dag. Den respekterer Frankrigs uafhængighed og suverænitet og supplerer, erstatter ikke, NATO's atommission og USA/UK-afskrækkelsen."
+      ],
+      "whyItMatters": "Danmark knytter sig tættere til en europæisk atommagt, mens tilliden til USA's sikkerhedsgarantier udfordres i flere europæiske hovedstæder.",
+      "analysis": "Frankrig knytter, uden for NATO's atomkommando, nu Danmark til sin afskrækkelse – en forsikring mod amerikansk tvivl og en test af et ikke-atomart lands rolle.",
+      "counterpoint": "Erklæringen respekterer Frankrigs nukleare uafhængighed og begge landes suverænitet, men siger ikke, hvad det konkret ændrer for Danmarks status som ikke-atomart land.",
+      "topics": [
+        "forsvar",
+        "sikkerhedspolitik",
+        "danmark",
+        "frankrig"
+      ],
+      "entities": [
+        "Mette Frederiksen",
+        "Emmanuel Macron",
+        "Danmark",
+        "Frankrig",
+        "NATO",
+        "Nuclear Steering Group"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 75,
+        "decisionValue": 50,
+        "novelty": 60,
+        "sourceQuality": 95,
+        "personalRelevance": 45,
+        "contrast": 50
+      },
+      "materialFacts": [
+        "Fælleserklæringen blev underskrevet 3. december 2026 i Paris af Mette Frederiksen og Emmanuel Macron",
+        "Erklæringen opretter en 'Nuclear Steering Group', der har holdt sit første møde i Paris",
+        "Samarbejdet bygger på Danmarks og Frankrigs strategiske partnerskab fra 2025",
+        "Baggrunden er Macrons tale om 'Forward Deterrence' ved Île Longue 2. marts, som Danmark accepterede samme dag",
+        "Erklæringen respekterer Frankrigs nukleare uafhængighed og begge landes suverænitet og alliancer",
+        "Samarbejdet er et supplement til, ikke en erstatning for, NATO's nukleare mission og den amerikanske og britiske udvidede afskrækkelse"
+      ],
+      "claims": [
+        {
+          "text": "Mette Frederiksen og Emmanuel Macron underskrev fælleserklæringen 3. december 2026 i Paris.",
+          "sourceUrls": [
+            "https://stm.dk/statsministeriet/publikationer/faelleserklaering-om-dansk-fransk-samarbejde-om-nuklear-afskraekkelse",
+            "https://stm.dk/presse/pressemeddelelser/2026/statsministeren-moedes-med-frankrigs-praesident-for-at-indgaa-aftale-om-nuklear-afskraekkelse"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Erklæringen opretter en 'Nuclear Steering Group' med første møde i Paris, i tråd med det dansk-franske strategiske partnerskab fra 2025.",
+          "sourceUrls": [
+            "https://stm.dk/statsministeriet/publikationer/faelleserklaering-om-dansk-fransk-samarbejde-om-nuklear-afskraekkelse"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Macron holdt en tale om 'Forward Deterrence' ved Île Longue 2. marts, hvor han inviterede europæiske allierede til bilateral strategisk dialog; Danmark accepterede invitationen samme dag.",
+          "sourceUrls": [
+            "https://stm.dk/statsministeriet/publikationer/faelleserklaering-om-dansk-fransk-samarbejde-om-nuklear-afskraekkelse"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Rammen respekterer Frankrigs nukleare uafhængighed samt begge landes suverænitet og alliancer, og er et supplement til NATO's nukleare mission og den amerikanske/britiske udvidede afskrækkelse, ikke en erstatning.",
+          "sourceUrls": [
+            "https://stm.dk/statsministeriet/publikationer/faelleserklaering-om-dansk-fransk-samarbejde-om-nuklear-afskraekkelse"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fælleserklæring om dansk-fransk samarbejde om nuklear afskrækkelse",
+          "publisher": "Statsministeriet",
+          "url": "https://stm.dk/statsministeriet/publikationer/faelleserklaering-om-dansk-fransk-samarbejde-om-nuklear-afskraekkelse",
+          "publishedAt": "2026-12-03T11:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Statsministeren mødes med Frankrigs præsident for at indgå aftale om nuklear afskrækkelse",
+          "publisher": "Statsministeriet",
+          "url": "https://stm.dk/presse/pressemeddelelser/2026/statsministeren-moedes-med-frankrigs-praesident-for-at-indgaa-aftale-om-nuklear-afskraekkelse",
+          "publishedAt": "2026-12-03T11:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Mette_Frederiksen%2C_2025.06.26_%2804%29_%28cropped1%29.jpg/1920px-Mette_Frederiksen%2C_2025.06.26_%2804%29_%28cropped1%29.jpg",
+        "credit": "European Union, 2025 / Frederic Sierakowski (Wikimedia Commons)",
+        "alt": "Mette Frederiksen, statsminister for Danmark, fotograferet ved et EU-topmøde i 2025",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mette_Frederiksen,_2025.06.26_(04)_(cropped1).jpg"
+      }
+    },
+    {
+      "id": "story-nationalbanken-stability",
+      "eventKey": "nationalbanken-finansiel-stabilitet-dec2026",
+      "section": "Makroøkonomi",
+      "headline": "Globale risici understreger behovet for at fastholde robustheden i den finansielle sektor",
+      "primarySourceUrl": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor",
+      "subheadline": "Nationalbankens halvårlige stabilitetsanalyse: globale risici fra statsgæld og AI-gæld er alvorlige, men danske banker er robuste – med konkrete sårbarheder i boligmarked og svineproduktion.",
+      "body": [
+        "Nationalbanken: globalt risikobillede fortsat alvorligt – stigende statsgæld og AI-gæld kan udløse markedsuro. Danske systemiske banker er robuste: likviditet til mindst 4 måneder i hårdt stresscenarie (de fleste 6), og ROE på 15 pct. før skat i 1. halvår, drevet af basisindtjening.",
+        "Boligprisvæksten er spredt til Aarhus (+17 pct. okt.-okt.), hvor mere variabel rente øger rentefølsomheden. Faldende grisepriser kan give tab hos enkelte mindre banker. AI forstærker cybertrusler mod sektoren."
+      ],
+      "whyItMatters": "Robust samlet set, men to navngivne koncentrationsrisici – Aarhus' boliglån og svinesektoren – rammer specifikke banker, ikke systemet.",
+      "analysis": "15 pct. ROE fra basisindtjening er holdbart, men rentefølsomt. 4 måneder er minimum, ikke gennemsnit – spredningen er pointen for tilsynet.",
+      "counterpoint": "Griseproducenters kreditkvalitet er markant forbedret ifølge Nationalbanken, hvilket giver et bedre udgangspunkt end tidligere.",
+      "topics": [
+        "makrooekonomi",
+        "finansiel-stabilitet",
+        "danmark"
+      ],
+      "entities": [
+        "Danmarks Nationalbank",
+        "Aarhus",
+        "Danske systemiske banker"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 55,
+        "novelty": 65,
+        "sourceQuality": 95,
+        "personalRelevance": 40,
+        "contrast": 55
+      },
+      "materialFacts": [
+        "Alle systemiske banker har likviditet til mindst 4 måneder i et hårdt stresscenarie; de fleste har mindst 6 måneder, og alle opfylder LCR- og NSFR-krav med overdækning",
+        "Systemiske institutters resultat før skat var 31 mia. kr. i 1. halvår 2026, svarende til en egenkapitalforrentning på 15 pct. før skat, primært drevet af højere basisindtjening",
+        "Boligpriserne i Aarhus steg 17 pct. fra oktober 2025 til oktober 2026",
+        "En stigende andel af boligudlånet ydes med variabel rente og kort rentebinding, hvilket øger boligejernes rentefølsomhed",
+        "Grisepriserne er faldet markant siden sommeren 2025, hvilket kan give tab på en del af institutternes udlån til griseproducenter i enkelte mellemstore og små banker",
+        "AI forstærker cyberrisici i den finansielle sektor, og risikoen for destruktive cyberangreb mod Danmark er høj",
+        "Globalt fremhæver Nationalbanken stigende statsgæld i store økonomier og eksponeringer mod AI-relateret virksomhedsgæld som kilder til mulig markedsuro"
+      ],
+      "claims": [
+        {
+          "text": "Det globale risikobillede for den finansielle sektor er fortsat alvorligt; stigende statsgæld i store økonomier og eksponeringer mod AI-relateret gæld kan udløse markedsuro med konsekvenser for Danmark.",
+          "sourceUrls": [
+            "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Alle systemiske danske banker har likviditet til mindst 4 måneder i et hårdt stresscenarie, de fleste til mindst 6 måneder, og alle opfylder LCR/NSFR med overdækning.",
+          "sourceUrls": [
+            "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Systemiske institutters egenkapitalforrentning var 15 pct. før skat i 1. halvår 2026, drevet af højere basisindtjening.",
+          "sourceUrls": [
+            "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Boligpriserne i Aarhus steg 17 pct. mellem oktober 2025 og oktober 2026.",
+          "sourceUrls": [
+            "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Faldende grisepriser siden sommeren 2025 kan give tab på en del af institutternes udlån til griseproducenter, især i enkelte mellemstore og små banker, selvom kreditkvaliteten i sektoren er forbedret.",
+          "sourceUrls": [
+            "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "AI forstærker cybertrusler mod den finansielle sektor, og risikoen for destruktive cyberangreb mod Danmark er høj.",
+          "sourceUrls": [
+            "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Globale risici understreger behovet for at fastholde robustheden i den finansielle sektor",
+          "publisher": "Danmarks Nationalbank",
+          "url": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor",
+          "publishedAt": "2026-12-01T07:30:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://www.nationalbanken.dk/media/erqj5uub/189-samfund.jpg?width=1200&height=630&v=1dd7b60cd900eb0&hmac=34f65b80ec3fa8d24ee8e1f9d89eeff91683cb7091203353a651901567a4389d",
+        "credit": "Kilde: Danmarks Nationalbank",
+        "alt": "Globale risici understreger behovet for at fastholde robustheden i den finansielle sektor",
+        "sourceUrl": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor"
+      }
+    },
+    {
+      "id": "story-dk-delta-palantir",
+      "eventKey": "denmark-delta-palantir-alternative",
+      "section": "Forsvar",
+      "headline": "Danmark overvejer ukrainsk Palantir-alternativ som nyt forsvars-system: Kan overhale danske løsninger indenom",
+      "primarySourceUrl": "https://www.computerworld.dk/art/297946",
+      "subheadline": "Ukrainsk-udviklet Delta-system kan udfordre danske favoritter Systematic, Netcompany og Terma om forsvarets nye digitale platform.",
+      "body": [
+        "Folketinget skal snart vælge digital kommandoplatform til forsvaret. Palantir er droppet, og alt pegede på en dansk løsning fra Systematic, Netcompany eller Terma. Nu overvejes ifølge Berlingske også ukrainske Delta, afprøvet i krigen mod Rusland.",
+        "Forsvarsminister Jeppe Bruus (S) og forsvarschef Michael Hyldgaard er åbne for Delta. »Det er kun en fordel at benytte den teknologi, Ukraine benytter,« siger Bruus."
+      ],
+      "whyItMatters": "Sagen handler om en stor kontrakt og rygraden i forsvarets kommandosystem. Et krigsafprøvet ukrainsk system overvejes nu side om side med favoritterne Systematic, Netcompany, Terma.",
+      "analysis": "Delta er kamptestet i krig frem for den salgshistorik, danske leverandører normalt vinder på. Driscolls påstand om, at Delta overgår Maven, er ikke efterprøvet, men symbolikken vejer politisk tungt.",
+      "counterpoint": "Delta er krigstestet, men mangler den salgshistorik, der normalt afgør danske forsvarsudbud.",
+      "topics": [
+        "forsvar",
+        "teknologi",
+        "offentlig-it",
+        "danmark"
+      ],
+      "entities": [
+        "Jeppe Bruus",
+        "Michael Hyldgaard",
+        "Delta",
+        "Palantir",
+        "Dan Driscoll",
+        "Systematic",
+        "Netcompany",
+        "Terma"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 72,
+        "decisionValue": 75,
+        "novelty": 70,
+        "sourceQuality": 65,
+        "personalRelevance": 85,
+        "contrast": 50
+      },
+      "materialFacts": [
+        "Folketinget skal snart træffe beslutning om en ny digital platform til det danske forsvar",
+        "Amerikanske Palantir er tidligere rapporteret droppet fra processen",
+        "Danske Systematic, Netcompany og Terma har hidtil været favoritter til opgaven",
+        "Det ukrainsk udviklede Palantir-alternativ Delta, afprøvet i krigen i Ukraine, overvejes nu også, ifølge Berlingskes kilder",
+        "Tidligere amerikansk hærchef Dan Driscoll citeres for, at Delta på flere områder overgår Palantirs Maven-system",
+        "Forsvarsminister Jeppe Bruus og forsvarschef Michael Hyldgaard bekræfter, at de er åbne for at bruge Delta",
+        "Ingen fast dato er oplyst for parlamentets beslutning"
+      ],
+      "claims": [
+        {
+          "text": "Folketinget skal meget snart beslutte den nye digitale platform til det danske forsvar.",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/297946"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Amerikanske Palantir er droppet, og Systematic, Netcompany og Terma har hidtil været favoritter.",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/297946"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Det ukrainsk udviklede Palantir-alternativ Delta, afprøvet i krigen i Ukraine, overvejes nu også, ifølge Berlingskes kilder.",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/297946"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Tidligere amerikansk hærchef Dan Driscoll citeres for, at Delta på flere områder overgår Palantirs Maven-system.",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/297946"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Forsvarsminister Jeppe Bruus oplyser, at han er åben for at bruge Delta i det danske forsvar: 'I virkeligheden er det kun en fordel at få mulighed for at benytte sig af den teknologi, som Ukraine benytter sig af.'",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/297946"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Danmark overvejer ukrainsk Palantir-alternativ som nyt forsvars-system: Kan overhale danske løsninger indenom",
+          "publisher": "Computerworld.dk",
+          "url": "https://www.computerworld.dk/art/297946",
+          "publishedAt": "2026-12-03T07:13:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://www.computerworld.dk/fil/244201?width=1200&height=630&focus=1",
+        "credit": "Kilde: Computerworld.dk",
+        "alt": "Danmark overvejer ukrainsk Palantir-alternativ som nyt forsvars-system: Kan overhale danske løsninger indenom",
+        "sourceUrl": "https://www.computerworld.dk/art/297946"
+      }
+    },
+    {
+      "id": "story-sparrow-quantum",
+      "eventKey": "sparrow-quantum-spin-photon-entanglement",
+      "section": "Kvanteteknologi",
+      "headline": "Sparrow Quantum demonstrates high-fidelity spin-photon entanglement on demand, tackling a key bottleneck in scaling quantum computers",
+      "primarySourceUrl": "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers",
+      "subheadline": "Dansk kvanteselskab viser enhed, der skaber højkvalitets sammenfiltret lys on demand – et skridt mod langt mere hardware-effektive kvantecomputere.",
+      "body": [
+        "Sparrow Quantum fra København har med Niels Bohr Institutet og Ruhr-Universität Bochum vist en spin-foton-enhed, hvor alle nøglemål samtidig når 90 procent eller mere.",
+        "Hidtil krævede fotonisk kvantecomputing mange upræcise fotonkilder koblet sammen. Én deterministisk kilde kan erstatte 100-1.000 af disse, og fordelen vokser med skalaen."
+      ],
+      "whyItMatters": "Flaskehalsen i skalering af fotoniske kvantecomputere har været mangel på pålidelige, on-demand sammenfiltrede lyskilder. Én enhed, der klarer alle mål samtidig, reducerer hardwaremængden markant.",
+      "analysis": "Fundet bygger på Sparrows kommercielle fotonteknologi, men er kun fremlagt som et arXiv-preprint, endnu ikke fagfællebedømt. CEO Peter Lodahl kalder det en mulig ændring af økonomien i skalering af kvantecomputere.",
+      "counterpoint": "Resultatet er kun et arXiv-preprint, endnu ikke fagfællebedømt, og de 90+ pct.-metrikker er bredere end det, resumeet isoleret dokumenterer.",
+      "topics": [
+        "quantum",
+        "deeptech",
+        "danmark",
+        "forskning"
+      ],
+      "entities": [
+        "Sparrow Quantum",
+        "Peter Lodahl",
+        "Niels Bohr Institute",
+        "Ruhr-Universität Bochum"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 55,
+        "novelty": 85,
+        "sourceQuality": 85,
+        "personalRelevance": 90,
+        "contrast": 55
+      },
+      "materialFacts": [
+        "Alle centrale ydelsesmål rammer samtidig mindst 90 pct. i en enkelt enhed – første gang for denne type kilde",
+        "Enheden bestod også testen for genuin kvanteadfærd (Bell-ulighedsbrud), som ingen tidligere solid-state-kilde af denne type har klaret",
+        "Forskerne anslår, at en enkelt deterministisk kilde kan erstatte ca. 100-1.000 konventionelle multiplexede fotonkilder, med stigende fordel ved skalering",
+        "Samarbejde mellem Sparrow Quantum, Niels Bohr Institutet og Ruhr-Universität Bochum",
+        "Resultatet er publiceret som arXiv-preprint, indsendt 30. november 2026, endnu ikke fagfællebedømt"
+      ],
+      "claims": [
+        {
+          "text": "Sparrows spin-foton-enhed rammer mindst 90 pct. på alle centrale ydelsesmål i en enkelt enhed, og dens lys bestod Bell-uligheds-testen for genuin kvanteadfærd for første gang for en kilde af denne type.",
+          "sourceUrls": [
+            "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers",
+            "https://arxiv.org/abs/2611.40634"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Peter Lodahl, CEO og grundlægger af Sparrow Quantum: 'Deterministic entangled spin-photon interfaces could change the economics of scaling quantum computers and networked quantum computers.'",
+          "sourceUrls": [
+            "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Forskerne anslår, at en enkelt kilde af denne type kan erstatte ca. 100-1.000 konventionelle multiplexede fotonkilder, med voksende fordel ved skalering.",
+          "sourceUrls": [
+            "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Samarbejdet involverer Sparrow Quantum, Niels Bohr Institutet og Ruhr-Universität Bochum.",
+          "sourceUrls": [
+            "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sparrow Quantum demonstrates high-fidelity spin-photon entanglement on demand, tackling a key bottleneck in scaling quantum computers",
+          "publisher": "Sparrow Quantum",
+          "url": "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers",
+          "publishedAt": "2026-12-02T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Deterministic Multiphoton Entanglement Towards Fault Tolerance",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40634",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.prod.website-files.com/6721f6603ca1e674e1539dfb/6b0fd4892efd8a4ab860f68e_sparrow-entanglement-web-hero.jpg",
+        "credit": "Kilde: Sparrow Quantum",
+        "alt": "Sparrow Quantums laboratorie-/enhedsbillede for spin-foton-entanglement-forsøget",
+        "sourceUrl": "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers"
+      }
+    },
+    {
+      "id": "story-nepal-flood-tolls",
+      "eventKey": "nepal-trishuli-flood-death-toll-5366",
+      "section": "Udland",
+      "headline": "Nepal declares dead 3,915 people missing after flood",
+      "primarySourceUrl": "https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868877",
+      "subheadline": "Nepal erklærer 3.915 forsvundne for døde efter augustflodbølgen – myndighederne advarer selv om, at tallet ikke uden videre kan lægges sammen med tidligere fund.",
+      "body": [
+        "Nepal erklærede 3. december 3.915 forsvundne for døde efter oversvømmelsen 26. august, hvor et kollaps af is og klippe sendte en flodbølge gennem Nuwakot-distriktet. Myndighederne advarer selv om, at tallet ikke uden videre kan lægges sammen med 1.451 tidligere fundne lig, da der kan være overlap – samlet er det officielle dødstal i begge lande nu tæt på 4.000.",
+        "623 af de døde er udenlandske borgere fra 19 lande, flest Indien og Kina, som selv opererer med 43 døde og 519 forsvundne på sin side. Nepal forkortede i oktober ventetiden for dødserklæringer fra 12 år til seks uger."
+      ],
+      "whyItMatters": "Lovændringen, ikke en ny dødsbølge, forklarer stigningen. Katastrofemyndighedens leder understreger selv, at optællingen er usikker.",
+      "analysis": "Tallet er administrativt, ikke en eskalering: myndighederne har fået redskaber til at afslutte sager fra august, men advarer selv om, at det præcise dødstal forbliver usikkert.",
+      "topics": [
+        "klima",
+        "naturkatastrofe",
+        "asien",
+        "humanitaer"
+      ],
+      "entities": [
+        "Nepal",
+        "Balendra Shah",
+        "Kina"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 88,
+        "decisionValue": 55,
+        "novelty": 70,
+        "sourceQuality": 72,
+        "personalRelevance": 35,
+        "contrast": 92
+      },
+      "materialFacts": [
+        "Nepal erklærede 3. december 3.915 forsvundne for døde efter flodbølgen 26. august",
+        "Myndighederne har tidligere bekræftet 1.451 døde (112 identificerede), men advarer selv om muligt overlap med de nye 3.915 – samlet er det officielle dødstal i begge lande nu tæt på 4.000, ikke en ligetil sammentælling",
+        "623 af de døde er udenlandske borgere fra 19 lande: flest fra Indien (213), Kina (85), USA (69), Ukraine (54) og Malaysia (54)",
+        "Kina opererer med et separat dødstal på sin side af grænsen: 43 døde og 519 forsvundne",
+        "Nepal ændrede i oktober loven, så ventetiden for at erklære forsvundne døde blev forkortet fra 12 år til cirka seks uger",
+        "Premierminister Balendra Shah kaldte floden en advarsel til verden om klimaforandringer i en FN-tale i september",
+        "Genopbygningen anslås til 4,78 mia. dollar"
+      ],
+      "claims": [
+        {
+          "text": "Nepal erklærede 3. december 2026 formelt 3.915 forsvundne personer døde efter augustflodbølgen.",
+          "sourceUrls": [
+            "https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868877"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Myndighederne advarer selv om, at de 3.915 nyligt erklærede ikke uden videre kan lægges sammen med de 1.451 tidligere bekræftede døde (112 identificerede), da der kan være overlap mellem fundene; det officielle dødstal i begge lande er nu samlet tæt på 4.000.",
+          "sourceUrls": [
+            "https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868877"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "623 af de døde er udenlandske borgere fra 19 lande, med den største gruppe fra Indien (213) og Kina (85).",
+          "sourceUrls": [
+            "https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868877"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Kina opererer med et separat dødstal på sin side af grænsen: 43 døde og 519 forsvundne.",
+          "sourceUrls": [
+            "https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868877"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Nepal ændrede i oktober 2026 loven om, hvor lang tid der skal gå, før en forsvunden person kan erklæres død, fra 12 år til cirka seks uger.",
+          "sourceUrls": [
+            "https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868877"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Genopbygningsomkostningerne efter floden anslås til 4,78 mia. dollar.",
+          "sourceUrls": [
+            "https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868877"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nepal declares dead 3,915 people missing after flood",
+          "publisher": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868877",
+          "publishedAt": "2026-12-03T16:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://img.taipeitimes.com/images/2026/12/04/P05-261204-305.jpg",
+        "credit": "Foto: AFP (Kilde: Taipei Times)",
+        "alt": "En mand ser på resterne efter oversvømmelsen ved Trishuli i Nepals Nuwakot-distrikt",
+        "sourceUrl": "https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868877"
+      }
+    },
+    {
+      "id": "story-habeck-green-therma",
+      "eventKey": "robert-habeck-green-therma-bestyrelse",
+      "section": "Erhverv",
+      "headline": "Tidligere tysk vicekansler skal styrke dansk energiselskabs satsning i Tyskland",
+      "primarySourceUrl": "https://www.altinget.dk/erhverv/navnenyt/tidligere-tysk-vicekansler-skal-styrke-dansk-energiselskabs-satsning-i-tyskland",
+      "subheadline": "Robert Habeck, Tysklands tidligere vicekansler og klima- og økonomiminister, indtræder i bestyrelsen for det danske geotermiselskab Green Therma, der satser hårdt på det tyske marked.",
+      "body": [
+        "Tysklands tidligere vicekansler og klima- og økonomiminister Robert Habeck bliver bestyrelsesmedlem i det danske geotermiselskab Green Therma, der satser internationalt med Tyskland som nøglemarked.",
+        "Habeck har gennem mange år haft tætte bånd til Danmark. Jørgen Peter Rasmussen er stifter af Green Therma."
+      ],
+      "whyItMatters": "Habecks fortid som tysk klima- og økonomiminister giver politisk tyngde i netop det marked, Green Therma vil erobre.",
+      "analysis": "Udnævnelsen signalerer, at dansk geotermi søger eksport ud over hjemmemarkedet og bruger tunge udenlandske navne som døråbnere. Effekten på reelle kontrakter afhænger af Habecks faktiske engagement.",
+      "counterpoint": "Habeck har ingen formel magt i tysk energipolitik længere; posten handler om netværk, ikke indflydelse – effekten er uprøvet.",
+      "topics": [
+        "who-is-moving",
+        "energi",
+        "geotermi",
+        "erhverv"
+      ],
+      "entities": [
+        "Robert Habeck",
+        "Green Therma",
+        "Jørgen Peter Rasmussen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 30,
+        "novelty": 80,
+        "sourceQuality": 70,
+        "personalRelevance": 15,
+        "contrast": 65
+      },
+      "materialFacts": [
+        "Robert Habeck, Tysklands tidligere vicekansler og klima- og økonomiminister, er udpeget til bestyrelsen i Green Therma",
+        "Udnævnelsen sker som led i Green Thermas internationale ekspansion, hvor Tyskland er et af de vigtigste strategiske markeder",
+        "Habeck har gennem mange år haft tætte bånd til Danmark",
+        "Jørgen Peter Rasmussen er stifter af Green Therma"
+      ],
+      "claims": [
+        {
+          "text": "Robert Habeck er udpeget til bestyrelsen i Green Therma.",
+          "sourceUrls": [
+            "https://www.altinget.dk/erhverv/navnenyt/tidligere-tysk-vicekansler-skal-styrke-dansk-energiselskabs-satsning-i-tyskland"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Udnævnelsen er led i Green Thermas internationale ekspansion med Tyskland som et vigtigt marked.",
+          "sourceUrls": [
+            "https://www.altinget.dk/erhverv/navnenyt/tidligere-tysk-vicekansler-skal-styrke-dansk-energiselskabs-satsning-i-tyskland"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Habeck har gennem mange år haft tætte bånd til Danmark.",
+          "sourceUrls": [
+            "https://www.altinget.dk/erhverv/navnenyt/tidligere-tysk-vicekansler-skal-styrke-dansk-energiselskabs-satsning-i-tyskland"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Jørgen Peter Rasmussen er stifter af Green Therma.",
+          "sourceUrls": [
+            "https://www.altinget.dk/erhverv/navnenyt/tidligere-tysk-vicekansler-skal-styrke-dansk-energiselskabs-satsning-i-tyskland"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tidligere tysk vicekansler skal styrke dansk energiselskabs satsning i Tyskland",
+          "publisher": "Altinget",
+          "url": "https://www.altinget.dk/erhverv/navnenyt/tidligere-tysk-vicekansler-skal-styrke-dansk-energiselskabs-satsning-i-tyskland",
+          "publishedAt": "2026-12-02T13:15:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://legacy.altinget.dk/images/f60aaab1-303c-4547-8542-57c95bac34ca.jpeg",
+        "credit": "Kilde: Altinget",
+        "alt": "Tidligere tysk vicekansler skal styrke dansk energiselskabs satsning i Tyskland",
+        "sourceUrl": "https://www.altinget.dk/erhverv/navnenyt/tidligere-tysk-vicekansler-skal-styrke-dansk-energiselskabs-satsning-i-tyskland"
+      }
+    },
+    {
+      "id": "story-dk-handball-em-spain",
+      "eventKey": "dk-haandbold-em-spanien-aabner",
+      "section": "Sport",
+      "headline": "KARAKTERER Dansk playmaker og keeper stråler i storsejr over Spanien",
+      "primarySourceUrl": "https://www.dr.dk/sporten/karakterer-dansk-playmaker-straalede-i-storsejr-over-spanien",
+      "subheadline": "Danmark fik en drømmestart på EM 2026 med 36-23 over Spanien – Helena Elver og Anna Kristensen fik topkarakteren 12, landstræner Helle Thomsen 10.",
+      "body": [
+        "Danmarks håndboldkvinder fik en drømmestart på EM 2026: 36-23 over Spanien i åbningskampen – kampen, eksperterne på forhånd kaldte gruppefinalen. Det danske angreb sprudlede fra start, og det satte sig tydelige spor i karakterbogen bagefter.",
+        "Helena Elver spillede 40 minutter og var involveret i 15 af Danmarks 36 mål – otte egne scoringer – og fik topkarakteren 12. Anna Kristensen leverede 16 redninger og 47 procents redningsprocent, blev kampens spiller og fik samme topkarakter. Landstræner Helle Thomsen fik 10 for et velafstemt hold."
+      ],
+      "whyItMatters": "Det var sejr over den modstander, der på forhånd blev udråbt til gruppefinalen – og den endte med 13 mål i forskel. Et stærkt afsæt før resten af EM-gruppespillet.",
+      "analysis": "Elvers fart og styring gav angrebet ekstra tand, mens Kristensen lukkede ned for Spaniens topskytte Danila Delgado, der kun nåede 7 mål på 15 skud.",
+      "topics": [
+        "sport",
+        "haandbold",
+        "danske-landshold",
+        "em"
+      ],
+      "entities": [
+        "Helena Elver",
+        "Anna Kristensen",
+        "Helle Thomsen",
+        "Spanien",
+        "Danila Delgado"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 40,
+        "novelty": 70,
+        "sourceQuality": 90,
+        "personalRelevance": 75,
+        "contrast": 50
+      },
+      "materialFacts": [
+        "Danmark vandt EM-åbningskampen over Spanien 36-23",
+        "Helena Elver: 8 egne mål, involveret i 15 af Danmarks 36 mål på 40 minutter, karakter 12/12",
+        "Anna Kristensen: 16 redninger, 47% redningsprocent, kampens spiller, karakter 12/12",
+        "Helle Thomsen (landstræner): karakter 10/12 for holdets taktiske opsætning",
+        "Spaniens topskytte Danila Delgado fik 7 mål på 15 afslutninger"
+      ],
+      "claims": [
+        {
+          "text": "Danmark besejrede Spanien 36-23 i EM-åbningskampen.",
+          "sourceUrls": [
+            "https://www.dr.dk/sporten/karakterer-dansk-playmaker-straalede-i-storsejr-over-spanien"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Helena Elver var involveret i 15 af Danmarks mål, heraf 8 egne scoringer, på 40 minutter, og fik karakteren 12.",
+          "sourceUrls": [
+            "https://www.dr.dk/sporten/karakterer-dansk-playmaker-straalede-i-storsejr-over-spanien"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Anna Kristensen noterede sig for 16 redninger og 47% redningsprocent, blev kampens spiller og fik karakteren 12.",
+          "sourceUrls": [
+            "https://www.dr.dk/sporten/karakterer-dansk-playmaker-straalede-i-storsejr-over-spanien"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Landstræner Helle Thomsen fik karakteren 10 for holdets taktiske opsætning.",
+          "sourceUrls": [
+            "https://www.dr.dk/sporten/karakterer-dansk-playmaker-straalede-i-storsejr-over-spanien"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Spaniens topscorer Danila Delgado fik 7 mål på 15 afslutninger.",
+          "sourceUrls": [
+            "https://www.dr.dk/sporten/karakterer-dansk-playmaker-straalede-i-storsejr-over-spanien"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "KARAKTERER Dansk playmaker og keeper stråler i storsejr over Spanien",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/sporten/karakterer-dansk-playmaker-straalede-i-storsejr-over-spanien",
+          "publishedAt": "2026-12-03T19:40:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/0rbl3gpe/topbillede-karakterer_crop001.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Foto: Bo Amstrup/Ritzau Scanpix (Kilde: DR)",
+        "alt": "Helena Elver i aktion mod Spanien ved EM 2026",
+        "sourceUrl": "https://www.dr.dk/sporten/karakterer-dansk-playmaker-straalede-i-storsejr-over-spanien"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Microsoft Danmark ansætter ny chef",
+      "headline": "Microsoft Danmark ansætter ny chef",
+      "url": "https://www.dr.dk/nyheder/seneste/microsoft-danmark-ansaetter-ny-chef",
+      "publisher": "DR",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-03T11:27:00Z",
+      "summary": "Ingrid Mjøen bliver ny landechef for Microsoft Danmark og Island fra 1. januar, efter at stillingen har stået tom siden maj."
+    },
+    {
+      "text": "As the deadline approaches, US tariffs on steel and aluminium derivatives remain too high",
+      "headline": "As the deadline approaches, US tariffs on steel and aluminium derivatives remain too high",
+      "url": "https://www.socialistsanddemocrats.eu/newsroom/deadline-approaches-us-tariffs-steel-and-aluminium-derivatives-remain-too-high",
+      "publisher": "S&D Group, Europa-Parlamentet",
+      "section": "EU-handel",
+      "publishedAt": "2026-12-02T11:00:00Z",
+      "summary": "Kommissionens lovpligtige rapport viser, at næsten 25 pct. af stål- og aluminiumsderivater stadig ligger over USA's 15 pct.-toldloft, med frist 31. december."
+    },
+    {
+      "text": "Regeringen skærer i sin egen satsning på AI-regnekraft",
+      "headline": "Regeringen skærer i sin egen satsning på AI-regnekraft",
+      "url": "https://www.danskindustri.dk/brancher/di-digital/nyhedsarkiv/nyheder/2026/12/finanslov-2027/",
+      "publisher": "Dansk Industri",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-02T11:00:00Z",
+      "summary": "DI kritiserer, at finanslov 2027 flytter 90 mio. kr. årligt fra AI-regnekraft og EU-gigafabrikker til grøn opvarmning og elbiler."
+    },
+    {
+      "text": "Novo cuts jobs at product strategy arm in Denmark",
+      "headline": "Novo cuts jobs at product strategy arm in Denmark",
+      "url": "https://www.investing.com/news/stock-market-news/novo-cuts-jobs-at-product-strategy-arm-in-denmark-5059307",
+      "publisher": "Investing.com",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-01T17:15:00Z",
+      "summary": "Novo Nordisk skærer job i sin danske produkt- og portefølje-strategiafdeling, del af en nedskæring på ca. 13.000 stillinger over et år."
+    },
+    {
+      "text": "Folketinget vedtager 18-års aldersgrænse for solariebrug",
+      "headline": "Folketinget vedtager 18-års aldersgrænse for solariebrug",
+      "url": "https://www.dr.dk/nyheder/indland/folketinget-vedtager-18-aars-aldersgraense-solariebrug",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-03T10:40:00Z",
+      "summary": "Bred folketingsflertal vedtager 18-års mindstealder for solariebrug fra 2028, efter at 20 pct. af 15-17-årige har brugt solarium det seneste år."
+    },
+    {
+      "text": "Hackere har haft adgang til JP/Politikens Hus' kundedatabase",
+      "headline": "Hackere har haft adgang til JP/Politikens Hus' kundedatabase",
+      "url": "https://www.dr.dk/nyheder/indland/hackere-har-haft-adgang-til-jp-politikens-hus-kundedatabase",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-03T19:49:00Z",
+      "summary": "Navne, mails og betalingsmetoder for abonnenter på Politiken, Jyllands-Posten og Ekstra Bladet var tilgængelige for hackere; betalingskortoplysninger blev ikke berørt."
+    },
+    {
+      "text": "Topfigur i Balkans underverden anholdt: Dansk politi har spillet central rolle",
+      "headline": "Topfigur i Balkans underverden anholdt: Dansk politi har spillet central rolle",
+      "url": "https://www.dr.dk/nyheder/indland/topfigur-i-balkans-underverden-anholdt-dansk-politi-har-spillet-central-rolle",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-02T14:07:00Z",
+      "summary": "Dansk NSK har leveret dokumentation til Montenegros anholdelse af et par, der knyttes til 395 kg kokain smuglet til Danmark."
+    },
+    {
+      "text": "Tiger Woods har været helt nede. Nu prøver han igen",
+      "headline": "Tiger Woods har været helt nede. Nu prøver han igen",
+      "url": "https://www.dr.dk/sporten/golf/tiger-woods-har-vaeret-helt-nede-nu-proever-han-igen",
+      "publisher": "DR",
+      "section": "Sport",
+      "publishedAt": "2026-12-03T13:03:00Z",
+      "summary": "Tiger Woods er tilbage i turneringsgolf efter 867 dage, nu ved Hero World Challenge på Bahamas, efter ryg- og achillesskader."
+    },
+    {
+      "text": "Ikke sket i 105 år: Pochettino skriver sort historie i Manchester United",
+      "headline": "Ikke sket i 105 år: Pochettino skriver sort historie i Manchester United",
+      "url": "https://www.plbold.dk/nyhed/ikke-sket-i-105-aar-pochettino-skriver-sort-historie-i-manchester-united/",
+      "publisher": "PLbold.dk",
+      "section": "Sport",
+      "publishedAt": "2026-12-03T07:31:00Z",
+      "summary": "Pochettino er den første United-manager siden 1921 til at tabe sine første tre ligakampe, efter nederlag til Liverpool, Brentford og Newcastle."
+    },
+    {
+      "text": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "headline": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+      "publisher": "ScienceDaily",
+      "section": "Videnskab",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "summary": "Et trippelstjernesystem 28 lysår fra Jorden strider mod gængse teorier om stjerners livscyklus, erkender forskerne bag fundet."
+    },
+    {
+      "text": "Drone attack hits aid workers' guest house in South Darfur",
+      "headline": "Drone attack hits aid workers' guest house in South Darfur",
+      "url": "https://www.radiotamazuj.org/en/news/article/drone-attack-aid-workers-guest-house-in-south-darfur",
+      "publisher": "Radio Tamazuj",
+      "section": "Udland",
+      "publishedAt": "2026-12-03T02:00:00Z",
+      "summary": "En dronestrejke ramte et gæstehus for FN- og nødhjælpspersonale i Nyala i Sudan, mens De Forenede Arabiske Emirater har trukket sig fra den internationale 'Quad'-mæglergruppe om konflikten."
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "korrelation-kausalitet-fripas",
+    "title": "Når »korrelation er ikke kausalitet« bliver en måde at undgå at tænke på",
+    "thesis": "Sætningen »korrelation er ikke kausalitet« er korrekt, men bruges oftest som et fripas til at afvise en sammenhæng uden at vurdere, hvor stærk eller konsistent den faktisk er.",
+    "body": [
+      "Sætningen er et logisk faktum, ikke en analyse. Epidemiologer, der aldrig kan køre et randomiseret forsøg på hele befolkninger, har i årtier brugt kriterier som styrke, konsistens over flere studier, en logisk tidsrækkefølge og en dosis-respons-sammenhæng til alligevel at nå frem til forsigtige kausale slutninger.",
+      "Når sætningen bruges i en debat uden at disse kriterier overvejes, er den ikke et argument – det er en måde at stoppe tænkningen, lige før den bliver ubekvem. Det gælder lige så ofte dem, der ønsker en sammenhæng væk, som dem, der ønsker den bekræftet."
+    ],
+    "uncertainty": "Hvis det viste sig, at disse kriterier systematisk fører forskere til forkerte kausale slutninger oftere end et skeptisk »korrelation er ikke kausalitet« ville gøre, var min pointe forkert – at kriterierne er værd at bruge frem for blot at afvise.",
+    "topics": [
+      "epistemologi",
+      "videnskabsteori",
+      "statistik"
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-piie-blue-tsunami-tariffs",
+      "mode": "read",
+      "kind": "Essay",
+      "status": "available",
+      "title": "After the Blue Tsunami: Getting rid of Trump's tariffs",
+      "creator": "Alan Wm. Wolff",
+      "provider": "Peterson Institute for International Economics",
+      "url": "https://www.piie.com/blogs/realtime-economics/2026/after-blue-tsunami-getting-rid-trumps-tariffs",
+      "availability": "Gratis, uden login, på PIIE's blog Realtime Economics (udgivet 16. november 2026)",
+      "commitment": "Cirka 8 minutters læsning",
+      "description": "Wolff fra PIIE analyserer, hvorfor de nye demokratiske kongresmajoriteter ikke har stemmerne til at omstøde et præsidentielt veto. Han kortlægger alternative veje: brede pakkeløsninger, en smal model for Canada-tarifferne, og domstolsspor.",
+      "rationale": "Som handelspolitisk topchef får du den nøgterne juridisk-politiske virkelighed bag overskrifterne: tarifferne forsvinder ikke, bare fordi magten skifter hænder. Wolffs kortlægning giver dig et solidt grundlag for at vurdere, hvor hurtigt en afvikling faktisk kan ske.",
+      "topics": [
+        "handelspolitik",
+        "tariffer",
+        "usa-kongres"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-ainews-math-proofs",
+      "mode": "read",
+      "kind": "AI-briefing",
+      "status": "available",
+      "title": "Math Proofs Are Landing Faster Than We Can Read Them",
+      "creator": "swyx / Latent Space",
+      "provider": "Latent Space (AI News)",
+      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+      "availability": "Gratis artikel/nyhedsbrev, uden login (udgivet 25. november 2026)",
+      "commitment": "Cirka 20 minutters læsning",
+      "description": "Swyx samler novembers bølge af AI-assisterede matematikresultater: en Lean-verificeret, men endnu ubekræftet bevisclaim for Riemannhypotesen, samt konkurrerende VP≠VNP-beviser fra OpenAI og Anthropic.",
+      "rationale": "Du følger AI-udviklingen fra forretningssiden, men her er selve forskningsfronten: tempoet er nu så højt, at selv fagfolk kæmper for at fordøje et bevis, før det næste lander – et skarpt billede af, hvor hurtigt AI flytter grænserne for, hvad mennesker overhovedet kan nå at verificere.",
+      "topics": [
+        "ai",
+        "deeptech",
+        "matematik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-pga-tour-fitz26",
+      "mode": "watch",
+      "kind": "Dokumentar",
+      "status": "new",
+      "title": "The Year the Fitzpatrick Brothers Changed Everything | Fitz 26",
+      "creator": "PGA Tour Studios",
+      "provider": "PGA Tour (YouTube)",
+      "url": "https://www.youtube.com/watch?v=s_rMQC9YEhE",
+      "availability": "Gratis på PGA Tours officielle YouTube-kanal; genudsendes på NBC 13. december 2026",
+      "commitment": "En udgivelse i Seasons-dokumentarserien, ses i eget tempo",
+      "description": "PGA Tour Studios' 'Fitz 26' – del af Seasons-dokumentarserien – følger Matt og Alex Fitzpatricks gennembrudssæson: fælles sejr ved Zurich Classic, der sikrede Alex hans Tour-kort, og Matts klatring til verdensranglistens nr. 3.",
+      "rationale": "Golf, brødre og familiedrama uden de store armbevægelser – ægte, uopdyrket sportsfortælling gennem et fælles interview med brødrene og deres familie. Oplagt til en rolig morgenstund.",
+      "topics": [
+        "golf",
+        "sport",
+        "fitzpatrick"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://i.ytimg.com/vi/s_rMQC9YEhE/maxresdefault.jpg",
+        "credit": "Kilde: PGA Tour",
+        "alt": "Matt og Alex Fitzpatrick i dokumentaren Fitz 26",
+        "sourceUrl": "https://www.youtube.com/watch?v=s_rMQC9YEhE"
+      }
+    },
+    {
+      "id": "rec-netflix-basquiat-doc",
+      "mode": "watch",
+      "kind": "Dokumentar",
+      "status": "upcoming",
+      "title": "Jean-Michel Basquiat",
+      "creator": "Quinn Whitney Wilson, Viridiana Lieberman",
+      "provider": "Netflix",
+      "url": "https://www.netflix.com/title/82820725",
+      "availability": "Netflix-abonnement, global premiere 11. december 2026",
+      "commitment": "Spillefilmslang dokumentar, ses når det passer",
+      "description": "Netflix' 'Jean-Michel Basquiat' er den første dokumentar godkendt af kunstnerens dødsbo. Instrueret af Quinn Whitney Wilson og Viridiana Lieberman, bygger filmen på nye interviews med familie og venner samt aldrig-før-sete værker og arkivmateriale.",
+      "rationale": "Et spring helt væk fra handelspolitik og sport: en autoriseret, familiefortalt opgør med myten om Basquiat, til fordel for mennesket bag. Filmen vandt prisen for bedste klip i en dokumentarfilm på Tribeca i 2026 – en oplagt seriøs afstikker uden for din normale boble.",
+      "topics": [
+        "kunst",
+        "kultur",
+        "serendipitet"
+      ],
+      "isFeatured": false
+    }
+  ]
+}
