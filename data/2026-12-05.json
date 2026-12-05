@@ -1,0 +1,772 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-20261205-001",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T05:47:58Z",
+  "readingMinutes": 12,
+  "title": "Thomas' Nyheder",
+  "dek": "Nvidia-topchef indrømmer under ed, at chips er smuglet til Kina, danske kraftværker kæmper med samtidige nedbrud og rekordhøj elpris, og TV 2 får konstitueret ny direktør efter dokumentar-kritik.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-huang-chip-smuggling-20261205",
+      "eventKey": "jensen-huang-congress-chip-smuggling-admission",
+      "section": "Teknologi & handelspolitik",
+      "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+      "primarySourceUrl": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "subheadline": "Nvidia-topchefen vendte under en kongreshøring sin tidligere afvisning af chip-smugling til Kina om til en indrømmelse",
+      "body": [
+        "Nvidia-topchef Jensen Huang ændrede kurs under en kongreshøring først i december. Efter måneder med afvisning af anklager om chip-smugling til Kina sagde han under ed, at han nu tror, Nvidia-chips er smuglet til Kina. Kongresmedlem Gregory Meeks opsummerede: »Mr. Huang admitted under oath that he now agrees that some NVIDIA chips had been diverted to China.«",
+        "Sagen drejer sig blandt andet om cloud-selskabet Megaspeed i Singapore. Den lukkede høring 1. december i Repræsentanternes Hus' udenrigsudvalg og Kina-udvalg handlede om tilsynet med amerikansk eksportkontrol over for Kina."
+      ],
+      "whyItMatters": "For virksomheder mellem USA, Kina og Europa er indrømmelsen et vendepunkt: Den centrale leverandør bag amerikansk AI-hardware har afvist, at kontrollen kunne omgås. Nu siger han det selv under ed — medvind for Kongressen til at stramme reglerne.",
+      "analysis": "Sagen viser, hvor skrøbelig eksportkontrol er, når den afhænger af selvrapportering fra dem, den skal kontrollere. En lempelig linje hos én leverandør kan undergrave et helt kontrolregime — og opstramninger kommer typisk brat.",
+      "counterpoint": "Hverken Nvidia eller Huang er dømt for noget ulovligt. Huang har ikke indrømmet bevidst medvirken — kun at han nu tror, at diversion er sket.",
+      "topics": [
+        "ai",
+        "eksportkontrol",
+        "usa-kina",
+        "handelspolitik"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "US Congress",
+        "Megaspeed"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 82,
+        "decisionValue": 65,
+        "novelty": 70,
+        "sourceQuality": 80,
+        "personalRelevance": 75,
+        "contrast": 45
+      },
+      "materialFacts": [
+        "Huang erkendte under ed at han nu tror Nvidia-chips er blevet smuglet til Kina, efter tidligere at have afvist det",
+        "Sagen centreret om Megaspeed og Huangs personlige forbindelser"
+      ],
+      "claims": [
+        {
+          "text": "Kongresmedlem Gregory Meeks: Huang erkendte under ed, at han nu er enig i, at nogle Nvidia-chips er blevet omdirigeret til Kina.",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Den lukkede høring fandt sted 1. december 2026 i Repræsentanternes Hus' udenrigsudvalg og Kina-udvalg og omhandlede amerikansk eksportkontrol",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+          "publishedAt": "2026-12-02T10:11:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080",
+        "credit": "Kilde: CNBC / Getty Images",
+        "alt": "Jensen Huang, topchef for Nvidia, under sin kongreshøring",
+        "sourceUrl": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+      }
+    },
+    {
+      "id": "story-kraftvaerk-elpris-20261205",
+      "eventKey": "dk-elproduktion-anlaegshavari-elpris-dec2026",
+      "section": "Energi",
+      "headline": "Havarerede kraftværker sender elprisen mod 10 kroner i dag: Alle anlæg, der kan starte, er sat i gang",
+      "primarySourceUrl": "https://ing.dk/artikel/havarerede-kraftvaerker-sender-elprisen-mod-10-kroner-i-dag-alle-anlaeg-der-kan-starte-er-sat-i-gang",
+      "subheadline": "Samtidige nedbrud på flere centrale kraftværker og koldt, vindstille vejr presser den danske elpris op mod rekordniveauer",
+      "body": [
+        "Flere kraftværksblokke er samtidig ude af drift. Skærbækværkets gasturbine kører reduceret siden oktober pga. vibrationer, først tilbage i marts. Fynsværkets blok 7 ventes genstartet omkring 7. december, mens Nordjyllandsværket kører på en aldrende turbine.",
+        "Studstrupværkets defekte biomasseturbine har kostet Aarhus-kunder ca. 300 millioner kroner på en måned. Al dansk disponibel termisk kapacitet er nu i drift, fordi kulde og lav vind har presset elprisen mod 10 kroner per kWh."
+      ],
+      "whyItMatters": "For dansk industri er det et varsel om, hvor tynd marginen er i et elsystem, der læner sig op ad vind: Udebliver vinden, mens reservekapaciteten fejler, rammer prisen energitunge virksomheder straks.",
+      "analysis": "Episoden føjer sig til fortællingen om netkapacitet under pres, hvor produktions- og transmissionsflaskehalse optræder samtidig — og rejser spørgsmålet, om Danmark har reserver nok, når den termiske flåde ældes.",
+      "topics": [
+        "energi",
+        "elpriser",
+        "industri"
+      ],
+      "entities": [
+        "Fynsværket",
+        "Skærbækværket",
+        "Studstrupværket",
+        "Nordjyllandsværket"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 55,
+        "novelty": 62,
+        "sourceQuality": 75,
+        "personalRelevance": 60,
+        "contrast": 35
+      },
+      "materialFacts": [
+        "Flere centrale kraftværksblokke samtidig ude af drift",
+        "Elpriser presset mod 10 kr./kWh"
+      ],
+      "claims": [
+        {
+          "text": "Studstrupværkets turbinedefekt har kostet Aarhus-kunder ca. 300 mio. kr. over en måned",
+          "sourceUrls": [
+            "https://ing.dk/artikel/havarerede-kraftvaerker-sender-elprisen-mod-10-kroner-i-dag-alle-anlaeg-der-kan-starte-er-sat-i-gang"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Havarerede kraftværker sender elprisen mod 10 kroner i dag: Alle anlæg, der kan starte, er sat i gang",
+          "publisher": "Ingeniøren",
+          "url": "https://ing.dk/artikel/havarerede-kraftvaerker-sender-elprisen-mod-10-kroner-i-dag-alle-anlaeg-der-kan-starte-er-sat-i-gang",
+          "publishedAt": "2026-12-03T11:13:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://ing.dk/sites/mi/files/styles/open_graph_image_16_9/public/2026-12/20250120-134203-7-5000x3333ma.jpg?h=d4379a32&itok=8CueY7Zt",
+        "credit": "Kilde: Ingeniøren",
+        "alt": "Arkivfoto: kraftværk med røg fra skorstenene, brugt til at illustrere historien om de danske kraftværkers samtidige driftsproblemer",
+        "sourceUrl": "https://ing.dk/artikel/havarerede-kraftvaerker-sender-elprisen-mod-10-kroner-i-dag-alle-anlaeg-der-kan-starte-er-sat-i-gang"
+      }
+    },
+    {
+      "id": "story-danfoss-sanctions-ru-20261205",
+      "eventKey": "danfoss-sanctioned-goods-russia",
+      "section": "Erhverv",
+      "headline": "Lars Løkke om Danfoss-afsløring: 'Jeg håber og tror, at de tager det alvorligt'",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/penge/lars-loekke-om-danfoss-afsloering-jeg-haaber-og-tror-de-tager-det-alvorligt",
+      "subheadline": "DR-undersøgelse: Tusindvis af sanktionerede Danfoss-produkter er endt i Rusland via mellemhandlere efter 2022",
+      "body": [
+        "En DR-undersøgelse viser, at tusindvis af sanktionerede produkter fra Danfoss er endt i Rusland efter invasionen i 2022 — fundet i tjekkiske mineselskabers maskiner, centrale i en sanktionssag. Danfoss forlod Rusland i 2022 med et tab på 85 mio. euro.",
+        "Danfoss bruger ressourcer på at forhindre, at produkter når Rusland, men erkender, at varer solgt til eksterne kunder kan videresælges dertil, selv kontraktligt forbudt. Udenrigsminister Lars Løkke Rasmussen opfordrer virksomheder til at gøre deres yderste."
+      ],
+      "whyItMatters": "Sagen rammer en profileret industrikoncern og rejser et spørgsmål for hele eksporterhvervet: Hvor langt rækker ansvaret for ens produkter efter videresalg gennem mellemhandlere i tredjelande?",
+      "analysis": "Sagen understreger, at sanktionsoverholdelse ikke kan stoppe ved egen salgsaftale — og at omdømmerisikoen ved den slags undersøgelser rammer selv velrenommerede selskaber med solid compliance.",
+      "topics": [
+        "erhverv",
+        "sanktioner",
+        "rusland",
+        "eksportkontrol"
+      ],
+      "entities": [
+        "Danfoss",
+        "Lars Løkke Rasmussen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 65,
+        "decisionValue": 50,
+        "novelty": 60,
+        "sourceQuality": 80,
+        "personalRelevance": 68,
+        "contrast": 35
+      },
+      "materialFacts": [
+        "Sanktionerede Danfoss-produkter fundet i Rusland via mellemhandlere",
+        "Danfoss forlod Rusland 2022 med 85 mio. euro tab"
+      ],
+      "claims": [
+        {
+          "text": "DR-undersøgelse: sanktionerede Danfoss-produkter fundet i tjekkiske mineselskabers maskiner, centrale i en sanktionssag",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/lars-loekke-om-danfoss-afsloering-jeg-haaber-og-tror-de-tager-det-alvorligt"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lars Løkke om Danfoss-afsløring: 'Jeg håber og tror, at de tager det alvorligt'",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/penge/lars-loekke-om-danfoss-afsloering-jeg-haaber-og-tror-de-tager-det-alvorligt",
+          "publishedAt": "2026-12-04T09:59:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/nvgh4ncf/20261202-121019-5.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Udenrigsminister Lars Løkke Rasmussen foran en række flag",
+        "sourceUrl": "https://www.dr.dk/nyheder/penge/lars-loekke-om-danfoss-afsloering-jeg-haaber-og-tror-de-tager-det-alvorligt"
+      }
+    },
+    {
+      "id": "story-eu-safe-loans-dk-20261205",
+      "eventKey": "eu-safe-loans-second-tranche-dec2026",
+      "section": "EU & forsvar",
+      "headline": "Commission receives expressions of interest from 9 Member States to allocate remaining SAFE loans",
+      "primarySourceUrl": "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en",
+      "subheadline": "Ni EU-lande, heriblandt Danmark, har søgt om de resterende SAFE-lån til forsvarsindustrien for mere end 12,1 milliarder euro",
+      "body": [
+        "Ni medlemslande — Cypern, Tjekkiet, Danmark, Grækenland, Ungarn, Litauen, Rumænien, Slovakiet og Slovenien — har meldt interesse i de resterende midler under EU's SAFE-låneprogram til forsvarsindustrien. Ansøgningerne overstiger 12,1 milliarder euro.",
+        "Omkring tre fjerdedele går til landenes egen forsvarskapacitet, resten — ca. 3,2 milliarder euro — til samarbejde med Ukraine. Kommissionen vurderer planerne og melder fordelingen ud inden for to uger."
+      ],
+      "whyItMatters": "For dansk forsvarsindustri er fordelingen interessant: SAFE er en af de største fælleseuropæiske finansieringskilder til forsvarsmateriel, og hvad Danmark får godkendt, peger på, hvilke kapaciteter EU prioriterer.",
+      "analysis": "Programmet markerer en gradvis europæisk tilvænning til fælles gældsfinansieret forsvarsopbygning — utænkelig for få år siden i flere ansøgerlande — og rejser spørgsmålet, hvor langt logikken kan strækkes til resten af EU's budget.",
+      "topics": [
+        "eu",
+        "forsvarsindustri",
+        "finansiering",
+        "danmark"
+      ],
+      "entities": [
+        "Danmark",
+        "Europa-Kommissionen",
+        "SAFE"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 48,
+        "novelty": 58,
+        "sourceQuality": 90,
+        "personalRelevance": 58,
+        "contrast": 25
+      },
+      "materialFacts": [
+        "9 EU-lande inkl. Danmark søger resterende SAFE-lån",
+        "Over 12,1 mia. euro i alt ansøgt"
+      ],
+      "claims": [
+        {
+          "text": "Ni medlemslande har søgt om resterende SAFE-lån for over 12,1 mia. euro, heraf ca. 3,2 mia. euro til Ukraine-samarbejde",
+          "sourceUrls": [
+            "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Commission receives expressions of interest from 9 Member States to allocate remaining SAFE loans",
+          "publisher": "European Commission (DG DEFIS)",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en",
+          "publishedAt": "2026-12-02T09:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://defence-industry-space.ec.europa.eu/sites/default/files/styles/ewcms_metatag_image/public/2026-12/SAFE_Leftover%201.png?h=cd2a7045&itok=Fv9AC2gO",
+        "credit": "Kilde: Europa-Kommissionen",
+        "alt": "Europa-Kommissionens egen grafik om SAFE-lånene, med flag for flere af de ni ansøgerlande og beløbet 12,1 mia. euro",
+        "sourceUrl": "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en"
+      }
+    },
+    {
+      "id": "story-tv2-ceo-resigns-20261205",
+      "eventKey": "tv2-ceo-anne-engdal-resigns",
+      "section": "Medier",
+      "headline": "Anne Engdal Stig Christensen stopper på TV 2",
+      "primarySourceUrl": "https://nyheder.tv2.dk/samfund/2026-12-04-anne-engdal-stig-christensen-stopper-paa-tv-2",
+      "subheadline": "TV 2-direktøren fratræder efter kritikken af dokumentaren 'Alle elsker Rasmus', finansdirektør konstitueres som topchef",
+      "body": [
+        "Anne Engdal Stig Christensen stopper som adm. direktør for TV 2 efter mere end syv år, på egen anmodning, for at prioritere familien og et andet arbejdsliv. Finansdirektør Jakob Fink konstitueres, mens bestyrelsen søger en efterfølger.",
+        "Afgangen kommer efter kritikken af dokumentaren 'Alle elsker Rasmus', som TV 2 trak tilbage og undskyldte for. To andre topledere fratrådte to uger forinden. TV 2 erkender, at kritikken er alvorlig."
+      ],
+      "whyItMatters": "Det er den tredje ledelsesafgang på TV 2 på to uger og rammer et af de to toneangivende danske mediehuse — endnu et eksempel på, hvor hurtigt én redaktionel fejl kan koste en topledelse jobbet.",
+      "analysis": "Sagen føjer sig til en tendens, hvor danske medievirksomheder har håndteret tillidskriser det seneste år. For mediehuses bestyrelser forventes konsekvens over for ledelsen efter en skandale i stigende grad hurtigt og synligt.",
+      "topics": [
+        "medier",
+        "ledelse",
+        "who-is-moving"
+      ],
+      "entities": [
+        "Anne Engdal Stig Christensen",
+        "TV 2",
+        "Jakob Fink"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 50,
+        "novelty": 62,
+        "sourceQuality": 78,
+        "personalRelevance": 55,
+        "contrast": 30
+      },
+      "materialFacts": [
+        "TV2-direktør stopper efter 7+ år, på egen anmodning",
+        "Tredje topledelsesafgang på TV2 på to uger"
+      ],
+      "claims": [
+        {
+          "text": "Anne Engdal Stig Christensen stopper som TV 2-direktør efter over syv år; finansdirektør Jakob Fink konstitueres",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/samfund/2026-12-04-anne-engdal-stig-christensen-stopper-paa-tv-2"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Anne Engdal Stig Christensen stopper på TV 2",
+          "publisher": "TV 2",
+          "url": "https://nyheder.tv2.dk/samfund/2026-12-04-anne-engdal-stig-christensen-stopper-paa-tv-2",
+          "publishedAt": "2026-12-04T11:07:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/b/a/9/ba9dbfd2-9f61-42bb-8c08-274af1e0137d?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCw3MiwyNDAwLDEzNTA&s=e137a4d5416fdbb924715f7fe4d811cc",
+        "credit": "Kilde: TV 2",
+        "alt": "Anne Engdal Stig Christensen, afgående adm. direktør for TV 2",
+        "sourceUrl": "https://nyheder.tv2.dk/samfund/2026-12-04-anne-engdal-stig-christensen-stopper-paa-tv-2"
+      }
+    },
+    {
+      "id": "story-mitid-oversight-gap-20261205",
+      "eventKey": "rigsrevisionen-mitid-oversight-report",
+      "section": "Digitalisering",
+      "headline": "Mangelfuld kontrol kan øge risikoen for nedbrud i MitID",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/politik/mangelfuld-kontrol-kan-oege-risikoen-nedbrud-i-mitid",
+      "subheadline": "Rigsrevisionen kritiserer utilstrækkeligt tilsyn med de eksterne leverandører bag MitID, NemLog-in og NemKonto",
+      "body": [
+        "Rigsrevisionen konkluderer, at myndighederne ikke tilstrækkeligt har sikret, at leverandørerne bag MitID, NemLog-in og NemKonto overholder sikkerhedsstandarderne. Mangler er gentagne gange påpeget, uden at det er fulgt op, om de er udbedret.",
+        "MitID bruges ca. tre millioner gange dagligt. Fra januar til juni 2025 fejlede anslået 1,5 millioner transaktioner pga. nedbrud, heriblandt fem timer i marts, der ramte apotekernes medicinudlevering."
+      ],
+      "whyItMatters": "MitID er den digitale grundsten, banker og det offentlige hviler på — og rapporten viser, at tilsynet, der skal sikre robustheden, ikke selv har været robust.",
+      "analysis": "Sagen er et mønster i digitaliseringen af kritisk infrastruktur: Ansvaret lægges ud til eksterne leverandører, men kontrollen med, at det løftes, følger ikke automatisk med. Ministeriets tilsyn kaldes af Rigsrevisionen utilfredsstillende.",
+      "topics": [
+        "digital infrastruktur",
+        "cybersikkerhed",
+        "politik"
+      ],
+      "entities": [
+        "Rigsrevisionen",
+        "MitID"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 40,
+        "novelty": 58,
+        "sourceQuality": 85,
+        "personalRelevance": 35,
+        "contrast": 30
+      },
+      "materialFacts": [
+        "Rigsrevisionen: mangelfuldt tilsyn med MitID-leverandører",
+        "1,5 mio. MitID-transaktioner fejlede jan-juni 2025"
+      ],
+      "claims": [
+        {
+          "text": "Rigsrevisionen: »Konsekvensen er, at der kan være en øget risiko for nedbrud«",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/politik/mangelfuld-kontrol-kan-oege-risikoen-nedbrud-i-mitid"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mangelfuld kontrol kan øge risikoen for nedbrud i MitID",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/politik/mangelfuld-kontrol-kan-oege-risikoen-nedbrud-i-mitid",
+          "publishedAt": "2026-12-04T14:37:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/nkzoiazh/20211006-102809-l.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Arkivfoto: MitID-appen åbnet på en smartphone",
+        "sourceUrl": "https://www.dr.dk/nyheder/politik/mangelfuld-kontrol-kan-oege-risikoen-nedbrud-i-mitid"
+      }
+    },
+    {
+      "id": "story-microsoft-dk-mjoeen-20261205",
+      "eventKey": "dk-microsoft-landechef-udnaevnelse-ingrid-mjoeen-2026-12",
+      "section": "Erhverv",
+      "headline": "Microsoft udnævner Ingrid Mjøen til ny landechef for Danmark og Island",
+      "primarySourceUrl": "https://news.microsoft.com/source/emea/features/microsoft-udnaevner-ingrid-mjoeen-til-ny-landechef-for-danmark-og-island/?lang=da",
+      "subheadline": "Mjøen tiltræder 1. januar 2027 efter mere end 20 år hos Oracle",
+      "body": [
+        "Microsoft har udnævnt Ingrid Mjøen til ny landechef for Danmark og Island fra 1. januar 2027, efter en søgeproces på et halvt år. Mjøen kommer med mere end 20 års erfaring fra Oracle, senest som Senior Vice President for Central- og Østeuropa samt Norden.",
+        "Microsofts nordeuropæiske ledelse fremhæver Danmark som et langsigtet prioriteret marked med fokus på partnerskaber og dansk innovation. Mjøen ser frem til at omsætte kunders og partneres ambitioner til resultater, med fokus på cloud, AI og sikkerhed."
+      ],
+      "whyItMatters": "Et skifte på denne post indikerer, hvor Microsoft lægger sin danske strategi fremover — værd at følge for alle med techleverandører eller partnerskaber i Danmark.",
+      "analysis": "At hente en topleder fra Oracles regionale ledelse frem for internt signalerer, at konkurrencen om clouden afhænger af, hvem der bedst navigerer regionale kundeforhold — på tværs af leverandørernes platforme.",
+      "topics": [
+        "who-is-moving",
+        "it-branchen",
+        "ledelse"
+      ],
+      "entities": [
+        "Microsoft Danmark",
+        "Ingrid Mjøen",
+        "Oracle Danmark"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 55,
+        "novelty": 60,
+        "sourceQuality": 75,
+        "personalRelevance": 72,
+        "contrast": 20
+      },
+      "materialFacts": [
+        "Ingrid Mjøen bliver Microsoft Danmarks nye landechef fra 1. januar 2027",
+        "Kommer fra mere end 20 år hos Oracle, deraf 22 år i spidsen for den danske afdeling ifølge Computerworld"
+      ],
+      "claims": [
+        {
+          "text": "Ingrid Mjøen udnævnt til Microsoft Danmarks nye landechef, tiltræder 1. januar 2027, med mere end 20 års erfaring fra Oracle (Microsoft: senest SVP for Central- og Østeuropa samt Norden)",
+          "sourceUrls": [
+            "https://news.microsoft.com/source/emea/features/microsoft-udnaevner-ingrid-mjoeen-til-ny-landechef-for-danmark-og-island/?lang=da"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Computerworld: Mjøen ledte i 22 år Oracles danske afdeling",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/297960/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Microsoft udnævner Ingrid Mjøen til ny landechef for Danmark og Island",
+          "publisher": "Microsoft",
+          "url": "https://news.microsoft.com/source/emea/features/microsoft-udnaevner-ingrid-mjoeen-til-ny-landechef-for-danmark-og-island/?lang=da",
+          "publishedAt": "2026-12-03T08:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Microsoft Danmark står ved en skillevej: Her er fem store dagsordener for ny topchef Ingrid Mjøen",
+          "publisher": "Computerworld",
+          "url": "https://www.computerworld.dk/art/297960/",
+          "publishedAt": "2026-12-04T10:04:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://news.microsoft.com/source/emea/wp-content/uploads/2026/12/IngridMjoen_15_Landscape_HighResWeb_72dpi.jpg",
+        "credit": "Kilde: Microsoft",
+        "alt": "Microsoft udnævner Ingrid Mjøen til ny landechef for Danmark og Island",
+        "sourceUrl": "https://news.microsoft.com/source/emea/features/microsoft-udnaevner-ingrid-mjoeen-til-ny-landechef-for-danmark-og-island/?lang=da"
+      }
+    },
+    {
+      "id": "story-rural-schools-broken-20261205",
+      "eventKey": "pia-olsen-dyhr-rural-school-closures",
+      "section": "Uddannelse",
+      "headline": "Pia Olsen Dyhr ville redde små skoler på landet: Flere steder lukker de alligevel, og pengene går til byskoler",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/politik/pia-olsen-dyhr-ville-redde-smaa-skoler-paa-landet-flere-steder-lukker-de-alligevel-og-pengene-gaar",
+      "subheadline": "500 millioner kroner skulle sikre landsbyskoler frem mod 2030 — flere af dem lukker alligevel",
+      "body": [
+        "I september afsatte regeringen 500 millioner kroner til ti kommuner for at forhindre lukning af skoler på landet. Alligevel lukker flere af de skoler, puljen skulle redde — blandt andet Søllested og Østofte Skole på Lolland.",
+        "Lolland Kommune modtog 48,5 millioner kroner, men lukker alligevel skoler med op mod 170 og 110 elever. En kritiker formulerer det skarpt: Opretter man en pulje for at redde landsbyskoler og ser det modsatte ske, har pengene ikke virket."
+      ],
+      "whyItMatters": "Historien viser afstanden mellem en politisk hensigtserklæring og dens udmøntning: Penge øremærket til ét formål ender med at finansiere den modsatte udvikling, fordi centraliseringslogikken i kommunerne ikke ændres af en statslig pulje.",
+      "analysis": "Sagen rammer bredere end skolepolitik: Den illustrerer, hvor svært en national pulje har ved at ændre en strukturel tendens, når beslutninger om lukninger fortsat ligger lokalt.",
+      "topics": [
+        "politik",
+        "uddannelse",
+        "udkant"
+      ],
+      "entities": [
+        "Pia Olsen Dyhr",
+        "Lolland Kommune"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 25,
+        "novelty": 60,
+        "sourceQuality": 80,
+        "personalRelevance": 20,
+        "contrast": 50
+      },
+      "materialFacts": [
+        "500 mio. kr. pulje skulle redde landsbyskoler",
+        "Flere af de støttede kommuner lukker alligevel skoler"
+      ],
+      "claims": [
+        {
+          "text": "Lolland Kommune fik 48,5 mio. kr. fra puljen, men lukker alligevel Søllested og Østofte skoler",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/politik/pia-olsen-dyhr-ville-redde-smaa-skoler-paa-landet-flere-steder-lukker-de-alligevel-og-pengene-gaar"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pia Olsen Dyhr ville redde små skoler på landet: Flere steder lukker de alligevel, og pengene går til byskoler",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/politik/pia-olsen-dyhr-ville-redde-smaa-skoler-paa-landet-flere-steder-lukker-de-alligevel-og-pengene-gaar",
+          "publishedAt": "2026-12-04T07:02:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/imagemanager/magic?server=api.dr.dk&file=%2Fodacache%2Fapi%2FPublication%2FImage%2Furn%3Adr%3Aod3%3Aclippublication%3A6b101b3cfde45b0001443f82%3FimageId%3D963b136c-0bf0-49b4-b2a1-b87ea76fed44&im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Pia Olsen Dyhr i et klasselokale sammen med elever",
+        "sourceUrl": "https://www.dr.dk/nyheder/politik/pia-olsen-dyhr-ville-redde-smaa-skoler-paa-landet-flere-steder-lukker-de-alligevel-og-pengene-gaar"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Tour-etaper præsenteret: Mere for Pogacar",
+      "headline": "Tour-etaper præsenteret: Mere for Pogacar",
+      "url": "https://sport.tv2.dk/cykling/2026-12-04-tour-etaper-praesenteret-mere-for-pogacar",
+      "publisher": "TV 2 Sport",
+      "section": "Sport",
+      "publishedAt": "2026-12-04T14:28:00Z",
+      "summary": "Tour de France 2028 starter 24. juni i Reims; de første fire etaper byder på 8.600 meter stigning og 27 km grusvej, som en ekspert vurderer favoriserer Pogačar frem for Vingegaard."
+    },
+    {
+      "text": "Dansk svømmer ender langt fra medaljerne i VM-finale",
+      "headline": "Dansk svømmer ender langt fra medaljerne i VM-finale",
+      "url": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-ender-langt-fra-medaljerne-i-vm-finale",
+      "publisher": "DR",
+      "section": "Sport",
+      "publishedAt": "2026-12-03T13:47:00Z",
+      "summary": "Helena Rosendahl Bach blev nummer 9 i 200m butterfly-finalen ved kortbane-VM i Beijing, mens landsmanden Martine Damborg kvalificerede sig til 100m medley-finalen."
+    },
+    {
+      "text": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "publisher": "CNBC",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "summary": "WSJ: OpenAIs annualiserede omsætning fladede ud nær 50 mia. dollar i november, ca. 20 pct. under internt mål, hvilket udløste et kursfald i neocloud- og halvlederaktier."
+    },
+    {
+      "text": "Measuring model capabilities for pacing the frontier",
+      "headline": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "publisher": "Anthropic",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "summary": "Anthropic viser, at Claude-modeller med næsten identisk pretraining-loss har haft stigende capability-scores drevet af efterfølgende træning, og advarer mod at bruge loss alene som mål for kapacitetsudvikling."
+    },
+    {
+      "text": "DeepSeek unveils AI risk management policy",
+      "headline": "DeepSeek unveils AI risk management policy",
+      "url": "https://global.chinadaily.com.cn/a/202612/04/WS6b128127e4b03ebf851a05ae.html",
+      "publisher": "China Daily",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "summary": "DeepSeek offentliggør en formel risikopolitik, der kan blokere open-weight-udgivelse af selskabets mest kapable modeller, med et nyt etisk tilsynsudvalg."
+    },
+    {
+      "text": "Trods rotter og mug hos Danish Agro sparer regeringen på kontrol med engrosvirksomheder",
+      "headline": "Trods rotter og mug hos Danish Agro sparer regeringen på kontrol med engrosvirksomheder",
+      "url": "https://www.altinget.dk/artikel/trods-rotter-og-mug-hos-danish-agro-sparer-regeringen-paa-kontrol-med-engrosvirksomheder",
+      "publisher": "Altinget",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-03T04:00:00Z",
+      "summary": "Danish Agro opbevarede korn med rotter og mug, som Fødevarestyrelsen alligevel lod sælge, samtidig med at styrelsen skal spare 10,4 mio. kr. i 2027."
+    },
+    {
+      "text": "Støttepartier frygter studehandel med selskabsskat og nordsølicenser",
+      "headline": "Støttepartier frygter studehandel med selskabsskat og nordsølicenser",
+      "url": "https://www.altinget.dk/artikel/stoettepartier-frygter-studehandel-med-selskabsskat-og-nordsoelicenser",
+      "publisher": "Altinget",
+      "section": "Politik",
+      "publishedAt": "2026-12-04T01:00:00Z",
+      "summary": "Alternativet og Enhedslisten frygter, at regeringens undtagelse af olieselskaber fra en skattenedsættelse er et forhandlingskort for at sikre accept af forlængede nordsølicenser."
+    },
+    {
+      "text": "Milliarder skal gøre fusionsenergi til virkelighed og ITER færdig",
+      "headline": "Milliarder skal gøre fusionsenergi til virkelighed og ITER færdig",
+      "url": "https://ing.dk/artikel/milliarder-skal-goere-fusionsenergi-til-virkelighed-og-iter-faerdig",
+      "publisher": "Ingeniøren",
+      "section": "Energi",
+      "publishedAt": "2026-12-02T10:22:00Z",
+      "summary": "EU-Kommissionen præsenterer sin første samlede strategi for fusionsenergi, med 43 mia. kr. i europæisk finansiering til ITER og en første bølge af EU-fusionsanlæg."
+    },
+    {
+      "text": "Vil utrede euro",
+      "headline": "Vil utrede euro",
+      "url": "https://e24.no/boers-og-finans/i/PvRqG5/kristersson-vil-utrede-euro",
+      "publisher": "E24",
+      "section": "Økonomi",
+      "publishedAt": "2026-12-04T15:12:00Z",
+      "summary": "Sveriges nye regering under Ulf Kristersson bebuder en officiel udredning af fordele og ulemper ved at indføre euroen, i en regeringserklæring der også nævner høje elpriser og global konkurrence fra AI."
+    },
+    {
+      "text": "Flex-trafik også ramt af datalæk",
+      "headline": "Flex-trafik også ramt af datalæk",
+      "url": "https://www.dr.dk/nyheder/seneste/flex-trafik-ogsaa-ramt-af-datalaek",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-04T14:02:00Z",
+      "summary": "En sårbarhed hos sms-leverandøren OnlineCity.io har eksponeret telefonnumre og dele af beskeder for brugere af Flex-trafik samt borgere i fire danske regioner."
+    },
+    {
+      "text": "Sundhedsstyrelsen advarer om farligt stof i ecstasypiller",
+      "headline": "Sundhedsstyrelsen advarer om farligt stof i ecstasypiller",
+      "url": "https://www.dr.dk/nyheder/seneste/sundhedsstyrelsen-advarer-om-farligt-stof-i-ecstasypiller",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-04T11:58:00Z",
+      "summary": "Sundhedsstyrelsen advarer om, at ecstasypiller med det farlige og udetekterbare stof PMMA, fundet i store mængder i Sydsverige, også kan være i omløb i Danmark."
+    },
+    {
+      "text": "Politiet skal sætte bøder for håndholdt mobil under kørsel på pause",
+      "headline": "Politiet skal sætte bøder for håndholdt mobil under kørsel på pause",
+      "url": "https://www.dr.dk/nyheder/seneste/politiet-skal-saette-boeder-haandholdt-mobil-under-koersel-paa-pause",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-04T14:53:00Z",
+      "summary": "Rigspolitiet har bedt alle politikredse sætte nye bøder for håndholdt mobil under kørsel på pause, indtil Højesteret 17. december afgør, om det at holde telefonen i hånden i sig selv er lovbrud."
+    },
+    {
+      "text": "Investorer dropper AI og sender danske aktier i rekord",
+      "headline": "Investorer dropper AI og sender danske aktier i rekord",
+      "url": "https://www.dr.dk/nyheder/penge/investorer-dropper-ai-og-sender-danske-aktier-i-rekord",
+      "publisher": "DR",
+      "section": "Penge",
+      "publishedAt": "2026-12-04T17:23:00Z",
+      "summary": "Det danske C25-indeks satte fredag rekord, da investorer roterede væk fra AI- og techaktier som Nvidia, Microsoft, Apple, Amazon og Meta og ind i stabile danske aktier som Genmab, ISS og DSV."
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "goodharts-lov",
+    "title": "Målet, der holder op med at virke",
+    "thesis": "Når en institution gør ét målbart tal til sit vigtigste styringsredskab, holder tallet hurtigt op med at måle den virkelighed, det skulle beskrive — fordi mennesker begynder at optimere efter tallet selv.",
+    "body": [
+      "Det er fristende at styre med ét klart tal: antal sager afsluttet, antal publikationer, antal solgte enheder. Problemet er ikke tallet. Problemet er, at i det øjeblik det bliver belønningen, bliver det et mål i sig selv — som man rationelt forfølger direkte, på bekostning af det, det oprindeligt skulle indikere.",
+      "Det går igen på tværs af systemer, der ellers ikke ligner hinanden: en skole, der underviser til testen frem for faget; en sagsbehandler, der lukker sager hurtigt frem for grundigt; en sælger, der presser handler igennem for kvartalsmålet. Systemet reagerer præcis som bedt om, bare ikke på den hensigt, målet skulle tjene."
+    ],
+    "uncertainty": "Hvis man kan finde systemer, hvor ét målbart mål har styret adfærd i årevis uden at blive udhulet af netop den adfærd, det skulle forhindre — uden konstant revision af målet selv — ville det tale imod, at mekanismen er så universel, som jeg her antager.",
+    "topics": [
+      "beslutningstagning",
+      "institutioner",
+      "metoder"
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-piie-chorzempa-chips-20261205",
+      "mode": "watch",
+      "kind": "kort videoanalyse",
+      "status": "new",
+      "title": "Martin Chorzempa on what's next for US chip export controls",
+      "creator": "Martin Chorzempa",
+      "provider": "Peterson Institute for International Economics (PIIE)",
+      "url": "https://www.piie.com/newsroom/short-videos/2026/martin-chorzempa-whats-next-us-chip-export-controls",
+      "availability": "Frit tilgængelig globalt",
+      "commitment": "Ca. 5 minutter",
+      "description": "PIIE-økonomen Martin Chorzempa forklarer i en kort video, hvordan Nvidia-smuglingssagen presser Det Hvide Hus, Kongressen og handelsministeriet mod strammere amerikansk chip-eksportkontrol.",
+      "rationale": "Den korteste og mest aktuelle forklaring på mekanikken bag ugens Huang-høring — fem minutter, der omsætter en politisk skandale til konkret eksportkontrol-politik.",
+      "topics": [
+        "ai",
+        "eksportkontrol",
+        "handelspolitik"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://www.piie.com/sites/default/files/2026-12/2026-12-03-chorzempa.jpg",
+        "credit": "Kilde: PIIE",
+        "alt": "Martin Chorzempa, PIIE, i videoanalysen om amerikansk chip-eksportkontrol",
+        "sourceUrl": "https://www.piie.com/newsroom/short-videos/2026/martin-chorzempa-whats-next-us-chip-export-controls"
+      }
+    },
+    {
+      "id": "rec-csis-trade-guys-20261205",
+      "mode": "listen",
+      "kind": "podcast",
+      "status": "available",
+      "title": "U.S. Export Controls on Remote Access, Trump at ASEAN and APEC, and U.S.-Canada Trade",
+      "creator": "William Alan Reinsch & Scott Miller",
+      "provider": "CSIS, \"The Trade Guys\"",
+      "url": "https://www.csis.org/podcasts/trade-guys",
+      "availability": "Frit tilgængelig globalt",
+      "commitment": "Ca. 25-30 minutter",
+      "description": "To erfarne handelspolitiske praktikere fra CSIS gennemgår nye amerikanske eksportkontroller mod Kinas adgang til avanceret regnekraft, Trumps ASEAN/APEC-rejse og status for USA-Canada-handelsforhandlingerne.",
+      "rationale": "Praktikerperspektiv på præcis det terræn — eksportkontrol, asiatisk diplomati, Nordamerika-handel — der fylder i ugens nyheder, fra folk der selv har forhandlet den slags aftaler.",
+      "topics": [
+        "handelspolitik",
+        "eksportkontrol",
+        "geopolitik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-noema-mythology-conscious-ai-20261205",
+      "mode": "read",
+      "kind": "essay",
+      "status": "available",
+      "title": "The Mythology of Conscious AI",
+      "creator": "Anil Seth",
+      "provider": "Noema Magazine",
+      "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
+      "availability": "Frit tilgængelig globalt",
+      "commitment": "Ca. 20 minutters læsning",
+      "description": "Neurovidenskabsmanden Anil Seth argumenterer for, at bevidsthed er knyttet til biologisk liv snarere end til beregning alene, og at bevidst AI i almindelige digitale systemer derfor er usandsynlig, uanset hvor overbevisende den fremstår.",
+      "rationale": "Et solidt modtræk til den antropomorfisering af AI, der i stigende grad præger både investerings- og policy-debatten — nyttig skarphed at have med sig i samtaler om, hvad AI-systemer rent faktisk er og ikke er.",
+      "topics": [
+        "ai",
+        "bevidsthedsfilosofi"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-camille-henrot-paper-planes-20261205",
+      "mode": "experience",
+      "kind": "kunstudstilling",
+      "status": "available",
+      "title": "Camille Henrot: Paper Planes",
+      "creator": "Camille Henrot",
+      "provider": "Copenhagen Contemporary",
+      "url": "https://copenhagencontemporary.org/en/camille-henrot",
+      "availability": "Refshalevej 173A, København, til og med 31. december 2026",
+      "commitment": "1-2 timers besøg",
+      "description": "Den franske kunstner Camille Henrots hidtil største soloudstilling i Skandinavien, med film, skulptur og installation om klimaforandringer, biodiversitet, teknologi og kommunikation.",
+      "rationale": "En genuint seriøs afstikker fra handelspolitik og AI — fysisk, lokal og med en lukkedato, der betyder, at vinduet for at se den er nu, ikke engang til.",
+      "topics": [
+        "kunst",
+        "udstilling",
+        "københavn"
+      ],
+      "isFeatured": false,
+      "image": {
+        "url": "https://pub-9197c3231b124e16ba861d7731d9ca6c.r2.dev/Paper-Planes_Camille-Henrot_CC_003_Photo-by-David-Stjernholm-1400x948.webp",
+        "credit": "Foto: David Stjernholm / Copenhagen Contemporary",
+        "alt": "Værk fra Camille Henrots udstilling 'Paper Planes' på Copenhagen Contemporary",
+        "sourceUrl": "https://copenhagencontemporary.org/en/camille-henrot"
+      }
+    }
+  ],
+  "quality": {
+    "verification": 88,
+    "sourceCoverage": 80
+  }
+}
