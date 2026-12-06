@@ -1,0 +1,761 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-06-full",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T05:28:21Z",
+  "readingMinutes": 10,
+  "title": "Thomas' Nyheder",
+  "dek": "Nvidias pensionsproblem, Finans Danmarks nederlag i Bruxelles, Ruslands arktiske ambitioner og dansk håndbolds storsejr",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-nvidia-pension-20261206",
+      "eventKey": "nvidia-pension-eksponering-dec2026",
+      "materialFacts": [
+        "Danske pensionskasser havde 650 mia. kr. i teknologiaktier ved udgangen af oktober, heraf 142 mia. kr. i Nvidia",
+        "Nationalbanken advarer i sin halvårlige stabilitetsrapport (1. dec) om koncentrationen",
+        "Nvidia-aktien faldt yderligere 10 pct. fredag 5. dec og er nu 40 pct. under forårets top"
+      ],
+      "section": "Markeder",
+      "headline": "Jensen Huang er i krydsild – og din pension er investeret i hans firma",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/penge/jensen-huang-er-i-krydsild-og-din-pension-er-investeret-i-hans-firma",
+      "subheadline": "Nationalbanken advarer om danske pensionskassers usædvanligt store eksponering mod teknologiaktier, mens Nvidia-aktien fortsætter sit fald efter Jensen Huangs høring i den amerikanske Kongres",
+      "body": [
+        "Nvidia-topchef Jensen Huang sad næsten tolv timer i lukket høring i Kongressen tirsdag, anklaget for at have overset amerikansk eksportkontrol. Han afviser lovbrud, mens det fortsat undersøges, om chips er endt i Kina, og Nvidia-aktien er faldet 40 procent fra forårets top efter endnu et fald fredag.",
+        "Det rammer bredere end Silicon Valley. Danske pensionskasser havde ved udgangen af oktober 650 milliarder kroner i teknologiaktier – 34 procent af deres samlede aktiebeholdning – heraf 142 milliarder i Nvidia alene, viser Nationalbankens halvårlige vurdering af finansiel stabilitet."
+      ],
+      "whyItMatters": "Nationalbankdirektør Ulrik Nødgaard advarer direkte: »Det står og blinker, at pensionskasserne har nogle meget store eksponeringer over for de aktier« – og hvis aktierne falder markant, vil pensionskunderne kunne mærke det på den fremtidige udbetaling.",
+      "analysis": "Koncentrationen er ikke ulovlig, men gør pensionsopsparere til indirekte medspillere i ét selskabs eksportkontrol-sag – en risiko, der sjældent fremgår af et pensionsoverblik.",
+      "counterpoint": "Nødgaard understreger samtidig, at Nationalbanken »har ikke nogen meninger om, hvor aktierne skal hen« – advarslen handler om koncentrationen, ikke om en forudsigelse af kursfald.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/21woouhc/20261202-032129-4.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Jensen Huang forlader høring på Capitol Hill omringet af sikkerhedsfolk",
+        "sourceUrl": "https://www.dr.dk/nyheder/penge/jensen-huang-er-i-krydsild-og-din-pension-er-investeret-i-hans-firma"
+      },
+      "topics": [
+        "ai",
+        "markeder",
+        "makrooekonomi",
+        "pension"
+      ],
+      "entities": [
+        "Jensen Huang",
+        "Nvidia",
+        "Danmarks Nationalbank",
+        "Ulrik Nødgaard"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 90,
+        "decisionValue": 82,
+        "novelty": 70,
+        "sourceQuality": 88,
+        "personalRelevance": 80,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Danske pensionskasser har ca. 650 mia. kr. investeret i teknologiaktier, svarende til 34 pct. af deres samlede børsnoterede aktiebeholdning",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/jensen-huang-er-i-krydsild-og-din-pension-er-investeret-i-hans-firma",
+            "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Danske investorer havde for 142 mia. kr. investeret i Nvidia alene ved udgangen af oktober 2026",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/jensen-huang-er-i-krydsild-og-din-pension-er-investeret-i-hans-firma"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Nvidia-aktien faldt yderligere 10 pct. fredag 5. december og er nu 40 pct. under toppen fra foraaret 2026",
+          "sourceUrls": [
+            "https://ugebrev.dk/flashnews/nvidia-falder-ti-procent-i-fredagens-marked-med-forsat-fald-i-eftermarkedet/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jensen Huang er i krydsild – og din pension er investeret i hans firma",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/penge/jensen-huang-er-i-krydsild-og-din-pension-er-investeret-i-hans-firma",
+          "publishedAt": "2026-12-03T09:30:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Nvidia falder ti procent i fredagens marked med forsat fald i eftermarkedet",
+          "publisher": "Økonomisk Ugebrev",
+          "url": "https://ugebrev.dk/flashnews/nvidia-falder-ti-procent-i-fredagens-marked-med-forsat-fald-i-eftermarkedet/",
+          "publishedAt": "2026-12-05T10:03:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Globale risici understreger behovet for at fastholde robustheden i den finansielle sektor",
+          "publisher": "Danmarks Nationalbank",
+          "url": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor",
+          "publishedAt": "2026-12-01T00:00:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-finansdanmark-sfdr-20261206",
+      "eventKey": "finans-danmark-sfdr-nederlag-2026",
+      "materialFacts": [
+        "EU-Parlamentet og medlemslandene nåede 19. november enighed om en revision af SFDR",
+        "Finans Danmarks forslag om lempeligere grøn mærkning (20 pct. tærskel) blev afvist"
+      ],
+      "section": "Erhverv",
+      "headline": "Finans Danmark taber kampen om grønne investeringsregler",
+      "primarySourceUrl": "https://ugebrev.dk/samfundsansvar/esg-nyt/dansk-finanslobby-taber-kampen-om-groenne-investeringsregler/",
+      "subheadline": "EU-Parlamentet afviser dansk finanslobbys forslag om lempeligere mærkning af grønne investeringsprodukter, efter CBS-professor advarede om øget forvirring",
+      "body": [
+        "Finans Danmark har tabt kampen om at gøre det lettere for fonde at markedsføre sig som grønne. EU-Parlamentet og medlemslandene nåede 19. november enighed om en revision af SFDR, og brancheorganisationens forslag blev afvist undervejs.",
+        "Forslaget ville have tilladt fonde at fremhæve grønne investeringer, selvom kun 20 procent af beholdningen levede op til EU's standarder. CBS-professor Andreas Rasche advarede om, at det ville skabe yderligere forvirring om reglerne."
+      ],
+      "whyItMatters": "Nederlaget betyder, at danske formueforvaltere fortsat skal leve med strammere krav til, hvornår et produkt må kaldes grønt – sværere at sælge som vækstprodukt, men også sværere at vildlede opsparere.",
+      "analysis": "Sagen er et lille, tydeligt eksempel på et mønster: branchen går efter at blødgøre EU's definitioner, EU fastholder dem, og branchen bakker bagefter op om kompromiset for ikke at stå udenfor.",
+      "topics": [
+        "eu-regulering",
+        "erhverv",
+        "finans",
+        "esg"
+      ],
+      "entities": [
+        "Finans Danmark",
+        "EU-Parlamentet",
+        "Andreas Rasche",
+        "Rasmus Eske Bruun"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 75,
+        "novelty": 65,
+        "sourceQuality": 78,
+        "personalRelevance": 85,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "EU-Parlamentet og medlemslandene naaede 19. november 2026 enighed om en revision af SFDR",
+          "sourceUrls": [
+            "https://ugebrev.dk/samfundsansvar/esg-nyt/dansk-finanslobby-taber-kampen-om-groenne-investeringsregler/"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Finans Danmark oenskede at fonde kunne markedsfoere sig som groenne med blot 20 pct. baeredygtige aktiver; forslaget blev afvist",
+          "sourceUrls": [
+            "https://ugebrev.dk/samfundsansvar/esg-nyt/dansk-finanslobby-taber-kampen-om-groenne-investeringsregler/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Finans Danmark taber kampen om grønne investeringsregler",
+          "publisher": "Økonomisk Ugebrev",
+          "url": "https://ugebrev.dk/samfundsansvar/esg-nyt/dansk-finanslobby-taber-kampen-om-groenne-investeringsregler/",
+          "publishedAt": "2026-12-05T07:00:54Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://ugebrev.dk/wp-content/uploads/2023/09/Finans-Danmark.jpg",
+        "credit": "Kilde: Økonomisk Ugebrev",
+        "alt": "Finans Danmark taber kampen om grønne investeringsregler",
+        "sourceUrl": "https://ugebrev.dk/samfundsansvar/esg-nyt/dansk-finanslobby-taber-kampen-om-groenne-investeringsregler/"
+      }
+    },
+    {
+      "id": "story-tyskland-afd-20261206",
+      "eventKey": "tyskland-afd-sachsen-anhalt-2026",
+      "materialFacts": [
+        "AfD er målt til op mod 43,8 pct. forud for delstatsvalg i Sachsen-Anhalt-området tirsdag 8. december",
+        "AfD fordoblede sin opbakning ved det tyske valg i september og har vundet sin første borgmesterpost"
+      ],
+      "section": "Europa",
+      "headline": "To mure har præget tysk politik. Den ene er historie, den anden bliver der slået hul i på tirsdag",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/mure-har-praeget-tysk-politik-den-ene-er-historie-den-anden-bliver-der-slaaet-hul-i-paa-tirsdag",
+      "subheadline": "AfD nærmer sig et gennembrud ved delstatsvalget i Sachsen-Anhalt tirsdag, og partiets ledelse kalder CDU's afstandtagen en »antidemokratisk kartelaftale«",
+      "body": [
+        "Tirsdag holdes delstatsvalg i Sachsen-Anhalt-området, hvor målinger har givet AfD op mod 43,8 procent af stemmerne. Partiet fordoblede sin opbakning ved det tyske valg i september og har allerede vundet sin hidtil tungeste borgmesterpost, i Zehdenick i Brandenburg.",
+        "Partileder Alice Weidel har tidligere kaldt CDU's såkaldte »brandmur« – den fælles afstandtagen fra samarbejde med AfD – for »en antidemokratisk kartelaftale«. Også i Nordrhein-Westfalen måler instituttet Forsa AfD til 22 procent, langt over partiets resultater for få år siden."
+      ],
+      "whyItMatters": "Et AfD-gennembrud tester, om CDU's brandmur kan holde under pres fra egne vælgere – og hvor længe Europas største økonomi kan styres uden om det næststørste parti i målingerne.",
+      "analysis": "Mønstret er ikke særegent for Tyskland, men konsekvensen er større der: et sammenbrud i brandmuren ville ændre regeringsdannelse i Europas tyngdepunkt, ikke kun i én delstat.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/tyliyr33/20261102-070107-4.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "AfD's Alice Weidel jubler foran partiflag ved et vælgermøde",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/mure-har-praeget-tysk-politik-den-ene-er-historie-den-anden-bliver-der-slaaet-hul-i-paa-tirsdag"
+      },
+      "topics": [
+        "tyskland",
+        "eu-politik",
+        "ekstremisme"
+      ],
+      "entities": [
+        "AfD",
+        "Alice Weidel",
+        "Ulrich Siegmund",
+        "Sachsen-Anhalt"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 75,
+        "decisionValue": 45,
+        "novelty": 62,
+        "sourceQuality": 78,
+        "personalRelevance": 40,
+        "contrast": 85
+      },
+      "claims": [
+        {
+          "text": "AfD er malt til op mod 43,8 pct. forud for delstatsvalget i Sachsen-Anhalt-omraadet tirsdag 8. december",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/mure-har-praeget-tysk-politik-den-ene-er-historie-den-anden-bliver-der-slaaet-hul-i-paa-tirsdag"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Alice Weidel kalder 'brandmuren' en antidemokratisk kartelaftale",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/mure-har-praeget-tysk-politik-den-ene-er-historie-den-anden-bliver-der-slaaet-hul-i-paa-tirsdag"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "To mure har præget tysk politik. Den ene er historie, den anden bliver der slået hul i på tirsdag",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/mure-har-praeget-tysk-politik-den-ene-er-historie-den-anden-bliver-der-slaaet-hul-i-paa-tirsdag",
+          "publishedAt": "2026-12-05T19:30:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-kryptomining-norge-20261206",
+      "eventKey": "norge-datacenter-kryptomining-2026",
+      "materialFacts": [
+        "Fire kryptominevirksomheder stod for ca. 40 pct. af norske datacentres samlede elforbrug i 2025",
+        "Ni anlæg brugte tilsammen 1,5 TWh til mining ud af et samlet datacenterforbrug på 3,3 TWh"
+      ],
+      "section": "Energi",
+      "headline": "Knap halvdelen af strømmen til norske datacentre går til at mine kryptovaluta",
+      "primarySourceUrl": "https://www.computerworld.dk/art/297977/knap-halvdelen-af-stroemmen-til-norske-datacentre-gaar-til-at-mine-kryptovaluta",
+      "subheadline": "Fire kryptominefirmaer stod for op mod 45 procent af hele det norske datacenter-elforbrug i 2025, viser myndighedstal",
+      "body": [
+        "Fire kryptominevirksomheder stod i 2025 for omkring 40 procent af det samlede elforbrug i norske datacentre, viser en rapport fra Nkom og NVE for landets digitaliseringsministerium. Ni datacentre har selv oplyst, at de bruger kapacitet til at mine kryptovaluta.",
+        "De ni anlæg brugte tilsammen cirka 1,5 terawatttimer strøm til formålet ud af et samlet norsk datacenterforbrug på 3,3 terawatttimer. Fire minerselskaber stod for 97 procent af det forbrug."
+      ],
+      "whyItMatters": "Strømmen er den samme, uanset om den går til at mine bitcoin eller til AI og industri – og når mining lægger beslag på op mod halvdelen af forbruget, står den strøm ikke til rådighed for anden digital vækst.",
+      "analysis": "Sagen peger på en bredere nordisk flaskehals: elnettet, ikke kapitalen, sætter grænsen for digital vækst, og uden prioriteringsregler kan mining fortrænge mere produktive formål.",
+      "topics": [
+        "energi",
+        "krypto",
+        "norden",
+        "datacentre"
+      ],
+      "entities": [
+        "Norge",
+        "Nkom",
+        "NVE"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 45,
+        "novelty": 60,
+        "sourceQuality": 65,
+        "personalRelevance": 45,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Fire kryptomining-virksomheder stod for ca. 40 pct. af stroemforbruget i alle norske datacentre i 2025 ifolge Nkom/NVE",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/297977/knap-halvdelen-af-stroemmen-til-norske-datacentre-gaar-til-at-mine-kryptovaluta"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Ni datacentre brugte tilsammen ca. 1,5 TWh til mining ud af et samlet norsk datacenterforbrug paa 3,3 TWh",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/297977/knap-halvdelen-af-stroemmen-til-norske-datacentre-gaar-til-at-mine-kryptovaluta"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Knap halvdelen af strømmen til norske datacentre går til at mine kryptovaluta",
+          "publisher": "Computerworld",
+          "url": "https://www.computerworld.dk/art/297977/knap-halvdelen-af-stroemmen-til-norske-datacentre-gaar-til-at-mine-kryptovaluta",
+          "publishedAt": "2026-12-04T14:29:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://www.computerworld.dk/fil/234648?width=1200&height=630&focus=1",
+        "credit": "Kilde: Computerworld",
+        "alt": "Knap halvdelen af strømmen til norske datacentre går til at mine kryptovaluta",
+        "sourceUrl": "https://www.computerworld.dk/art/297977/knap-halvdelen-af-stroemmen-til-norske-datacentre-gaar-til-at-mine-kryptovaluta"
+      }
+    },
+    {
+      "id": "story-rusland-arktis-20261206",
+      "eventKey": "rusland-arktisk-strategi-2026",
+      "materialFacts": [
+        "Putin har underskrevet en strategi der sigter paa 70-150,6 mio. tons gods paa Nordlig Søvej i hhv. 2030/2035",
+        "Forsker Arild Moe peger paa finansiering som strategiens centrale svaghed"
+      ],
+      "section": "Geopolitik",
+      "headline": "Rusland fremlægger ny arktisk strategi",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/rusland-fremlaegger-ny-arktisk-strategi",
+      "subheadline": "Putin har underskrevet en strategi, der skal mangedoble godsmængden på Den Nordlige Søvej inden 2035 – men finansieringen er det store spørgsmål, siger norsk Arktis-forsker",
+      "body": [
+        "Putin har underskrevet Ruslands nye arktiske strategi, som skal øge godsmængden på Den Nordlige Søvej fra ca. 40 millioner tons i år til 70-109 millioner i 2030 og 110-150,6 millioner i 2035. Det kræver ifølge strategien nye olie- og gasprojekter i Arktis.",
+        "Strategien har også et militært spor: evne til at kontrollere arktisk luftrum og -farvande og om nødvendigt afvise aggression. Forsker Arild Moe fra Fridtjof Nansens Institutt peger på finansiering som det centrale problem: »Det er et ømt punkt.«"
+      ],
+      "whyItMatters": "En udbygget Nordlig Søvej og nye arktiske felter ændrer billedet for fragtruter og ressourcekonkurrence tæt på Grønland og Natos nordflanke – uanset om Rusland reelt kan finansiere planerne.",
+      "analysis": "Spændet mellem Kremls ambitioner og en uafhængig forskers tvivl om finansieringen er pointen: strategier som denne er lige dele kapacitetsopbygning og signal til omverdenen.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/noxdfaan/20250328-082554-6.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR / Reuters/Ritzau Scanpix",
+        "alt": "Arkivfoto af Ruslands præsident Vladimir Putin",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/rusland-fremlaegger-ny-arktisk-strategi"
+      },
+      "topics": [
+        "geopolitik",
+        "arktis",
+        "sikkerhed",
+        "rusland"
+      ],
+      "entities": [
+        "Vladimir Putin",
+        "Rusland",
+        "Arild Moe",
+        "Nordlig Søvej"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 72,
+        "decisionValue": 55,
+        "novelty": 68,
+        "sourceQuality": 80,
+        "personalRelevance": 35,
+        "contrast": 80
+      },
+      "claims": [
+        {
+          "text": "Strategien sigter paa 70-109 mio. tons gods paa Den Nordlige Soevej i 2030 og 110-150,6 mio. tons i 2035, mod ca. 40 mio. tons i 2026",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/rusland-fremlaegger-ny-arktisk-strategi"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Forsker Arild Moe: finansiering er strategiens centrale problem",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/rusland-fremlaegger-ny-arktisk-strategi"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rusland fremlægger ny arktisk strategi",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/rusland-fremlaegger-ny-arktisk-strategi",
+          "publishedAt": "2026-12-04T21:43:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-lillebaelt-tunnel-20261206",
+      "eventKey": "vejdirektoratet-lillebaelt-tunnel-2026",
+      "materialFacts": [
+        "Vejdirektoratet vil undersøge en vejtunnel under Lillebælt af hensyn til forsyningssikkerhed"
+      ],
+      "section": "Danmark",
+      "headline": "Vejdirektoratet vil undersøge tunnel under Lillebælt",
+      "primarySourceUrl": "https://www.tvsyd.dk/fredericia/vejdirektoratet-vil-undersoge-tunnel-under-lillebaelt-62445",
+      "subheadline": "En vejtunnel skal gøre Danmark mindre sårbar, hvis broerne mellem Jylland og Fyn bliver ramt af angreb eller massiv trafik, foreslår Vejdirektoratet",
+      "body": [
+        "Vejdirektoratet vil have undersøgt muligheden for en vejtunnel under Lillebælt som supplement til de to broer. Formålet er forsyningssikkerhed, hvis broforbindelserne bliver ramt af angreb eller spærret af andre årsager.",
+        "»Forbindelsen mellem Jylland og Fyn er meget afgørende. Derfor anbefaler vi, at vi undersøger muligheden for at etablere en vejtunnel,« siger Andreas Egense, afdelingsleder i Vejdirektoratet. Myndigheden undersøger i forvejen en tredje Lillebælt-forbindelse."
+      ],
+      "whyItMatters": "Partierne bag Folketingets infrastrukturaftale skal beslutte, om undersøgelsen skal udvides til en tunnel – et konkret eksempel på, at beredskabshensyn nu vejer tungt i dansk anlægsplanlægning.",
+      "analysis": "At et vejdirektorat fremhæver »angreb« som præmis for en broforbindelse, siger noget om, hvor meget sikkerhedspolitikken er rykket ind i almindelig dansk infrastrukturplanlægning.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Lilleb%C3%A6lt%2C_Denmark%2C_Lilleb%C3%A6ltsbroen.jpg/1920px-Lilleb%C3%A6lt%2C_Denmark%2C_Lilleb%C3%A6ltsbroen.jpg",
+        "credit": "Foto: Karim Pedersen/Wikimedia Commons (CC BY 2.0)",
+        "alt": "Den nye Lillebæltsbro mellem Jylland og Fyn",
+        "sourceUrl": "https://www.tvsyd.dk/fredericia/vejdirektoratet-vil-undersoge-tunnel-under-lillebaelt-62445"
+      },
+      "topics": [
+        "infrastruktur",
+        "danmark",
+        "beredskab"
+      ],
+      "entities": [
+        "Vejdirektoratet",
+        "Andreas Egense",
+        "Lillebælt"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 55,
+        "novelty": 70,
+        "sourceQuality": 65,
+        "personalRelevance": 30,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Vejdirektoratet vil undersoege en vejtunnel under Lillebaelt af hensyn til forsyningssikkerhed, hvis broerne angribes eller spaerres",
+          "sourceUrls": [
+            "https://www.tvsyd.dk/fredericia/vejdirektoratet-vil-undersoge-tunnel-under-lillebaelt-62445"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vejdirektoratet vil undersøge tunnel under Lillebælt",
+          "publisher": "TV SYD",
+          "url": "https://www.tvsyd.dk/fredericia/vejdirektoratet-vil-undersoge-tunnel-under-lillebaelt-62445",
+          "publishedAt": "2026-12-04T00:00:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-oracle-danmark-20261206",
+      "eventKey": "oracle-danmark-regnskab-2026",
+      "materialFacts": [
+        "Oracle Danmarks overskud steg 38,9 pct. til 37 mio. kr., mens driftsresultatet faldt 5,6 pct."
+      ],
+      "section": "Erhverv",
+      "headline": "Oracle i Danmark skovler penge ind: Indtjening øget med 39 procent på et år",
+      "primarySourceUrl": "https://www.computerworld.dk/art/297984/oracle-i-danmark-skovler-penge-ind-indtjening-oeget-med-39-procent-paa-et-aar",
+      "subheadline": "Oracle Danmarks overskud steg næsten 39 procent på et år, selvom det underliggende driftsresultat faldt, ifølge selskabets årsregnskab",
+      "body": [
+        "Oracle Danmarks overskud er steget næsten 39 procent på et år til 37 millioner kroner, mod 24,5 millioner året før, viser årsregnskabet indberettet til Erhvervsstyrelsen. Det sker, selvom driftsresultatet faldt 5,6 procent til 25,7 millioner kroner.",
+        "Lønomkostningerne steg omkring 18 millioner kroner i den danske del af softwaregiganten, som har 132 ansatte under direktør Marc Jardof. Fremgangen i bundlinjen skyldes dermed andet end selve driften."
+      ],
+      "whyItMatters": "Regnskabet er et konkret datapunkt i et marked, hvor amerikanske softwaregiganters danske afdelinger vokser i overskud, mens prisen på arbejdskraft stiger – en tendens, der går igen i it-branchen.",
+      "analysis": "Et stigende overskud på et faldende driftsresultat er typisk et tegn på andet end organisk vækst – og bør læses som det, det er: et regnskabstal, ikke en strategisk sejr.",
+      "topics": [
+        "erhverv",
+        "it",
+        "danmark"
+      ],
+      "entities": [
+        "Oracle Danmark",
+        "Marc Jardof"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 40,
+        "decisionValue": 50,
+        "novelty": 55,
+        "sourceQuality": 72,
+        "personalRelevance": 55,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Oracle Danmarks overskud steg 38,9 pct. til 37 mio. kr. fra 24,5 mio. kr., mens driftsresultatet faldt 5,6 pct. til 25,7 mio. kr.",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/297984/oracle-i-danmark-skovler-penge-ind-indtjening-oeget-med-39-procent-paa-et-aar"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Oracle i Danmark skovler penge ind: Indtjening øget med 39 procent på et år",
+          "publisher": "Computerworld",
+          "url": "https://www.computerworld.dk/art/297984/oracle-i-danmark-skovler-penge-ind-indtjening-oeget-med-39-procent-paa-et-aar",
+          "publishedAt": "2026-12-04T13:25:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://www.computerworld.dk/fil/244743?width=1200&height=630&focus=1",
+        "credit": "Kilde: Computerworld",
+        "alt": "Oracle i Danmark skovler penge ind: Indtjening øget med 39 procent på et år",
+        "sourceUrl": "https://www.computerworld.dk/art/297984/oracle-i-danmark-skovler-penge-ind-indtjening-oeget-med-39-procent-paa-et-aar"
+      }
+    },
+    {
+      "id": "story-haandbold-em-20261206",
+      "eventKey": "dk-haandbold-em-tyrkiet-storsejr-2026",
+      "materialFacts": [
+        "Danmark besejrede Tyrkiet 40-16 ved håndbold-EM og avancerede videre"
+      ],
+      "section": "Sport",
+      "headline": "KARAKTERER Blot én spiller får 10 efter sejr på 24 mål",
+      "primarySourceUrl": "https://www.dr.dk/sporten/haandbold/em/karakterer-blot-en-spiller-faar-10-efter-sejr-paa-24-maal",
+      "subheadline": "Danmark valsede over værtsnationen Tyrkiet 40-16 ved håndbold-EM, og debutant Cecilie Højgaard Brandt fik den eneste topkarakter",
+      "body": [
+        "Det danske kvindehåndboldlandshold vandt 40-16 over værtsnationen Tyrkiet ved EM. Cecilie Højgaard Brandt fik den eneste 10-takst i sin landsholdsdebut ved en stor slutrunde med 7 mål på 8 forsøg fra højrefløjen.",
+        "Emma Friis scorede 5 mål, heraf 4 i kampens første syv minutter, mens Kristina Jørgensen bidrog med 7 oplæg og 3 mål fra bagkæden. Landstræner Helle Thomsen brugte sejren til at rotere truppen og skåne nøglespillere."
+      ],
+      "whyItMatters": "En 24-måls sejr over værtsnationen er mere end et kantet resultat – det er et dansk landshold, der demonstrerer dybde nok til at hvile profiler midt i en slutrunde uden at gå på kompromis med resultatet.",
+      "analysis": "At en debutant henter turneringens hidtil eneste 10-takst, siger noget om bredden i dansk kvindehåndbold lige nu – og er præcis den slags landsholdspræstation, der fortjener sin plads uden at skulle begrundes i andet end sporten selv.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/1zkm5tlp/brandt.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Cecilie Højgaard Brandt skyder på mål for Danmark ved håndbold-EM",
+        "sourceUrl": "https://www.dr.dk/sporten/haandbold/em/karakterer-blot-en-spiller-faar-10-efter-sejr-paa-24-maal"
+      },
+      "topics": [
+        "sport",
+        "haandbold",
+        "danske-landshold"
+      ],
+      "entities": [
+        "Cecilie Højgaard Brandt",
+        "Danmark",
+        "Tyrkiet",
+        "Helle Thomsen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 20,
+        "novelty": 60,
+        "sourceQuality": 75,
+        "personalRelevance": 60,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Danmark besejrede Tyrkiet 40-16 ved haandbold-EM 5. december 2026",
+          "sourceUrls": [
+            "https://www.dr.dk/sporten/haandbold/em/karakterer-blot-en-spiller-faar-10-efter-sejr-paa-24-maal"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Cecilie Hoejgaard Brandt fik 7 maal paa 8 forsoeg og den eneste 10-takst",
+          "sourceUrls": [
+            "https://www.dr.dk/sporten/haandbold/em/karakterer-blot-en-spiller-faar-10-efter-sejr-paa-24-maal"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "KARAKTERER Blot én spiller får 10 efter sejr på 24 mål",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/sporten/haandbold/em/karakterer-blot-en-spiller-faar-10-efter-sejr-paa-24-maal",
+          "publishedAt": "2026-12-05T21:27:00Z",
+          "kind": "reporting"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "Dansker overtager ledelsen af et af Europas største forskningsanlæg",
+      "headline": "Dansker overtager ledelsen af et af Europas største forskningsanlæg",
+      "summary": "Jane Hvolbæk Nielsen, tidligere institutdirektør for DTU Fysik, er tiltrådt som generaldirektør for European Spallation Source (ESS) i Lund.",
+      "publisher": "Ingeniøren",
+      "section": "Forskning",
+      "publishedAt": "2026-12-05T04:00:00Z",
+      "url": "https://ing.dk/artikel/dansker-overtager-ledelsen-af-et-af-europas-stoerste-forskningsanlaeg"
+    },
+    {
+      "text": "Ruslands hybridkrig forandrer sig: Ekspert har fire bud på Europas modtræk",
+      "headline": "Ruslands hybridkrig forandrer sig: Ekspert har fire bud på Europas modtræk",
+      "summary": "Rusland har i år øget sine gråzoneangreb mod Europa: forsvarsvirksomheder i blandt andet Tyskland, Italien, Bulgarien, Slovakiet, Polen, Tjekkiet og Estland er ramt af sabotage og brandattentater, og luftfartsselskaber og skoler er også blevet mål.",
+      "publisher": "Ingeniøren",
+      "section": "Sikkerhed",
+      "publishedAt": "2026-12-06T04:00:00Z",
+      "url": "https://ing.dk/artikel/ruslands-hybridkrig-forandrer-sig-ekspert-har-fire-bud-paa-europas-modtraek"
+    },
+    {
+      "text": "Elprisen falder efter flere dages højdespringere",
+      "headline": "Elprisen falder efter flere dages højdespringere",
+      "summary": "Elprisen falder tilbage efter flere dages usædvanligt høje niveauer.",
+      "publisher": "DR",
+      "section": "Penge",
+      "publishedAt": "2026-12-06T05:34:37Z",
+      "url": "https://www.dr.dk/nyheder/seneste/elprisen-falder-efter-flere-dages-hoejdespringere"
+    },
+    {
+      "text": "Højesteret afviser at udskyde henrettelsen af manden bag Fort Hood-massakren",
+      "headline": "Højesteret afviser at udskyde henrettelsen af manden bag Fort Hood-massakren",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-05T19:50:38Z",
+      "url": "https://www.dr.dk/nyheder/seneste/hoejesteret-afviser-udskyde-henrettelsen-af-manden-bag-fort-hood-massakren"
+    },
+    {
+      "text": "Mindst 23 mennesker omkommet i forlis ud for Tunesien",
+      "headline": "Mindst 23 mennesker omkommet i forlis ud for Tunesien",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-05T20:32:48Z",
+      "url": "https://www.dr.dk/nyheder/seneste/mindst-23-mennesker-omkommet-i-forlis-ud-tunesien"
+    },
+    {
+      "text": "Trumps tidligere nationale sikkerhedsrådgiver idømt seks måneders fængsel",
+      "headline": "Trumps tidligere nationale sikkerhedsrådgiver idømt seks måneders fængsel",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-04T19:33:56Z",
+      "url": "https://www.dr.dk/nyheder/seneste/trumps-tidligere-nationale-sikkerhedsraadgiver-idoemt-seks-maaneders-faengsel"
+    },
+    {
+      "text": "Putin deltager ikke i G20-topmøde i USA",
+      "headline": "Putin deltager ikke i G20-topmøde i USA",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-04T19:09:39Z",
+      "url": "https://www.dr.dk/nyheder/seneste/putin-deltager-ikke-i-g20-topmoede-i-usa"
+    },
+    {
+      "text": "Uniteds sejr blev skæmmet af forsinket kampstart og protester: 'Vi er blevet narret af ejerne i mange år'",
+      "headline": "Uniteds sejr blev skæmmet af forsinket kampstart og protester: 'Vi er blevet narret af ejerne i mange år'",
+      "summary": "Manchester United vandt, men kampen blev forsinket af fanprotester mod klubbens ejere.",
+      "publisher": "DR",
+      "section": "Sport",
+      "publishedAt": "2026-12-05T21:04:59Z",
+      "url": "https://www.dr.dk/sporten/fodbold/england/uniteds-sejr-blev-skaemmet-af-forsinket-kampstart-og-protester-vi-er-blevet-narret-af-ejerne-i"
+    },
+    {
+      "text": "Ekspertgruppes anbefalinger om nye bilafgifter udskudt",
+      "headline": "Ekspertgruppes anbefalinger om nye bilafgifter udskudt",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-04T14:47:11Z",
+      "url": "https://www.dr.dk/nyheder/seneste/ekspertgruppes-anbefalinger-om-nye-bilafgifter-udskudt"
+    },
+    {
+      "text": "Tysker mistænkes for langvarig kidnapning af barn",
+      "headline": "Tysker mistænkes for langvarig kidnapning af barn",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-05T15:35:30Z",
+      "url": "https://www.dr.dk/nyheder/seneste/tysker-mistaenkes-langvarig-kidnapning-af-barn"
+    },
+    {
+      "text": "Brand i kinesisk motorvejstunnel har kostet 26 mennesker livet",
+      "headline": "Brand i kinesisk motorvejstunnel har kostet 26 mennesker livet",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-05T08:03:30Z",
+      "url": "https://www.dr.dk/nyheder/seneste/brand-i-kinesisk-motorvejstunnel-har-kostet-26-mennesker-livet"
+    },
+    {
+      "text": "Det forsvant 6.000 jobber i USA i november",
+      "headline": "Det forsvant 6.000 jobber i USA i november",
+      "summary": "USA mistede netto 6.000 job uden for landbrug i november mod en ventet stigning på 90.000; ledigheden faldt alligevel til 4,0 pct.",
+      "publisher": "E24",
+      "section": "Internasjonal økonomi",
+      "publishedAt": "2026-12-04T14:30:00Z",
+      "url": "https://e24.no/internasjonal-oekonomi/i/3B9Xmq/det-forsvant-6-000-jobber-i-usa-i-november-langt-svakere-enn-ventet"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-maca-havfrue-20261206",
+      "mode": "experience",
+      "kind": "Udstilling",
+      "status": "upcoming",
+      "title": "Hans Christian Andersen: The Little Mermaid & the Golden Age of Illustration",
+      "provider": "MACA Museum",
+      "url": "https://www.macamuseum.com/",
+      "availability": "Åbner 20. december 2026, Toldbodgade 12, København K. Voksne 160 kr., studerende 135 kr., børn gratis",
+      "commitment": "1-2 timer",
+      "description": "MACA Museum åbner en ny udstilling om H.C. Andersens Den Lille Havfrue og illustrationskunstens guldalder, med originalkunst fra de klassiske illustrationstraditioner omkring eventyret.",
+      "rationale": "Et oplagt serendipitetsvalg uden for arbejdsprofilen: en ny, officielt bekræftet udstilling i København, der sætter et af Danmarks mest eksporterede kulturprodukter ind i en kunsthistorisk ramme snarere end en turistkliché.",
+      "topics": [
+        "kunst",
+        "kultur",
+        "serendipitet"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://images.squarespace-cdn.com/content/v1/664b6a7418a01821f846f932/b2277450-d433-462f-8e6a-96605eea96e6/little_mermaid_banner_smaller_text.jpg?format=1500w",
+        "credit": "Kilde: MACA Museum",
+        "alt": "Officiel udstillingsplakat for Hans Christian Andersen: The Little Mermaid & the Golden Age of Illustration",
+        "sourceUrl": "https://www.macamuseum.com/"
+      }
+    },
+    {
+      "id": "rec-cspan-huang-20261206",
+      "mode": "watch",
+      "kind": "Officiel optagelse",
+      "status": "new",
+      "title": "NVIDIA CEO Jensen Huang Opening Statement",
+      "provider": "C-SPAN",
+      "url": "https://www.c-span.org/clip/senate-committee/nvidia-ceo-jensen-huang-opening-statement/5211776",
+      "commitment": "8 min",
+      "description": "Jensen Huangs egen åbningserklæring for den amerikanske Senats banksudvalg 3. december 2026, hvor han afviser anklager om bevidst at have omgået eksportkontrol over for Kina.",
+      "rationale": "Dagens lead-historie hviler på andenhånds-gengivelse af høringen. Her er kildematerialet selv – Huangs egne ord, uden redigering – som et direkte supplement til DR's og Nationalbankens vurdering af konsekvenserne.",
+      "topics": [
+        "ai",
+        "usa",
+        "markeder"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-cosmos-academic-conf-20261206",
+      "mode": "read",
+      "kind": "Essay",
+      "status": "new",
+      "title": "The Death of the Academic Conference",
+      "creator": "Andrew Lou, Tianyi Alex Qiu og Cosmos Institute",
+      "provider": "Cosmos Institute",
+      "url": "https://blog.cosmos-institute.org/p/the-death-of-the-academic-conference",
+      "commitment": "12-15 min",
+      "description": "Essay om, hvordan AI-genereret forskning oversvømmer peer review med plausible, men lødige artikler – og underminerer konferencers evne til at signalere, hvilket arbejde fortjener opmærksomhed.",
+      "rationale": "Et friskt (udgivet 4. december), frit tilgængeligt perspektiv på AI's indvirkning på institutioner og meritokrati – relevant for en læser med årtiers erfaring i, hvordan netværk versus formelle kvalifikationskrav afgør adgang i internationale institutioner.",
+      "topics": [
+        "ai",
+        "institutioner",
+        "forskning"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 85,
+    "freshness": 80,
+    "novelty": 70,
+    "perspectiveBalance": 75,
+    "render": 100
+  }
+}
