@@ -1,0 +1,839 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-08-full",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T05:42:00Z",
+  "readingMinutes": 10,
+  "title": "Thomas' Nyheder",
+  "dek": "Et sanktionssvigt hos Danfoss, en knækket vinge hos Vestas, ny amerikansk told mod EU, dansk udviklingskapital i Indien og Afrika - og et kvindelandshold med maksimumpoint ved håndbold-EM.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-danfoss-sanktion-20261208",
+      "eventKey": "danfoss-kolovrat-sanktionsomgaelse-2026-12",
+      "materialFacts": [
+        "Tysk politi stormede Radisson Blu Senator Hotel i Lübeck og anholdt Nikita S., ejer af handelsfirmaet Global Trade.",
+        "Det sanktionerede russiske selskab Kolovrat har de seneste knap to år indsendt 20 overensstemmelseserklæringer for Danfoss-produkter via et tyrkisk mellemled.",
+        "Danfoss siger, det tager sanktionsoverholdelse meget alvorligt, men kan ikke garantere, at autoriserede distributører ikke videresælger til Rusland."
+      ],
+      "section": "Erhverv",
+      "headline": "En tidlig morgen stormede politiet luksushotel: Russisk importør af Danfoss udpeges som indkøbscentral for våbenindustrien",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/penge/en-tidlig-morgen-stormede-politiet-luksushotel-russisk-importoer-af-danfoss-udpeges-som",
+      "subheadline": "Et tysk politiraid og 20 overensstemmelseserklæringer binder en sanktioneret russisk virksomhed til dansk eksportudstyr - og rejser spørgsmål om, hvor godt danske koncerner reelt kan spore deres egne produkter.",
+      "body": [
+        "Tysk politi stormede tidligt om morgenen Radisson Blu Senator Hotel i Lübeck og anholdt den 39-årige Nikita S., ejer af handelsfirmaet Global Trade. Han mistænkes for at stå bag et netværk, der har kanaliseret sanktionerede vestlige komponenter til Rusland - herunder fra den danske koncern Danfoss.",
+        "Det russiske selskab Kolovrat, sanktioneret af USA siden 2024 for levering af dele til våbenproduktion, har de seneste to år indsendt 20 overensstemmelseserklæringer for Danfoss-produkter via et tyrkisk mellemled - en del af 751 erklæringer indsendt fra andet kvartal 2025 til oktober i år."
+      ],
+      "whyItMatters": "Sagen rammer kernen af dansk eksportkontrol: selv koncerner med compliance-programmer kan ikke garantere, at autoriserede distributører ikke videresælger til Rusland, når varerne først er ude af huset.",
+      "analysis": "Jurist Nicolaj Sivan Holst kalder beviserne et stort problem, hvis sanktionerede Danfoss-dele ender i russisk produktion - og DR fandt sporet med åbne kilder, hvad Danfoss med egne data i princippet burde kunne gøre lettere.",
+      "counterpoint": "Danfoss afviser ikke sagens fakta, men fastholder, at virksomheden tager sanktionsoverholdelse alvorligt og har kontraktuelle forbud mod videresalg til Rusland hos distributørerne.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/richzf4q/radisson_crop001_crop001.jpg?im=SmartCrop%2Csize%3D%28736%2C414%29",
+        "credit": "Kilde: DR",
+        "alt": "Radisson Blu Senator Hotel i Lübeck, hvor tysk politi anholdt den mistænkte bagmand",
+        "sourceUrl": "https://www.dr.dk/nyheder/penge/en-tidlig-morgen-stormede-politiet-luksushotel-russisk-importoer-af-danfoss-udpeges-som"
+      },
+      "topics": [
+        "eksportkontrol",
+        "sanktioner",
+        "rusland",
+        "erhverv",
+        "di"
+      ],
+      "entities": [
+        "Danfoss",
+        "Kolovrat",
+        "Global Trade",
+        "Nikita S.",
+        "Nicolaj Sivan Holst"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 82,
+        "decisionValue": 70,
+        "novelty": 78,
+        "sourceQuality": 85,
+        "personalRelevance": 92,
+        "contrast": 65
+      },
+      "claims": [
+        {
+          "text": "Kolovrat har indsendt 20 overensstemmelseserklæringer for Danfoss-produkter de seneste knap to år.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/en-tidlig-morgen-stormede-politiet-luksushotel-russisk-importoer-af-danfoss-udpeges-som"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Tysk politi anholdt Nikita S. ved en razzia på Radisson Blu Senator Hotel i Lübeck.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/en-tidlig-morgen-stormede-politiet-luksushotel-russisk-importoer-af-danfoss-udpeges-som"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Danfoss siger, det tager sanktionsoverholdelse meget alvorligt, men kan ikke garantere mod videresalg til Rusland.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/en-tidlig-morgen-stormede-politiet-luksushotel-russisk-importoer-af-danfoss-udpeges-som"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "En tidlig morgen stormede politiet luksushotel: Russisk importør af Danfoss udpeges som indkøbscentral for våbenindustrien",
+          "publisher": "DR Nyheder",
+          "url": "https://www.dr.dk/nyheder/penge/en-tidlig-morgen-stormede-politiet-luksushotel-russisk-importoer-af-danfoss-udpeges-som",
+          "publishedAt": "2026-12-05T07:12:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-ustr-section301-20261208",
+      "eventKey": "ustr-section301-eu-overkapacitet-2026-12",
+      "materialFacts": [
+        "USTR fastslog 2. december, at EU's praksis omkring strukturel overkapacitet i fremstilling er urimelig og belaster amerikansk handel.",
+        "USTR foreslår 15 procent tillægstold på EU-varer, der kan stige til 20 procent ved utilfredsstillende konsultationer.",
+        "Kommentarfristen er 5. januar 2027, og høringer begynder 25. januar 2027."
+      ],
+      "section": "EU og handel",
+      "headline": "USTR proposes Section 301 tariffs on 14 economies over 'structural excess capacity' and production in manufacturing sectors",
+      "primarySourceUrl": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html",
+      "subheadline": "Washington foreslår straftold på op til 20 procent på EU-varer for det, USTR kalder strukturel overkapacitet i industrien - endnu en runde i den handelsuro, der lægger sig på dansk eksport.",
+      "body": [
+        "USTR fastslog 2. december, at EU's praksis omkring strukturel overkapacitet i fremstilling er urimelig og belaster amerikansk handel. Afgørelsen åbner en ny toldrunde mod EU under handelslovens Section 301.",
+        "USTR foreslår 15 procent tillægstold på EU-varer, stigende til 20 procent ved utilfredsstillende konsultationer; den høje sats udløber 1. december 2028. Kommentarfrist er 5. januar 2027, høringer fra 25. januar."
+      ],
+      "whyItMatters": "For danske eksportvirksomheder er det endnu en runde i handelsuroen mellem USA og EU - en usikkerhed, der lægger sig på toppen af eksisterende toldsatser.",
+      "analysis": "Forslaget refererer til den eksisterende amerikansk-europæiske rammeaftale, hvilket tyder på, at Washington bruger truslen som forhandlingsløftestang snarere end et endeligt skridt.",
+      "image": {
+        "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/category-hero/2022/lightning-thunderstorm-purple.jpg",
+        "credit": "Kilde: KPMG",
+        "alt": "USTR proposes Section 301 tariffs on 14 economies over 'structural excess capacity' and production in manufacturing sectors",
+        "sourceUrl": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html"
+      },
+      "topics": [
+        "eu-handel",
+        "usa",
+        "toldsatser",
+        "handelspolitik"
+      ],
+      "entities": [
+        "USTR",
+        "Jamieson Greer",
+        "EU",
+        "Europa-Kommissionen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 85,
+        "decisionValue": 80,
+        "novelty": 70,
+        "sourceQuality": 70,
+        "personalRelevance": 95,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "USTR foreslår 15 procent tillægstold på EU-varer, stigende til op til 20 procent ved utilfredsstillende konsultationer.",
+          "sourceUrls": [
+            "https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Kommentarfristen er 5. januar 2027, og offentlige høringer begynder 25. januar 2027.",
+          "sourceUrls": [
+            "https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "USTR proposes Section 301 tariffs on 14 economies over 'structural excess capacity' and production in manufacturing sectors",
+          "publisher": "KPMG",
+          "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html",
+          "publishedAt": "2026-12-02T00:00:00Z",
+          "kind": "analysis"
+        }
+      ]
+    },
+    {
+      "id": "story-vestas-aktiefald-20261208",
+      "eventKey": "vestas-v236-vingebrud-aktiefald-2026-12",
+      "materialFacts": [
+        "Vestas-aktien faldt 18,5 procent, og omkring 34 milliarder kroner i markedsværdi blev udslettet.",
+        "En vinge knækkede på en V236-havvindmølle ved den hollandske Kust West-havvindmøllepark.",
+        "Det er det andet vingesvigt på en V236-mølle siden juli."
+      ],
+      "section": "Erhverv",
+      "headline": "Vestas-aktien lukker med et fald på 18,5 procent",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/penge/vestas-aktien-lukker-med-et-fald-paa-18-5-procent",
+      "subheadline": "En knækket vinge på en havvindmølle i Holland udløste det største kursfald hos Vestas i flere år - og rejser spørgsmål om en designfejl på selskabets eneste havmølle.",
+      "body": [
+        "Vestas-aktien faldt 18,5 procent mandag, hvilket udslettede omkring 34 milliarder kroner i markedsværdi. Faldet kom, efter at en vinge knækkede på en havvindmølle af typen V236 ved den hollandske Kust West-havvindmøllepark, hvor dele af vingen løsnede sig.",
+        "Det er det andet vingesvigt på en V236-mølle siden juli, da en lignende hændelse skete under installation. V236 er ifølge Pedersen Vestas' eneste havmølle, så en designfejl vil potentielt ramme hele den udrullede flåde."
+      ],
+      "whyItMatters": "Vestas er en af Danmarks største eksportvirksomheder og en hjørnesten i den grønne omstilling som industri - et gentaget svigt på selskabets eneste havmølle er derfor mere end en enkeltsag.",
+      "analysis": "Investeringsstrateg Jacob Pedersen fra Middelfart Sparekasse kalder reaktionen voldsom, drevet af bekymring for en designfejl. Vestas undersøger sagen, men har endnu ikke offentliggjort en årsag.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/usqgvpub/20261117-171056-2.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Vestas-vindmølle af samme type som den, der fik en vinge til at knække ved den hollandske havvindmøllepark Kust West",
+        "sourceUrl": "https://www.dr.dk/nyheder/penge/vestas-aktien-lukker-med-et-fald-paa-18-5-procent"
+      },
+      "topics": [
+        "vindenergi",
+        "erhverv",
+        "groen-omstilling",
+        "aktiemarked"
+      ],
+      "entities": [
+        "Vestas",
+        "Jacob Pedersen",
+        "Middelfart Sparekasse"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 68,
+        "novelty": 75,
+        "sourceQuality": 85,
+        "personalRelevance": 80,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Vestas-aktien faldt 18,5 procent, og cirka 34 mia. kr. i markedsværdi blev udslettet.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/vestas-aktien-lukker-med-et-fald-paa-18-5-procent"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "En vinge knækkede på en V236-havvindmølle ved Kust West-havvindmølleparken i Holland.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/vestas-aktien-lukker-med-et-fald-paa-18-5-procent"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vestas-aktien lukker med et fald på 18,5 procent",
+          "publisher": "DR Nyheder",
+          "url": "https://www.dr.dk/nyheder/penge/vestas-aktien-lukker-med-et-fald-paa-18-5-procent",
+          "publishedAt": "2026-12-07T16:09:11Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-nationalbanken-ai-risiko-20261208",
+      "eventKey": "nationalbanken-finansiel-stabilitet-ai-risiko-2026-12",
+      "materialFacts": [
+        "Alle systemiske danske banker har likviditet til mindst fire måneder i et hårdt stressscenarie.",
+        "Fem store amerikanske techselskabers obligationsudstedelse er vokset fra under 1 til næsten 10 procent af investment grade-markedet.",
+        "Andelen af danske boliglån med renteløbetid under et år er steget fra 19 til 28 procent siden 2021."
+      ],
+      "section": "Finans",
+      "headline": "Globale risici understreger behovet for at fastholde robustheden i den finansielle sektor",
+      "primarySourceUrl": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor",
+      "subheadline": "Nationalbanken advarer om, at amerikanske techselskabers gældsfinansierede AI-satsning og danskernes kortere renteløbetider lægger sig som to nye risici ovenpå et i øvrigt robust banksystem.",
+      "body": [
+        "Ifølge Nationalbankens seneste analyse har alle systemiske banker likviditet til mindst fire måneders hård stress uden fundingadgang, de fleste til mindst seks. Analysen peger dog på to voksende risici.",
+        "Fem store amerikanske techselskaber udstedte i 2026 obligationer for cirka 300 mia. dollar til AI-investeringer, op fra under 1 til næsten 10 procent af investment grade-markedet. Danske boliglån med renteløbetid under et år er samtidig steget fra 19 til 28 procent siden 2021."
+      ],
+      "whyItMatters": "Begge risici ligger uden om bankernes stresstest: en AI-finansieret gældsboble i USA og dansk boligejer-eksponering mod rentestigninger i 2027.",
+      "analysis": "Nationalbanken bemærker, at enkelte institutter kommer tæt på kapitalbevaringsbufferen i stresstesten, selv om sektoren samlet opfylder kravene - et gennemsnit kan dække over sårbare enkeltinstitutter.",
+      "image": {
+        "url": "https://www.nationalbanken.dk/media/erqj5uub/189-samfund.jpg?width=1200&height=630&v=1dd7b60cd900eb0&hmac=34f65b80ec3fa8d24ee8e1f9d89eeff91683cb7091203353a651901567a4389d",
+        "credit": "Kilde: Danmarks Nationalbank",
+        "alt": "Nationalbankens eget illustrationsfoto til analysen om finansiel stabilitet",
+        "sourceUrl": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor"
+      },
+      "topics": [
+        "pengepolitik",
+        "finansiel-stabilitet",
+        "ai",
+        "boliglaan"
+      ],
+      "entities": [
+        "Danmarks Nationalbank"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 78,
+        "decisionValue": 72,
+        "novelty": 60,
+        "sourceQuality": 95,
+        "personalRelevance": 80,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Fem store amerikanske techselskabers obligationsudstedelse er vokset til næsten 10 procent af investment grade-markedet i 2026.",
+          "sourceUrls": [
+            "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Andelen af danske boliglån med renteløbetid under et år er steget fra 19 til 28 procent siden 2021.",
+          "sourceUrls": [
+            "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Globale risici understreger behovet for at fastholde robustheden i den finansielle sektor",
+          "publisher": "Danmarks Nationalbank",
+          "url": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler/analyse/2026/globale-risici-understreger-behovet-for-at-fastholde-robustheden-i-den-finansielle-sektor",
+          "publishedAt": "2026-12-01T00:00:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-impactfund-indien-afrika-20261208",
+      "eventKey": "impactfund-denmark-india-africa-2026-12",
+      "materialFacts": [
+        "Impact Fund Denmark investerer 64 mio. kr. i den indiske agtech-virksomhed FarMart.",
+        "FarMart forbinder 4,5 mio. småbønder med opkøbere og omsætter for over 500 mio. dollar årligt.",
+        "Fonden forpligtede i november op til 20 mio. dollar til Lightrock Africa Growth Fund II."
+      ],
+      "section": "Vækstmarkeder",
+      "headline": "Impact Fund Denmark invests in strengthening Indian smallholder farmers",
+      "primarySourceUrl": "https://impactfund.dk/news/impact-fund-denmark-invests-in-strengthening-indian-smallholder-farmers/",
+      "subheadline": "Den danske udviklingsfond går videre ind i Indien og Afrika med investeringer i landbrugsteknologi og vækstvirksomheder - markeder, hvor dansk erhvervsliv længe har søgt fodfæste.",
+      "body": [
+        "Impact Fund Denmark investerer 64 mio. kr. i den indiske agtech-virksomhed FarMart i en runde på 35 mio. dollar. FarMart forbinder via en app 4,5 mio. indiske småbønder med opkøbere og markedsdata og omsætter for over 500 mio. dollar årligt.",
+        "Investeringen kommer kort efter, at fonden i november forpligtede op til 20 mio. dollar - cirka 127 mio. kr. - til Lightrock Africa Growth Fund II, der investerer i finans, sundhed og ren energi i Kenya, Nigeria og Sydafrika sammen med IFC og Swedfund."
+      ],
+      "whyItMatters": "Det er dansk udviklingskapital, der følger vækstmarkeder - Indien og Afrika - hvor danske virksomheder og organisationer længe har søgt fodfæste.",
+      "analysis": "Fondsdirektør Lars Bo Bertram kalder FarMart et eksempel på den vækst, fonden vil investere i: et teknologiselskab, der skalerer ved at løse en grundlæggende udfordring i det indiske samfund.",
+      "image": {
+        "url": "https://impactfund.dk/wp-content/uploads/2026/12/03/farmartpic.avif",
+        "credit": "Kilde: Impact Fund Denmark",
+        "alt": "Billede fra Impact Fund Denmarks egen omtale af investeringen i den indiske agtech-virksomhed FarMart",
+        "sourceUrl": "https://impactfund.dk/news/impact-fund-denmark-invests-in-strengthening-indian-smallholder-farmers/"
+      },
+      "topics": [
+        "vaekstmarkeder",
+        "indien",
+        "afrika",
+        "udviklingsfinansiering"
+      ],
+      "entities": [
+        "Impact Fund Denmark",
+        "FarMart",
+        "Lightrock",
+        "Lars Bo Bertram"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 60,
+        "novelty": 65,
+        "sourceQuality": 85,
+        "personalRelevance": 88,
+        "contrast": 70
+      },
+      "claims": [
+        {
+          "text": "Impact Fund Denmark investerer 64 mio. kr. (10 mio. dollar) i FarMart i en runde på 35 mio. dollar.",
+          "sourceUrls": [
+            "https://impactfund.dk/news/impact-fund-denmark-invests-in-strengthening-indian-smallholder-farmers/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Fonden forpligtede i november op til 20 mio. dollar til Lightrock Africa Growth Fund II.",
+          "sourceUrls": [
+            "https://impactfund.dk/news/impact-fund-denmark-invests-in-african-growth-fund/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Impact Fund Denmark invests in strengthening Indian smallholder farmers",
+          "publisher": "Impact Fund Denmark",
+          "url": "https://impactfund.dk/news/impact-fund-denmark-invests-in-strengthening-indian-smallholder-farmers/",
+          "publishedAt": "2026-12-03T08:06:15Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Impact Fund Denmark invests in African growth fund",
+          "publisher": "Impact Fund Denmark",
+          "url": "https://impactfund.dk/news/impact-fund-denmark-invests-in-african-growth-fund/",
+          "publishedAt": "2026-11-18T05:00:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-dfscarf-ban-20261208",
+      "eventKey": "df-torklaedeforbud-fagforbund-2026-12",
+      "materialFacts": [
+        "Dansk Folkeparti foreslår et forbud mod islamiske tørklæder for alle offentligt ansatte samt elever og studerende.",
+        "Fem store fagforbund advarer mod forslaget.",
+        "Et religionsneutralt forbud vil juridisk også skulle omfatte andre religiøse symboler."
+      ],
+      "section": "Danmark",
+      "headline": "Messerschmidt sendte presbold til Mette Frederiksen – nu advarer fem store fagforbund",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/messerschmidt-sendte-presbold-til-mette-frederiksen-nu-advarer-fem-store-fagforbund",
+      "subheadline": "Dansk Folkepartis forslag om et tørklædeforbud for offentligt ansatte møder modstand fra fem af landets største fagforbund, der peger på, hvor mange medlemmer det reelt vil ramme.",
+      "body": [
+        "Dansk Folkeparti har foreslået at forbyde islamiske tørklæder for offentligt ansatte samt elever og studerende - et udspil, der kom efter statsminister Mette Frederiksens egen kritik af tørklæder. Fem fagforbund, blandt andre FOA og Dansk Sygeplejeråd, advarer nu mod forslaget.",
+        "FOA-formand Mona Striib peger på, hvor mange offentligt ansatte der bærer tørklæde, og kalder et forbud ufornuftigt. En undersøgelse fra 2018 viste, at 21 procent af minoritetsetniske kvinder 15-29 år bar tørklæde, mens 3 procent angav ikke selv at kunne vælge, eller kun i begrænset omfang."
+      ],
+      "whyItMatters": "Professor Frederik Waage (SDU) siger, et forbud specifikt mod muslimske tørklæder vil være grundlovsproblematisk - det skal formuleres religionsneutralt.",
+      "analysis": "En religionsneutral regel rammer også andre trosretninger - jødiske kalotter, sikhers turbaner, kristne kors som smykke - langt mere vidtgående, end debatten antyder.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/jcdk3dka/messerschmidt-toerklaede.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Morten Messerschmidt (DF), der har foreslået et forbud mod tørklæder for offentligt ansatte",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/messerschmidt-sendte-presbold-til-mette-frederiksen-nu-advarer-fem-store-fagforbund"
+      },
+      "topics": [
+        "politik",
+        "danmark",
+        "religion"
+      ],
+      "entities": [
+        "Morten Messerschmidt",
+        "Dansk Folkeparti",
+        "Mette Frederiksen",
+        "Mona Striib",
+        "FOA",
+        "Frederik Waage"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 30,
+        "novelty": 55,
+        "sourceQuality": 80,
+        "personalRelevance": 20,
+        "contrast": 85
+      },
+      "claims": [
+        {
+          "text": "Fem fagforbund, heriblandt FOA og Dansk Sygeplejeråd, advarer mod DF's forslag om tørklædeforbud.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/messerschmidt-sendte-presbold-til-mette-frederiksen-nu-advarer-fem-store-fagforbund"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "En SIRI-undersøgelse fra 2018 viste, at 21 procent af minoritetsetniske kvinder 15-29 år bar tørklæde, og 3 procent angav ikke selv at kunne vælge, eller kun i begrænset omfang.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/messerschmidt-sendte-presbold-til-mette-frederiksen-nu-advarer-fem-store-fagforbund"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Professor Frederik Waage (SDU) siger, at et forbud specifikt mod muslimske tørklæder vil være problematisk i forhold til grundloven, og at det skal formuleres religionsneutralt.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/maa-du-have-et-kors-om-halsen-se-hvilke-andre-religioese-symboler-et-toerklaedeforbud-kan-ramme"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Messerschmidt sendte presbold til Mette Frederiksen – nu advarer fem store fagforbund",
+          "publisher": "DR Nyheder",
+          "url": "https://www.dr.dk/nyheder/indland/messerschmidt-sendte-presbold-til-mette-frederiksen-nu-advarer-fem-store-fagforbund",
+          "publishedAt": "2026-12-07T10:12:13Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Må du have et kors om halsen? Se, hvilke andre religiøse symboler et tørklædeforbud kan ramme",
+          "publisher": "DR Nyheder",
+          "url": "https://www.dr.dk/nyheder/indland/maa-du-have-et-kors-om-halsen-se-hvilke-andre-religioese-symboler-et-toerklaedeforbud-kan-ramme",
+          "publishedAt": "2026-12-07T19:00:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-nasa-roman-20261208",
+      "eventKey": "nasa-roman-teleskop-foerste-billeder-2026-12",
+      "materialFacts": [
+        "NASA har offentliggjort de første syv billeder fra Nancy Grace Roman-rumteleskopet.",
+        "Teleskopet, opsendt 30. august 2026, har et synsfelt mindst 100 gange større end Hubbles.",
+        "Fuld videnskabelig drift begynder 1. januar 2027."
+      ],
+      "section": "Videnskab",
+      "headline": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "primarySourceUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "subheadline": "Det nye rumteleskop har sendt sine første billeder hjem - et enkelt billede af Carina-tågen fylder over en milliard pixels og dækker et synsfelt mindst 100 gange større end Hubbles.",
+      "body": [
+        "NASA har offentliggjort de første syv billeder fra Nancy Grace Roman-rumteleskopet, opsendt 30. august 2026. Det største billede har over 10 milliarder pixels, og et ni-timers billede af Carina-tågen dækker 19.000 kvadrat-lysår.",
+        "Teleskopets synsfelt er mindst 100 gange større end Hubbles. Det har fotograferet galaksehoben Abell 3128, 800 mio. lysår borte, og en mosaik af Mælkevejens centrum med 300 mio. stjerner. Fuld videnskabelig drift begynder 1. januar 2027."
+      ],
+      "whyItMatters": "Et teleskop med Hubbles skarphed, men et synsfelt stort nok til at kortlægge himlen frem for at punktmåle den, åbner en ny skala af astronomisk kortlægning.",
+      "analysis": "NASA-administrator Jared Isaacman kalder billederne det første bevis på, hvad teleskopet kan. De syv billeder er kun begyndelsen: fra januar går Roman i fuld videnskabelig drift.",
+      "image": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg",
+        "credit": "Kilde: NASA",
+        "alt": "Et af de første billedudsnit fra Nancy Grace Roman-rumteleskopet",
+        "sourceUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      },
+      "topics": [
+        "rumfart",
+        "videnskab",
+        "udland"
+      ],
+      "entities": [
+        "NASA",
+        "Jared Isaacman",
+        "Nicky Fox",
+        "Nancy Grace Roman Space Telescope"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 20,
+        "novelty": 90,
+        "sourceQuality": 90,
+        "personalRelevance": 10,
+        "contrast": 95
+      },
+      "claims": [
+        {
+          "text": "Det største af de første Roman-billeder indeholder over 10 milliarder pixels.",
+          "sourceUrls": [
+            "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Roman-teleskopets synsfelt er mindst 100 gange større end Hubbles.",
+          "sourceUrls": [
+            "https://science.nasa.gov/mission/roman-space-telescope/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Roman Space Telescope",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/roman-space-telescope/",
+          "publishedAt": "2026-12-01T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "publishedAt": "2026-12-07T20:37:09Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-haandbold-em-20261208",
+      "eventKey": "dk-haandbold-em-gruppesejr-graekenland-2026-12",
+      "materialFacts": [
+        "Danmark slog Grækenland 41-26 og vandt gruppe C med maksimumpoint ved håndbold-EM.",
+        "Landstræner Helle Thomsen gav spillerne en skarp opsang i en timeout ved stillingen 16-10.",
+        "Danmark rejser videre til mellemrunden i Rumænien, hvor meget tyder på, at Rumænien bliver den første modstander torsdag - programmet er endnu ikke officielt bekræftet."
+      ],
+      "section": "Sport",
+      "headline": "Helle Thomsen gav kæmpe skideballe – nu forklarer hun",
+      "primarySourceUrl": "https://sport.tv2.dk/haandbold/2026-12-07-helle-thomsen-gav-kaempe-skideballe-nu-forklarer-hun",
+      "subheadline": "Det danske kvindelandshold vandt gruppe C ved håndbold-EM med en 41-26-sejr over Grækenland, efter landstræneren gav spillerne en skarp opsang i pausen.",
+      "body": [
+        "Det danske kvindehåndboldlandshold slog Grækenland 41-26 og vandt dermed gruppe C ved EM med maksimumpoint. Ved stillingen 16-10 i første halvleg gav landstræner Helle Thomsen sine spillere en skarp opsang i en timeout: »Vågn nu op, for fanden da. Er der ikke nogen af os, der gider det her?«",
+        "Danmark rejser nu videre til mellemrunden i Rumænien, hvor meget tyder på, at Rumænien bliver den første modstander torsdag - programmet er endnu ikke officielt bekræftet."
+      ],
+      "whyItMatters": "En sejr med maksimumpoint i gruppespillet sender Danmark videre som et af de hold, modstanderne skal tage alvorligt i mellemrunden.",
+      "analysis": "Opsangen midt i en sejr viser en træner, der ikke lader resultatet alene afgøre, om præstationen er god nok - et signal om ambitionsniveauet foran de hårdere kampe i Rumænien.",
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/a/1/7/a17d4a45-06ae-41ae-b5ce-065fbfd655f3?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCwwLDY4NzUsMzg2Nw&s=83b3e68782dfee1a78b29f23d0cf0c11",
+        "credit": "Kilde: TV 2",
+        "alt": "Det danske kvindehåndboldlandshold under EM-kampen mod Grækenland",
+        "sourceUrl": "https://sport.tv2.dk/haandbold/2026-12-07-helle-thomsen-gav-kaempe-skideballe-nu-forklarer-hun"
+      },
+      "topics": [
+        "sport",
+        "haandbold",
+        "danmark"
+      ],
+      "entities": [
+        "Helle Thomsen",
+        "kvindelandsholdet",
+        "Graekenland",
+        "Romania"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 15,
+        "novelty": 55,
+        "sourceQuality": 80,
+        "personalRelevance": 40,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Danmark slog Grækenland 41-26 og vandt gruppe C med maksimumpoint ved håndbold-EM.",
+          "sourceUrls": [
+            "https://sport.tv2.dk/haandbold/2026-12-07-helle-thomsen-gav-kaempe-skideballe-nu-forklarer-hun"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Landstræner Helle Thomsen gav i en timeout en skarp opsang ved stillingen 16-10.",
+          "sourceUrls": [
+            "https://sport.tv2.dk/haandbold/2026-12-07-helle-thomsen-gav-kaempe-skideballe-nu-forklarer-hun"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Helle Thomsen gav kæmpe skideballe – nu forklarer hun",
+          "publisher": "TV 2 Sport",
+          "url": "https://sport.tv2.dk/haandbold/2026-12-07-helle-thomsen-gav-kaempe-skideballe-nu-forklarer-hun",
+          "publishedAt": "2026-12-07T21:07:59Z",
+          "kind": "reporting"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "Løkke afslører splid om bankernes særskat på Marienborg",
+      "headline": "Løkke afslører splid om bankernes særskat på Marienborg",
+      "url": "https://www.altinget.dk/artikel/loekke-afsloerer-splid-om-bankernes-saerskat-paa-marienborg",
+      "publisher": "Altinget",
+      "section": "Politik",
+      "publishedAt": "2026-12-07T14:30:00Z",
+      "summary": "Lars Løkke Rasmussen afslørede på Finans Danmarks årsmøde intern splid i regeringen om bankskatten: Moderaterne vil beskatte bankerne som resten af erhvervslivet, mens SF ikke ser stort behov for at sænke den."
+    },
+    {
+      "text": "Landbrug & Fødevarer ansætter ny direktør for Sundhed, Dyrevelfærd & Markeder",
+      "headline": "Landbrug & Fødevarer ansætter ny direktør for Sundhed, Dyrevelfærd & Markeder",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15263768/landbrug-and-fodevarer-ansaetter-ny-direktor-for-sundhed-dyrevelfaerd-and-markeder-en-staerk-profil-pa-et-vigtigt-tidspunkt?lang=da",
+      "publisher": "Ritzau (pressemeddelelse)",
+      "section": "Ledelse",
+      "publishedAt": "2026-11-02T00:00:00Z",
+      "summary": "Charlotte Vilstrup Castle, tidligere veterinærdirektør i Fødevarestyrelsen, er 1. december tiltrådt i den nye post hos Landbrug & Fødevarer."
+    },
+    {
+      "text": "Dansker overtager ledelsen af et af Europas største forskningsanlæg",
+      "headline": "Dansker overtager ledelsen af et af Europas største forskningsanlæg",
+      "url": "https://ing.dk/artikel/dansker-overtager-ledelsen-af-et-af-europas-stoerste-forskningsanlaeg",
+      "publisher": "Ingeniøren",
+      "section": "Forskning",
+      "publishedAt": "2026-12-05T04:00:00Z",
+      "summary": "Jane Hvolbæk Nielsen, tidligere institutdirektør for DTU Fysik, er tiltrådt som generaldirektør for neutronforskningsanlægget European Spallation Source i Sverige."
+    },
+    {
+      "text": "ECB publishes new digital euro progress report",
+      "headline": "ECB publishes new digital euro progress report",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "publisher": "ECB",
+      "section": "Pengepolitik",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "Pilotfasen for den digitale euro skal begynde i andet halvår 2027 med ECB og 19 nationale centralbanker som brugere og 36 betalingstjenesteudbydere i betatest."
+    },
+    {
+      "text": "Finanstilsynet: Mange fejl i bankernes kreditvurdering ved ydelse af boliglån",
+      "headline": "Finanstilsynet: Mange fejl i bankernes kreditvurdering ved ydelse af boliglån",
+      "url": "https://ugebrev.dk/flashnews/finanstilsynet-mange-fejl-i-bankernes-kreditvurdering-ved-ydelse-af-boliglaan/",
+      "publisher": "Økonomisk Ugebrev",
+      "section": "Finans",
+      "publishedAt": "2026-12-07T08:49:57Z",
+      "summary": "Finanstilsynets tematiske undersøgelse finder væsentlige fejl i bankernes kreditvurdering ved højrisiko-boliglån, i forlængelse af tilsynets tidligere undersøgelser af boligfinansiering fra 2020-2022."
+    },
+    {
+      "text": "Forsker frygter, at ny Wegovy-pille vil lokke raske danskere",
+      "headline": "Forsker frygter, at ny Wegovy-pille vil lokke raske danskere",
+      "url": "https://www.dr.dk/nyheder/indland/forsker-frygter-ny-wegovy-pille-vil-lokke-raske-danskere",
+      "publisher": "DR Nyheder",
+      "section": "Sundhed",
+      "publishedAt": "2026-12-07T19:41:00Z",
+      "summary": "Novo Nordisk lancerer Wegovy som tablet i Danmark fra 21. december. Forsker Rasmus Køster-Rasmussen advarer om, at pillen kan friste raske danskere, selv om de fleste nuværende brugere ikke behandler en sygdom."
+    },
+    {
+      "text": "Fængselsbetjente fra Kosovo tiltalt",
+      "headline": "Fængselsbetjente fra Kosovo tiltalt",
+      "url": "https://www.dr.dk/nyheder/indland/faengselsbetjente-fra-kosovo-tiltalt",
+      "publisher": "DR Nyheder",
+      "section": "Krimi",
+      "publishedAt": "2026-12-07T08:37:19Z",
+      "summary": "To kosovoiske fængselsbetjente under oplæring i Danmark er tiltalt for vold mod en indsat i Vestre Fængsel - oplæringen hænger sammen med en plan om at huse udviste indsatte i Kosovo."
+    },
+    {
+      "text": "Musiker Kevin Godley er død",
+      "headline": "Musiker Kevin Godley er død",
+      "url": "https://www.dr.dk/nyheder/seneste/musiker-kevin-godley-er-doed",
+      "publisher": "DR Nyheder",
+      "section": "Kultur",
+      "publishedAt": "2026-12-07T08:32:52Z",
+      "summary": "Kevin Godley, medstifter af bandet 10cc og anerkendt musikvideo-regissør for blandt andre Duran Duran og The Beatles, er død som 81-årig."
+    },
+    {
+      "text": "Manchester United vs RB Leipzig UEFA Champions League preview: Revitalised Red Devils collide with high-scoring Die Roten Bullen",
+      "headline": "Manchester United vs RB Leipzig UEFA Champions League preview: Revitalised Red Devils collide with high-scoring Die Roten Bullen",
+      "url": "https://www.goal.com/en/news/manchester-united-rb-leipzig-uefa-champions-league-preview/bltf45ee49724296f91",
+      "publisher": "Goal.com",
+      "section": "Fodbold",
+      "publishedAt": "2026-12-07T06:06:20Z",
+      "summary": "United, der vandt sidst over Coventry i Pochettinos første sejr som manager, møder Leipzig på Old Trafford i en kamp om placering i Champions League."
+    },
+    {
+      "text": "Emil Nielsen er første finalist i kampen om at blive Årets Sportsnavn 2026",
+      "headline": "Emil Nielsen er første finalist i kampen om at blive Årets Sportsnavn 2026",
+      "url": "https://teamdanmark.dk/presse/nyheder/2026/december/emil-nielsen-er-foerste-finalist-i-kampen-om-at-blive-aarets-sportsnavn-2026",
+      "publisher": "Team Danmark",
+      "section": "Håndbold",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "Målmanden, der vandt Champions League med Barcelona og senere Club World Championship med Veszprém, er nomineret som første finalist til Årets Sportsnavn."
+    },
+    {
+      "text": "Efter brevkaos: Nu går det bedre med at få dem frem til tiden",
+      "headline": "Efter brevkaos: Nu går det bedre med at få dem frem til tiden",
+      "url": "https://www.dr.dk/nyheder/indland/efter-brevkaos-nu-gaar-det-bedre-med-faa-dem-frem-til-tiden",
+      "publisher": "DR Nyheder",
+      "section": "Infrastruktur",
+      "publishedAt": "2026-12-07T12:53:17Z",
+      "summary": "97 procent af testbreve nåede frem til tiden, efter Dao overtog brevdistributionen fra PostNord - men selskabet fik 15.000 klager om forsinkelser i sin første måned."
+    },
+    {
+      "text": "Dansker overlever sætbolde og avancerer i Kjøbenhavn Open",
+      "headline": "Dansker overlever sætbolde og avancerer i Kjøbenhavn Open",
+      "url": "https://avisendanmark.dk/sport/dansker-overlever-saetbolde-og-avancerer-i-kjoebenhavn-open",
+      "publisher": "Avisen Danmark",
+      "section": "Tennis",
+      "publishedAt": "2026-12-07T20:55:05Z",
+      "summary": "Carl Emil Overbeck overlevede sætbolde mod Anton Shepp og gik videre til anden runde i ATP Challenger-turneringen Kjøbenhavn Open."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-mallaby-infinity-20261208",
+      "mode": "read",
+      "kind": "bog",
+      "status": "timely",
+      "title": "The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence",
+      "creator": "Sebastian Mallaby",
+      "provider": "Financial Times & Standard Chartered Business Book of the Year 2026",
+      "url": "https://www.cfr.org/articles/sebastian-mallaby-wins-the-financial-times-business-book-of-the-year-for-a-second-time",
+      "description": "Mallaby vandt netop prisen for anden gang (første gang for sin Greenspan-biografi). Bogen bygger på over 30 timers interview med Demis Hassabis samt rivaler og mentorer.",
+      "rationale": "Giver AI-vækstfortællingen biografisk dybde i stedet for hype - skrevet af en forfatter, der allerede har vist, han kan dechifrere magt og kapital.",
+      "topics": [
+        "ai",
+        "erhverv"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-ferguson-empires-20261208",
+      "mode": "read",
+      "kind": "langt essay",
+      "status": "timely",
+      "title": "Empires of AI: The Rise and Fall of a New Global Order",
+      "creator": "Niall Ferguson, Lisa Klaassen, Eric Schmidt",
+      "provider": "Foreign Affairs",
+      "url": "https://aiweekly.co/alerts/ferguson-and-schmidt-cast-ai-as-an-imperial-technology",
+      "description": "Argumenterer, at USA og Kina bygger rivaliserende AI-'imperier', mens resten af verden bliver afhængige brugere, med Taiwan og TSMC som den centrale flaskehals.",
+      "rationale": "Direkte i hans register: handel, geopolitik og industripolitik omkring AI som imperie-teknologi - stof til eftertanke for en tidligere handelsforhandler.",
+      "topics": [
+        "ai",
+        "geopolitik",
+        "eu-handel"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-geopolitics-chips-20261208",
+      "mode": "listen",
+      "kind": "podcast",
+      "status": "timely",
+      "title": "Microchips, Geopolitics, and the Limits of AI",
+      "creator": "George Friedman, Christian Smith",
+      "provider": "Geopolitical Futures (Talking Geopolitics)",
+      "url": "https://geopoliticalfutures.com/microchips-geopolitics-and-the-limits-of-ai-podcast/",
+      "description": "En kort samtale om chips som geopolitisk aktiv og et skeptisk blik på AGI-hypen, med Taiwans dominans i chipproduktion som omdrejningspunkt.",
+      "rationale": "Kort nok til en pendlertur, men direkte relevant for hans baggrund i handel og geopolitik.",
+      "commitment": "30 min",
+      "topics": [
+        "geopolitik",
+        "teknologi"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-artificial-film-20261208",
+      "mode": "watch",
+      "kind": "film",
+      "status": "upcoming",
+      "title": "Artificial",
+      "creator": "Luca Guadagnino",
+      "provider": "Biografpremiere 25. december 2026 (USA)",
+      "url": "https://www.screendaily.com/reviews/artificial-review-andrew-garfield-impresses-as-openais-sam-altman-in-luca-guadagninos-surprisingly-toothless-ai-thriller/5221095.article",
+      "description": "Guadagninos dramatisering af OpenAI-historien med Andrew Garfield som Sam Altman og Mark Rylance som Geoffrey Hinton.",
+      "rationale": "En biografoplevelse, ikke pligtlæsning - samme stof som ugens AI-nyheder, men fortalt som drama.",
+      "topics": [
+        "ai",
+        "kultur"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-tracey-emin-20261208",
+      "mode": "experience",
+      "kind": "kunstudstilling",
+      "status": "available",
+      "title": "Tracey Emin: A Second Life",
+      "creator": "Tracey Emin",
+      "provider": "Louisiana, Humlebæk (med Tate Modern)",
+      "url": "https://louisiana.dk/en/exhibition/tracey-emin/",
+      "availability": "8. oktober 2026 - 18. april 2027",
+      "description": "Fyrre års praksis samlet på tværs af maleri, tegning, skulptur, tekstil og installation, organiseret sammen med Tate Modern.",
+      "rationale": "Dagens rene fornøjelse - uden kobling til arbejde, handel eller AI, og inden for en halv times kørsel.",
+      "topics": [
+        "kunst",
+        "kultur"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://louisiana.dk/wp-content/uploads/2026/05/7.-Tracey-Emin-The-End-of-Love-2024-©-Tracey-Emin.-Tate.-full_jpg-huge_jpg.jpg",
+        "credit": "© Tracey Emin / Tate",
+        "alt": "Tracey Emins maleri 'The End of Love' (2024), udstillet på Louisiana",
+        "sourceUrl": "https://louisiana.dk/en/exhibition/tracey-emin/"
+      }
+    }
+  ],
+  "quality": {
+    "editorialConfidence": 78,
+    "sourceDiversity": 70
+  }
+}
