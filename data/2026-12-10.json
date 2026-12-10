@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-20261210",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T05:37:13Z",
+  "readingMinutes": 11,
+  "title": "Thomas' Nyheder",
+  "dek": "Vismændenes klimaregning, et nyt lederskifte på børsen og en forsvarsfond med Lauritzen i front — plus håndbold-EM, et cykelhold i opløsning og dagens Danmark.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "thomas-s1-dors-2026-12-10",
+      "eventKey": "dors-oekonomi-miljoe-2026-12",
+      "materialFacts": [
+        "Vismændenes miljøformandskab vurderer klimaneutralitet i 2045 kan nås med et velfærdstab på ca. 0,2 pct. af BNP, forudsat CCS fungerer i stor skala",
+        "Rådet afviser offentlig støtte til kernekraft som økonomisk ukonkurrencedygtig mod sol/vind, men udelukker ikke privat investering",
+        "Rådet kritiserer regeringen for manglende cost-benefit-dokumentation på bl.a. et brintrør med op til 16,5 mia. kr. i støtte"
+      ],
+      "section": "Økonomi og klima",
+      "headline": "Økonomi og Miljø, 2026",
+      "primarySourceUrl": "https://dors.dk/nyheder/oekonomi-miljoe-2026",
+      "subheadline": "Vismændene vurderer, at klimaneutralitet i 2045 kan nås med et beskedent velfærdstab — men kun hvis CCS lykkes, og de afviser offentlig støtte til kernekraft",
+      "body": [
+        "De Økonomiske Råds miljøformandskab vurderer, at Danmark kan nå klimaneutralitet i 2045 med et \"beskedent velfærdstab på ca. 0,2 pct. af BNP\" — forudsat at CO2-fangst og -lagring (CCS) fungerer i stor skala. Rådet afviser offentlig støtte til kernekraft, fordi teknologien ikke er konkurrencedygtig over for sol og vind i Danmark, men udelukker ikke privat investering på markedsvilkår.",
+        "Samtidig kritiserer rådet regeringen for at mangle cost-benefit-dokumentation på lav netprioritet til batterier, forlængede Nordsø-tilladelser og en ny brintrørledning med op til 16,5 mia. kr. i offentlig støtte."
+      ],
+      "whyItMatters": "For en virksomhed eller investor, der skal vurdere dansk energipolitik, sætter uafhængige økonomer her tal på regningen — og skiller politisk prioriterede støtteordninger fra samfundsøkonomisk fornuftige investeringer.",
+      "analysis": "Det mest opsigtsvækkende er, at et uafhængigt råd fraråder støtte til kernekraft på markedsvilkårs-argumenter, mens det samtidig kræver dokumentation for et brintprojekt, regeringen allerede har sat i gang.",
+      "counterpoint": "Skønnet på 0,2 pct. hviler på, at CCS lykkes i stor skala inden 2045 — en forudsætning, rapporten selv fremhæver som den centrale usikkerhed.",
+      "image": {
+        "url": "https://dors.dk/files/styles/open_graph/public/media/image/DSC_6060_SH.jpg?h=020d62ca&itok=3r8oIeu-",
+        "credit": "Foto: De Økonomiske Råd",
+        "alt": "Formandskabet for De Økonomiske Råd 2026, fire navngivne vismænd og -kvinder bag rapporten",
+        "sourceUrl": "https://dors.dk/nyheder/oekonomi-miljoe-2026"
+      },
+      "topics": [
+        "energi",
+        "klima",
+        "makroøkonomi",
+        "erhvervsvilkår"
+      ],
+      "entities": [
+        "De Økonomiske Råd",
+        "Jette Bredahl Jacobsen",
+        "Danmark"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 88,
+        "decisionValue": 82,
+        "novelty": 74,
+        "sourceQuality": 96,
+        "personalRelevance": 86,
+        "contrast": 58
+      },
+      "claims": [
+        {
+          "text": "Klimaneutralitet i 2045 kan nås med et velfærdstab på ca. 0,2 pct. af BNP, forudsat CCS fungerer i stor skala",
+          "sourceUrls": [
+            "https://dors.dk/files/media/M26%20Pressemeddelelse.pdf"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Rådet ser intet argument for offentlig støtte til kernekraft sammenlignet med sol/vind, men udelukker ikke privat investering",
+          "sourceUrls": [
+            "https://dors.dk/files/media/M26_Disk_Kapitel%200_Hovedkonklusioner.pdf"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Rådet kritiserer regeringen for manglende dokumentation på bl.a. et brintrør med op til 16,5 mia. kr. i offentlig støtte",
+          "sourceUrls": [
+            "https://dors.dk/files/media/M26_Disk_Kapitel%200_Hovedkonklusioner.pdf"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Økonomi og Miljø, 2026",
+          "publisher": "De Økonomiske Råd",
+          "url": "https://dors.dk/nyheder/oekonomi-miljoe-2026",
+          "publishedAt": "2026-12-08T11:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Pressemeddelelse – Økonomi og Miljø 2026",
+          "publisher": "De Økonomiske Råd",
+          "url": "https://dors.dk/files/media/M26%20Pressemeddelelse.pdf",
+          "publishedAt": "2026-12-08T11:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Hovedkonklusioner",
+          "publisher": "De Økonomiske Råd",
+          "url": "https://dors.dk/files/media/M26_Disk_Kapitel%200_Hovedkonklusioner.pdf",
+          "publishedAt": "2026-12-08T11:00:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "thomas-s2-nasdaq-2026-12-10",
+      "eventKey": "nasdaq-copenhagen-jessen-president-2026-12",
+      "materialFacts": [
+        "Mark Jessen bliver President for Nasdaq Copenhagen og Head of Listings Denmark fra 1. februar 2027",
+        "Han afløser Nikolaj Kosakewitsch, der rykker op til at lede Nasdaqs europæiske Market Services"
+      ],
+      "section": "Erhverv og kapitalmarkeder",
+      "headline": "Nasdaq Appoints Mark Jessen as President of Nasdaq Copenhagen and Head of Listings Denmark",
+      "primarySourceUrl": "https://view.news.eu.nasdaq.com/view?id=b1af5b16d7be400f03019ee636c2b1089&lang=en",
+      "subheadline": "ATP-direktør bliver ny topchef for Nasdaq Copenhagen fra februar 2027 og skal gøre børsnoteringer mere attraktive for danske vækstvirksomheder",
+      "body": [
+        "Mark Jessen, i dag direktør for danske aktier i ATP, bliver fra 1. februar 2027 ny President for Nasdaq Copenhagen og Head of Listings Denmark. Han afløser Nikolaj Kosakewitsch, der rykker op som chef for Nasdaqs europæiske Market Services efter at have fungeret som konstitueret direktør i mellemtiden.",
+        "Jessen udtaler, at han vil arbejde for at gøre børsnoteringer mere attraktive og sikre, at Nasdaq Copenhagen forbliver et relevant sted at rejse kapital for ambitiøse danske selskaber."
+      ],
+      "whyItMatters": "For en rådgiver eller bestyrelse, der overvejer en børsnotering, er skiftet relevant, fordi det falder i en periode med få nynoteringer på Nasdaq Copenhagen.",
+      "analysis": "Jessens baggrund fra ATP — en institutionel investor snarere end en bankmand — kan signalere, at Nasdaq Copenhagen vil prioritere forholdet til de store danske kapitalejere højere i jagten på flere noteringer.",
+      "topics": [
+        "erhverv",
+        "kapitalmarkeder",
+        "navnenyt"
+      ],
+      "entities": [
+        "Nasdaq Copenhagen",
+        "Mark Jessen",
+        "Nikolaj Kosakewitsch",
+        "ATP"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 88,
+        "novelty": 80,
+        "sourceQuality": 85,
+        "personalRelevance": 90,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Mark Jessen bliver President for Nasdaq Copenhagen og Head of Listings Denmark fra 1. februar 2027 og afløser Nikolaj Kosakewitsch",
+          "sourceUrls": [
+            "https://view.news.eu.nasdaq.com/view?id=b1af5b16d7be400f03019ee636c2b1089&lang=en"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nasdaq Appoints Mark Jessen as President of Nasdaq Copenhagen and Head of Listings Denmark",
+          "publisher": "Nasdaq",
+          "url": "https://view.news.eu.nasdaq.com/view?id=b1af5b16d7be400f03019ee636c2b1089&lang=en",
+          "publishedAt": "2026-12-08T08:00:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "thomas-s3-defcon-2026-12-10",
+      "eventKey": "defcon-solutions-forsvarsfond-2026-12",
+      "materialFacts": [
+        "Ni danske virksomheder og TEKNIQ har stiftet fonden DefCon Solutions for at give SMV'er lettere adgang til forsvarsmarkedet",
+        "Tidligere skatteminister Karsten Lauritzen udpeges som bestyrelsesformand; 20 virksomheder er medlemmer ved lanceringen"
+      ],
+      "section": "Erhverv og forsvar",
+      "headline": "Ny fond skal give flere virksomheder lettere adgang til forsvarsmarkedet",
+      "primarySourceUrl": "https://via.ritzau.dk/pressemeddelelse/15337762/ny-fond-skal-give-flere-virksomheder-lettere-adgang-til-forsvarsmarkedet?lang=da",
+      "subheadline": "Ni danske virksomheder og brancheforeningen TEKNIQ stifter fonden DefCon Solutions med tidligere skatteminister Karsten Lauritzen som bestyrelsesformand",
+      "body": [
+        "Ni danske virksomheder — blandt andre BILA, Hydraulico, DanAmmo og Frontmatec Group — har sammen med TEKNIQ stiftet fonden DefCon Solutions for lettere adgang til forsvarsmarkedet. Tidligere minister og Venstres forsvarsordfører Karsten Lauritzen indstilles som bestyrelsesformand. Ved lanceringen tæller fonden 20 medlemsvirksomheder.",
+        "Baggrunden er mere end 30 mia. kr. i uindfriede modkøbsforpligtelser fra udenlandske forsvarsleverandører — vilkår, der skal sikre dansk industri en andel af indkøbene, men hidtil kun i begrænset omfang er blevet til ordrer til mindre virksomheder."
+      ],
+      "whyItMatters": "For SMV'er i forsvarsindustrien er fonden et forsøg på at omsætte modkøbskrav til faktiske kontrakter.",
+      "analysis": "At en garvet politisk profil som Lauritzen sættes i spidsen, signalerer, at fonden skal være en reel mellemmand over for ministerier og udenlandske leverandører, ikke blot endnu et branchenetværk.",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karsten_Lauritzen_(cropped).jpg",
+        "credit": "Foto: Wikimedia Commons",
+        "alt": "Arkivfoto af Karsten Lauritzen, der er udpeget som bestyrelsesformand for den nye forsvarsfond DefCon Solutions",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karsten_Lauritzen_(cropped).jpg"
+      },
+      "topics": [
+        "erhverv",
+        "forsvar",
+        "navnenyt"
+      ],
+      "entities": [
+        "TEKNIQ",
+        "DefCon Solutions",
+        "Karsten Lauritzen",
+        "BILA A/S",
+        "Frontmatec Group"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 72,
+        "decisionValue": 80,
+        "novelty": 82,
+        "sourceQuality": 78,
+        "personalRelevance": 84,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Ni danske virksomheder og TEKNIQ har stiftet fonden DefCon Solutions; Karsten Lauritzen udpeges som bestyrelsesformand",
+          "sourceUrls": [
+            "https://via.ritzau.dk/pressemeddelelse/15337762/ny-fond-skal-give-flere-virksomheder-lettere-adgang-til-forsvarsmarkedet?lang=da"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Baggrunden er over 30 mia. kr. i uindfriede modkøbsforpligtelser fra udenlandske forsvarsleverandører",
+          "sourceUrls": [
+            "https://via.ritzau.dk/pressemeddelelse/15337762/ny-fond-skal-give-flere-virksomheder-lettere-adgang-til-forsvarsmarkedet?lang=da"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ny fond skal give flere virksomheder lettere adgang til forsvarsmarkedet",
+          "publisher": "TEKNIQ",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15337762/ny-fond-skal-give-flere-virksomheder-lettere-adgang-til-forsvarsmarkedet?lang=da",
+          "publishedAt": "2026-12-09T05:35:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "thomas-s4-elnet-2026-12-10",
+      "eventKey": "elnet-hastighed-aftale-energioe-bornholm-2026-12",
+      "materialFacts": [
+        "En bred politisk aftale skal skære 2-3 år af sagsbehandlingstiden for store elnetsprojekter",
+        "Naboer inden for 300 meter af en ny transformerstation ved Sose på Bornholm kan få staten til at opkøbe deres bolig til fuld erstatning; 16 mio. kr. er afsat"
+      ],
+      "section": "Energi og erhverv",
+      "headline": "Elaftale får blandet modtagelse hos naboerne til Danmarks Energiø",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/elaftale-faar-blandet-modtagelse-hos-naboerne-til-danmarks-energioe",
+      "subheadline": "En bred politisk aftale skal skære 2-3 år af sagsbehandlingen for store elnetsprojekter; naboer til en ny transformerstation på Bornholm får til gengæld tilbud om fuld erstatning",
+      "body": [
+        "En bred politisk aftale skal gøre store elnetprojekter to til tre år hurtigere. DI's Troels Ranis kalder det \"et afgørende fremskridt for virksomheders muligheder for at investere, elektrificere og skabe vækst\", mens Dansk Erhvervs Ulrich Bang siger, \"adgang til strøm skal være et konkurrenceparameter for Danmark\".",
+        "Naboer inden for 300 meter af en ny transformerstation ved Sose på Bornholm får tilbud om statsligt opkøb til fuld erstatning. Der er afsat 16 mio. kr. Beboerforeningens formand kalder det \"en stor lettelse\", mens beboer Bjarne Schou siger: \"Jeg er først tryg ved situationen, når jeg står med en underskrevet kontrakt om køb af mit hus i hånden.\""
+      ],
+      "whyItMatters": "Langsom nettilslutning er en hyppig flaskehals for industriinvesteringer, så kortere sagsbehandling rammer et reelt problem.",
+      "analysis": "At aftalen udmøntes i erstatning ved ét anlæg på Bornholm, viser, at udbygningen også har en lokal pris.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/hazhnops/billede1_crop001.png?im=SmartCrop%2Csize%3D%28582%2C327%29",
+        "credit": "Foto: DR",
+        "alt": "Beboer på Bornholm, der bor nær den planlagte transformerstation ved Sose og venter på en afklaring om opkøb af sin bolig",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/elaftale-faar-blandet-modtagelse-hos-naboerne-til-danmarks-energioe"
+      },
+      "topics": [
+        "energi",
+        "erhvervsvilkår",
+        "infrastruktur"
+      ],
+      "entities": [
+        "Energiø Bornholm",
+        "Dansk Industri",
+        "Dansk Erhverv",
+        "Troels Ranis"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 76,
+        "decisionValue": 78,
+        "novelty": 70,
+        "sourceQuality": 84,
+        "personalRelevance": 80,
+        "contrast": 62
+      },
+      "claims": [
+        {
+          "text": "En bred politisk aftale skal skære 2-3 år af sagsbehandlingstiden for store elnetsprojekter",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/elaftale-faar-blandet-modtagelse-hos-naboerne-til-danmarks-energioe",
+            "https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/12/aftale-om-hurtigere-elnet-gavner-virksomheder"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Naboer inden for 300 meter af en ny transformerstation ved Sose på Bornholm kan få staten til at opkøbe deres bolig til fuld erstatning; 16 mio. kr. er afsat",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/elaftale-faar-blandet-modtagelse-hos-naboerne-til-danmarks-energioe"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "DI's Troels Ranis kalder aftalen et afgørende fremskridt for virksomheders investeringsmuligheder",
+          "sourceUrls": [
+            "https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/12/aftale-om-hurtigere-elnet-gavner-virksomheder"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Dansk Erhvervs Ulrich Bang siger, adgang til strøm skal være et konkurrenceparameter og ikke en årsag til at investeringer og arbejdspladser placeres i andre lande",
+          "sourceUrls": [
+            "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/ny-aftale-skal-satte-tempo-pa-udbygningen-af-elnettet"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Elaftale får blandet modtagelse hos naboerne til Danmarks Energiø",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/elaftale-faar-blandet-modtagelse-hos-naboerne-til-danmarks-energioe",
+          "publishedAt": "2026-12-09T19:31:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Aftale om hurtigere elnet gavner virksomheder",
+          "publisher": "Dansk Industri",
+          "url": "https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/12/aftale-om-hurtigere-elnet-gavner-virksomheder",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Ny aftale skal sætte tempo på udbygningen af elnettet",
+          "publisher": "Dansk Erhverv",
+          "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/ny-aftale-skal-satte-tempo-pa-udbygningen-af-elnettet",
+          "publishedAt": "2026-12-09T08:31:13Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "thomas-s5-roskilde-2026-12-10",
+      "eventKey": "roskilde-creepshooting-66-kvinder-2026-12",
+      "materialFacts": [
+        "Tre udenlandske mænd er tiltalt for at have filmet mindst 66 kvinder på toiletterne under Roskilde Festival i juli",
+        "Festivalen har siden sat højere urinaler op og skærpet overvågningen af toiletområder"
+      ],
+      "section": "Danmark",
+      "headline": "'Creepshooting' på Roskilde Festival: 66 kvinder blev filmet, mens de tissede",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/creepshooting-paa-roskilde-festival-66-kvinder-blev-filmet-mens-de-tissede",
+      "subheadline": "Tre udenlandske mænd er tiltalt for at have filmet mindst 66 kvinder med skjulte kameraer på festivalens toiletområder i juli",
+      "body": [
+        "Tre udenlandske mænd er tiltalt for blufærdighedskrænkelse efter at have filmet mindst 66 kvinder, mens de brugte udendørs toiletfaciliteter under årets Roskilde Festival i juli. Et skjult videokamera var gemt i en murstenslignende genstand ved en hæk i et naturareal nær toiletterne. De tiltalte risikerer op til to års fængsel og et seksårigt indrejseforbud, hvis de kendes skyldige.",
+        "Roskilde Festival har siden sat højere urinaler op og skærpet overvågningen af toiletområderne. Vicedirektør Christina Bilde siger, sagen \"kræver et øget fokus på respektfuld adfærd i samfundet generelt\"."
+      ],
+      "whyItMatters": "Sagen rammer en af landets største kulturbegivenheder og rejser spørgsmålet, hvordan urinaler og hække bør designes, så de ikke skaber blinde vinkler.",
+      "analysis": "Omfanget — 66 identificerede ofre fra et enkelt, koordineret setup — adskiller sagen fra enkeltstående krænkelser og peger på systematik i udførelsen.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/zcwpzezv/20250630-145621-l.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Foto: DR",
+        "alt": "Toiletområde ved Roskilde Festival, hvor skjulte kameraer blev fundet gemt ved hækkene",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/creepshooting-paa-roskilde-festival-66-kvinder-blev-filmet-mens-de-tissede"
+      },
+      "topics": [
+        "kriminalitet",
+        "retssager",
+        "danmark"
+      ],
+      "entities": [
+        "Roskilde Festival",
+        "Christina Bilde"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 40,
+        "novelty": 78,
+        "sourceQuality": 88,
+        "personalRelevance": 20,
+        "contrast": 92
+      },
+      "claims": [
+        {
+          "text": "Tre udenlandske mænd er tiltalt for blufærdighedskrænkelse efter at have filmet mindst 66 kvinder på toiletterne under Roskilde Festival i juli",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/creepshooting-paa-roskilde-festival-66-kvinder-blev-filmet-mens-de-tissede"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "'Creepshooting' på Roskilde Festival: 66 kvinder blev filmet, mens de tissede",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/creepshooting-paa-roskilde-festival-66-kvinder-blev-filmet-mens-de-tissede",
+          "publishedAt": "2026-12-09T17:00:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "thomas-s6-narko-2026-12-10",
+      "eventKey": "fem-faengslet-narko-overvaagning-2026-12",
+      "materialFacts": [
+        "Fem personer er varetægtsfængslet efter en 18 måneder lang NSK-efterforskning af over 300 krypterede Signal-grupper med omkring 19.000 medlemmer",
+        "En 20-årig mand med tilknytning til Loyal to Familia blev samtidig anholdt som kurer med 100 gram kokain"
+      ],
+      "section": "Danmark",
+      "headline": "Fem fængslet i hovedsag om overvågning af narkogrupper",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/fem-faengslet-i-hovedsag-om-overvaagning-af-narkogrupper",
+      "subheadline": "En 18 måneder lang politiefterforskning har overvåget mere end 300 krypterede Signal-grupper med omkring 19.000 medlemmer",
+      "body": [
+        "Fem personer er varetægtsfængslet efter en 18 måneder lang efterforskning fra National enhed for Særlig Kriminalitet (NSK), der har overvåget mere end 300 krypterede Signal-grupper med tilsammen omkring 19.000 medlemmer, brugt til salg af kokain. En landsdækkende politiaktion stod bag anholdelserne, og de fem sidder fængslet frem til 6. januar.",
+        "I samme aktion blev en 20-årig mand fra Nordmakedonien med tilknytning til Loyal to Familia fængslet som kurer med 100 gram kokain på sig."
+      ],
+      "whyItMatters": "Sagen viser, hvor stor en del af narkomarkedet der organiseres gennem krypterede chat-apps snarere end fysiske netværk, og hvor ressourcekrævende det er for politiet at komme bagved.",
+      "analysis": "At én efterforskning afdækker et netværk på omkring 19.000 medlemmer, siger mere om skalaen i den digitale narkohandel end om de fem sigtede — tallet er den egentlige nyhed.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/zbvlanfi/20250417-153725-5.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Foto: DR",
+        "alt": "Arkivfoto af en mobiltelefon med beskedapps, herunder Signal, som politiet har overvåget i efterforskningen af narkogrupper",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/fem-faengslet-i-hovedsag-om-overvaagning-af-narkogrupper"
+      },
+      "topics": [
+        "kriminalitet",
+        "retssager",
+        "danmark"
+      ],
+      "entities": [
+        "NSK",
+        "Københavns Byret",
+        "Loyal to Familia"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 35,
+        "novelty": 70,
+        "sourceQuality": 85,
+        "personalRelevance": 15,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Fem personer er varetægtsfængslet efter en 18 måneder lang NSK-efterforskning af over 300 krypterede Signal-grupper med omkring 19.000 medlemmer",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/fem-faengslet-i-hovedsag-om-overvaagning-af-narkogrupper"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fem fængslet i hovedsag om overvågning af narkogrupper",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/fem-faengslet-i-hovedsag-om-overvaagning-af-narkogrupper",
+          "publishedAt": "2026-12-09T16:42:40Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "thomas-s7-haandbold-2026-12-10",
+      "eventKey": "haandbold-em-mellemrunde-lodtraekning-2026-12",
+      "materialFacts": [
+        "Danmark kender nu alle modstandere i mellemrunden ved håndbold-EM efter Rumæniens sejr over Schweiz",
+        "Danmark møder Rumænien, Norge, Ungarn og Montenegro i mellemrunden"
+      ],
+      "section": "Sport",
+      "headline": "Helle Thomsen reagerer: - En vild mellemrunde",
+      "primarySourceUrl": "https://sport.tv2.dk/haandbold/2026-12-08-helle-thomsen-reagerer-en-vild-mellemrunde",
+      "subheadline": "Danmark kender nu alle modstandere i mellemrunden ved håndbold-EM og møder blandt andre Norge, som landstræneren kalder muligvis verdens bedste hold",
+      "body": [
+        "Danmark kender nu alle modstandere i mellemrunden ved håndbold-EM, efter Rumæniens sejr over Schweiz. De danske kvinder møder Rumænien, Norge, Ungarn og Montenegro i træk. Landstræner Helle Thomsen kalder det \"en vild mellemrunde med seks gode hold\" og modstanderne \"ekstremt stærke\".",
+        "Thomsen fremhæver Norge som muligvis verdens bedste hold lige nu. Ekspertkommentator Trine Nielsen glæder sig til gengæld over Montenegro sidst og Ungarn næstsidst, fordi begge er \"lidt tynde på deres ressourcer\" — hun tror, bredden i truppen gør udslaget."
+      ],
+      "whyItMatters": "For en landsholdsinteresseret er rækkefølgen afgørende: en afslutning mod svagere hold kan opveje presset fra en indledende kamp mod værtsnationen Rumænien.",
+      "analysis": "At landstræneren selv fremhæver Norge som favorit frem for sit hold, er usædvanlig åbenhed — og sætter forventningerne lavt nok til, at et godt resultat mod Norge læses som en overraskelse.",
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/c/f/b/cfbade82-0eee-4f9d-bf8d-9389a16c36fe?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=NjE0LDIwNSw0Mzc5LDI0NjE&s=b80d5e5d2db24b0f78e227307b0e22e4",
+        "credit": "Foto: TV 2",
+        "alt": "Spillere fra det danske kvindehåndboldlandshold jubler under EM",
+        "sourceUrl": "https://sport.tv2.dk/haandbold/2026-12-08-helle-thomsen-reagerer-en-vild-mellemrunde"
+      },
+      "topics": [
+        "håndbold",
+        "sport",
+        "landshold"
+      ],
+      "entities": [
+        "Helle Thomsen",
+        "Danmark",
+        "Norge",
+        "Rumænien",
+        "Ungarn",
+        "Montenegro"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 48,
+        "decisionValue": 35,
+        "novelty": 60,
+        "sourceQuality": 75,
+        "personalRelevance": 50,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Danmark møder Rumænien, Norge, Ungarn og Montenegro i mellemrunden ved håndbold-EM",
+          "sourceUrls": [
+            "https://sport.tv2.dk/haandbold/2026-12-08-helle-thomsen-reagerer-en-vild-mellemrunde"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Helle Thomsen reagerer: - En vild mellemrunde",
+          "publisher": "TV 2",
+          "url": "https://sport.tv2.dk/haandbold/2026-12-08-helle-thomsen-reagerer-en-vild-mellemrunde",
+          "publishedAt": "2026-12-08T18:58:50Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "thomas-s8-cykling-2026-12-10",
+      "eventKey": "ef-education-transferdom-danskere-2026-12",
+      "materialFacts": [
+        "Cykelekspert giver EF Education-EasyPost 1/10 for transfervinduet efter en tvungen budgetnedskæring på 15 pct.",
+        "Richard Carapaz samt danskerne Michael Valgren, Kasper Asgreen og Mikkel Honoré har forladt holdet"
+      ],
+      "section": "Sport",
+      "headline": "Transferdommen: Er danskerholdet i opløsning?",
+      "primarySourceUrl": "https://sport.tv2.dk/cykling/2026-12-09-transferdommen-er-danskerholdet-i-oploesning",
+      "subheadline": "Cykelekspert giver EF Education-EasyPost bundkarakter for et transfervindue, hvor tre danske ryttere og verdensstjernen Richard Carapaz forlod holdet",
+      "body": [
+        "Cykelekspert Emil Axelgaard giver EF Education-EasyPost 1 ud af 10 for holdets transfervindue, efter at en tvungen budgetnedskæring på 15 pct. har kostet holdet flere profiler. Verdens nummer 12, Richard Carapaz, forlod holdet trods en 2027-kontrakt, og danskerne Michael Valgren, Kasper Asgreen og Mikkel Honoré er også væk.",
+        "Som erstatning har holdet hentet blandt andre Tao Geoghegan Hart og Nicolas Milesi. EF Education-EasyPost ligger som nummer 15 i verdensrangeringen med kun lille margin ned til nedrykningsstregen på 19. plads."
+      ],
+      "whyItMatters": "For danske cykelfans betyder afgangen af tre landsmænd fra samme hold, at dansk tilstedeværelse i verdenstouren spredes tyndere ud på færre hold næste sæson.",
+      "analysis": "En budgetnedskæring, der koster et hold en verdensstjerne og tre ryttere på én gang, er sjældent kun et sportsligt valg — det er typisk tegn på, at sponsorgrundlaget er under pres.",
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/0/c/c/0ccd894d-6e3e-4a52-afc4-c635932c0e38?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCwwLDMwMDAsMTY4OA&s=3d26487b6a4e9e19cd855f74d3e309de",
+        "credit": "Foto: TV 2",
+        "alt": "Arkivfoto af en rytter fra EF Education-EasyPost, det hold historien handler om",
+        "sourceUrl": "https://sport.tv2.dk/cykling/2026-12-09-transferdommen-er-danskerholdet-i-oploesning"
+      },
+      "topics": [
+        "cykling",
+        "sport"
+      ],
+      "entities": [
+        "EF Education-EasyPost",
+        "Richard Carapaz",
+        "Michael Valgren",
+        "Kasper Asgreen",
+        "Mikkel Honoré",
+        "Emil Axelgaard"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 42,
+        "decisionValue": 30,
+        "novelty": 65,
+        "sourceQuality": 72,
+        "personalRelevance": 45,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "EF Education-EasyPost har mistet Richard Carapaz samt danskerne Michael Valgren, Kasper Asgreen og Mikkel Honoré efter en tvungen budgetnedskæring på 15 pct.",
+          "sourceUrls": [
+            "https://sport.tv2.dk/cykling/2026-12-09-transferdommen-er-danskerholdet-i-oploesning"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Transferdommen: Er danskerholdet i opløsning?",
+          "publisher": "TV 2",
+          "url": "https://sport.tv2.dk/cykling/2026-12-09-transferdommen-er-danskerholdet-i-oploesning",
+          "publishedAt": "2026-12-09T10:00:58Z",
+          "kind": "reporting"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "Ti års ventetid presser datacentre: Men én ting kan sende dem forrest i el-køen",
+      "headline": "Ti års ventetid presser datacentre: Men én ting kan sende dem forrest i el-køen",
+      "summary": "Datacentre blev sat bagerst i Energinets kø til elnettet i sommer og kan nu vente op mod ti år på tilslutning.",
+      "publisher": "Ingeniøren",
+      "section": "Energi",
+      "publishedAt": "2026-12-09T04:00:00Z",
+      "url": "https://ing.dk/artikel/ti-aars-ventetid-presser-datacentre-men-en-ting-kan-sende-dem-forrest-i-el-koeen"
+    },
+    {
+      "text": "Tilsyn: Elselskab opkrævede ulovligt penge fra 30.000 kunder",
+      "headline": "Tilsyn: Elselskab opkrævede ulovligt penge fra 30.000 kunder",
+      "summary": "Forsyningstilsynet fandt, at Energidrift ulovligt fakturerede ca. 30.000 kunder, før selskabet lovligt havde deres leveringskontrakt.",
+      "publisher": "DR",
+      "section": "Penge",
+      "publishedAt": "2026-12-08T14:08:16Z",
+      "url": "https://www.dr.dk/nyheder/penge/tilsyn-elselskab-opkraevede-ulovligt-penge-fra-30-000-kunder"
+    },
+    {
+      "text": "USA's centralbank hæver renten igen",
+      "headline": "USA's centralbank hæver renten igen",
+      "summary": "Den amerikanske centralbank har for andet gang i år hævet renten, i opposition til præsident Trump.",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-09T19:10:42Z",
+      "url": "https://www.dr.dk/nyheder/udland/usa-s-centralbank-haever-renten-igen"
+    },
+    {
+      "text": "Fra centraladministrationen til TDC Erhverv: \"Mr. Cyber\" bliver direktør",
+      "headline": "Fra centraladministrationen til TDC Erhverv: \"Mr. Cyber\" bliver direktør",
+      "summary": "Morten Rosted Vang bliver direktør for cybersikkerhed og brancheudvikling hos TDC Erhverv efter at have ledet cyberkontoret i Styrelsen for Samfundssikkerhed.",
+      "publisher": "Altinget",
+      "section": "Digital",
+      "publishedAt": "2026-12-08T12:55:00Z",
+      "url": "https://www.altinget.dk/digital/navnenyt/fra-centraladministrationen-til-tdc-erhverv-mr-cyber-bliver-direktoer"
+    },
+    {
+      "text": "TDC finder public affairs-chef hos Danica Pension",
+      "headline": "TDC finder public affairs-chef hos Danica Pension",
+      "summary": "Nicolaj Larsen bliver chef for public affairs og ekstern kommunikation hos TDC Net fra januar 2027, og kommer fra Danica Pension.",
+      "publisher": "Altinget",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-09T12:30:00Z",
+      "url": "https://www.altinget.dk/erhverv/navnenyt/tdc-finder-public-affairs-chef-hos-danica-pension"
+    },
+    {
+      "text": "Direktør for Dyrevelfærdskontrollen",
+      "headline": "Direktør for Dyrevelfærdskontrollen",
+      "summary": "Thomas Højgaard bliver første direktør for den nye uafhængige styrelse Dyrevelfærdskontrollen fra 1. januar 2027.",
+      "publisher": "Justitsministeriet",
+      "section": "Pressemeddelelse",
+      "publishedAt": "2026-12-09T11:30:00Z",
+      "url": "https://www.justitsministeriet.dk/pressemeddelelse/direktoer-for-dyrevelfaerdskontrollen/"
+    },
+    {
+      "text": "Theta indfører frivillig navneverificering efter sag om falske profiler",
+      "headline": "Theta indfører frivillig navneverificering efter sag om falske profiler",
+      "summary": "Den nye danske platform Theta indfører frivillig navneverificering, efter at journalister afdækkede et hul, der gjorde det muligt at udgive sig for en anden bruger.",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-09T13:48:00Z",
+      "url": "https://www.dr.dk/nyheder/indland/theta-indfoerer-frivillig-navneverificering-efter-sag-om-falske-profiler"
+    },
+    {
+      "text": "Sjælden mose bliver langsomt gravet væk: Nu ender sagen på miljøministers bord",
+      "headline": "Sjælden mose bliver langsomt gravet væk: Nu ender sagen på miljøministers bord",
+      "summary": "Region Midtjylland har bedt miljøministeren afgøre, om fortsat tørvegravning i Fuglsø Mose stadig er samfundsmæssigt nødvendig.",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-09T20:44:00Z",
+      "url": "https://www.dr.dk/nyheder/indland/sjaelden-mose-bliver-langsomt-gravet-vaek-nu-ender-sagen-paa-miljoeministers-bord"
+    },
+    {
+      "text": "Ny rapport: Piger bliver lovet væk til ægteskab, og drenge går med kniv og peberspray",
+      "headline": "Ny rapport: Piger bliver lovet væk til ægteskab, og drenge går med kniv og peberspray",
+      "summary": "En rapport fra Aarhus Kommune om 'parallelsamfundsområderne' Gellerup-Toveshøj og Bispehaven dokumenterer tvangsægteskabsløfter og stigende vold.",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-09T16:34:00Z",
+      "url": "https://www.dr.dk/nyheder/indland/ny-rapport-piger-bliver-lovet-vaek-til-aegteskab-og-drenge-gaar-med-kniv-og-peberspray"
+    },
+    {
+      "text": "Covid- og influenzasmitten tiltager fra decembers start",
+      "headline": "Covid- og influenzasmitten tiltager fra decembers start",
+      "summary": "SSI melder, at både covid-19 og influenza er på 'medium' niveau og stigende siden slutningen af november.",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-09T13:53:27Z",
+      "url": "https://www.dr.dk/nyheder/indland/covid-og-influenzasmitten-tiltager-fra-decembers-start"
+    },
+    {
+      "text": "Dansker udpeger Tour-mål – kan tænde gnisten, siger ekspert",
+      "headline": "Dansker udpeger Tour-mål – kan tænde gnisten, siger ekspert",
+      "summary": "Anders Foldager, som var første reserve til årets Tour de France, ønsker en plads til 2027-udgaven.",
+      "publisher": "TV 2",
+      "section": "Cykling",
+      "publishedAt": "2026-12-08T11:18:05Z",
+      "url": "https://sport.tv2.dk/cykling/2026-12-08-dansker-udpeger-tour-maal-kan-taende-gnisten-siger-ekspert"
+    },
+    {
+      "text": "Wallbridge løfter sløret for 'Alle elsker Rasmus'-honorar: 'Det er jo et økonomisk pres'",
+      "headline": "Wallbridge løfter sløret for 'Alle elsker Rasmus'-honorar: 'Det er jo et økonomisk pres'",
+      "summary": "Rasmus Wallbridge fik tilbudt 250.000 kr. for at deltage i TV 2's skrottede prank-program, eller 25.000 kr. for at afstå.",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-10T04:49:53Z",
+      "url": "https://www.dr.dk/nyheder/indland/wallbridge-loefter-sloeret-alle-elsker-rasmus-honorar-det-er-jo-et-oekonomisk-pres"
+    },
+    {
+      "text": "Tennisstjerne amok til velgørenhedsarrangement",
+      "headline": "Tennisstjerne amok til velgørenhedsarrangement",
+      "summary": "Nick Kyrgios udsatte angiveligt en tidligere spiller for verbale overgreb, mens han var påvirket, ved et velgørenhedsarrangement.",
+      "publisher": "TV 2",
+      "section": "Tennis",
+      "publishedAt": "2026-12-07T10:43:49Z",
+      "url": "https://sport.tv2.dk/tennis/2026-12-07-tennisstjerne-amok-til-velgoerenhedsarrangement"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "thomas-r1-draghi-20261210",
+      "mode": "read",
+      "kind": "Bog",
+      "status": "new",
+      "title": "Competere o sparire",
+      "creator": "Mario Draghi",
+      "provider": "Rizzoli",
+      "url": "https://www.rizzolilibri.it/libri/competere-o-sparire/",
+      "availability": "Udgivet på italiensk juni 2026; ingen bekræftet engelsk udgave endnu",
+      "commitment": "Bog",
+      "description": "Draghis eget opfølg på hans EU-konkurrenceevnerapport fra 2024. Argumenterer for, at konkurrenceevne og produktivitet er en forudsætning for at bevare den europæiske samfundsmodel, og at ny udefrakommende pres fra handelskonflikter kan tvinge den enighed frem, årtiers fred ikke kunne.",
+      "rationale": "Den mest direkte adgang til, hvad der i praksis skal ske efter Draghi-rapporten, skrevet af manden selv. Relevant for enhver, der har arbejdet med EU's konkurrenceevnedagsorden og vil vide, hvor argumentet bevæger sig hen næste gang.",
+      "topics": [
+        "eu-konkurrenceevne",
+        "erhverv"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://www.rizzolilibri.it/content/uploads/2026/06/978881720369GRA.webp",
+        "credit": "Foto: Rizzoli",
+        "alt": "Bogomslag til Mario Draghis 'Competere o sparire'",
+        "sourceUrl": "https://www.rizzolilibri.it/libri/competere-o-sparire/"
+      }
+    },
+    {
+      "id": "thomas-r2-aros-20261210",
+      "mode": "experience",
+      "kind": "Udstilling",
+      "status": "available",
+      "title": "Frihedens Fald. Kunsten i Tyskland 1910-1945",
+      "provider": "ARoS Aarhus",
+      "url": "https://www.aros.dk/udstillinger/frihedens-fald-kunsten-i-tyskland-1910-1945/",
+      "availability": "ARoS Aarhus, 3. oktober 2026 – 21. februar 2027",
+      "commitment": "1-2 timer",
+      "description": "Over 70 værker udlånt fra Berlins Neue Nationalgalerie, flere af dem engang forbudte under nazistyret — blandt andre Otto Dix, Hannah Höch, Kandinsky, Kirchner, Paul Klee og Käthe Kollwitz.",
+      "rationale": "En serendipitøs anbefaling helt uden for arbejdsprofilen, men med en klar genklang: kunst skabt under politisk pres og autoritær kontrol. Et længere perspektiv på et tema, der ellers kun optræder som nutidig nyhed i resten af denne brief.",
+      "topics": [
+        "kunst",
+        "historie"
+      ],
+      "isFeatured": false,
+      "image": {
+        "url": "https://www.aros.dk/media/nk1pscle/frihedens-fald-aros-2026-foto-mads-smidstrup35.jpg?width=1200&height=630&v=1dd525887cd6ed0",
+        "credit": "Foto: Mads Smidstrup / ARoS",
+        "alt": "Udstillingsrum med værker fra 'Frihedens Fald' på ARoS, herunder malerier af Otto Dix og andre tyske kunstnere fra 1910-1945",
+        "sourceUrl": "https://www.aros.dk/udstillinger/frihedens-fald-kunsten-i-tyskland-1910-1945/"
+      }
+    },
+    {
+      "id": "thomas-r3-csistradeguys-20261210",
+      "mode": "listen",
+      "kind": "Podcast",
+      "status": "new",
+      "title": "New Tariffs on 14 Trading Partners, Advanced Chips and China, and CPTPP Expansion",
+      "creator": "Scott Miller, William Alan Reinsch",
+      "provider": "CSIS – The Trade Guys",
+      "url": "https://www.csis.org/podcasts/trade-guys",
+      "availability": "Tilgængelig nu, hele verden",
+      "commitment": "ca. 30 min",
+      "description": "Udsendelse fra 7. december 2026 om USTR's forslag om Section 301-told på 14 handelspartnere, herunder EU, nye amerikanske eksportkontroller på avancerede chips til Kina, og mulig udvidelse af CPTPP.",
+      "rationale": "Direkte på hans tidligere fagområde som formand for BusinessEurope's transatlantiske udvalg. Tre dage gammel og går i dybden med den samme toldlogik, der ligger bag flere af ugens EU-historier, uden at gentage dem.",
+      "topics": [
+        "eu-us-handel",
+        "told"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "thomas-r4-wip-macron-20261210",
+      "mode": "read",
+      "kind": "Essay",
+      "status": "new",
+      "title": "The tragedy of Emmanuel Macron",
+      "creator": "Pieter Garicano",
+      "provider": "Works in Progress",
+      "url": "https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/",
+      "availability": "Tilgængelig nu, hele verden",
+      "commitment": "ca. 20 min",
+      "description": "Udgivet 9. december 2026. En evidensbaseret gennemgang af, hvorfor Macrons reformprojekt endte i stagnation efter 2018's gule veste-protester, med konkrete tal for boligbyggeri og CO2-omkostninger ved hans klimapolitik.",
+      "rationale": "Et dagfærskt og ubekvemt modstykke til ugens EU-konkurrenceevnehistorier: samme diagnose som Draghi, men set gennem et enkelt lands fejlslagne reformforsøg. Works in Progress' evidensdrevne stil passer til en læser, der kan skelne en veldokumenteret påstand fra en politisk linje.",
+      "topics": [
+        "eu-konkurrenceevne",
+        "frankrig"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 82,
+    "freshness": 94,
+    "novelty": 78,
+    "perspectiveBalance": 80,
+    "render": 100
+  }
+}
