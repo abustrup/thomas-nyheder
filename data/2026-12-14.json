@@ -1,0 +1,746 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-14-full",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T05:23:44Z",
+  "readingMinutes": 10,
+  "title": "Thomas' Nyheder",
+  "dek": "Den gyldne trekant som EU-eksport, kinesiske elbiler på vej ind i Norden, og et jordskælv i Gansu.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-di-goldtriangle-20261214",
+      "eventKey": "di-gyldne-trekant-2026-12",
+      "materialFacts": [
+        "Philippe Aghion, Lars Sandahl Sørensen og Claus Jensen peger på Danmarks 'gyldne trekant' som forbillede for EU's arbejdsmarkedsreform",
+        "Trekanten kombinerer høj dagpengekompensation, aktiv omskoling og fleksibel hiring og firing",
+        "Analysen publiceret 08.12.2026 på danskindustri.dk"
+      ],
+      "section": "Erhverv & arbejdsmarked",
+      "headline": "Danmarks gyldne trekant kan inspirere Europas arbejdsmarkeder",
+      "primarySourceUrl": "https://danskindustri.dk/di-business/arkiv/nyheder/2026/12/danmarks-gyldne-trekant-kan-inspirere-europas-arbejdsmarkeder/",
+      "subheadline": "Nobelprismodtager Philippe Aghion, DI-direktør Lars Sandahl Sørensen og CO-industri-formand Claus Jensen peger på den danske model som forbillede for EU",
+      "body": [
+        "Den franske nobelprismodtager Philippe Aghion har sammen med DI-direktør Lars Sandahl Sørensen og CO-industri-formand Claus Jensen skrevet en fælles analyse, der peger på Danmarks 'gyldne trekant' som forbillede for EU: høj dagpengekompensation, aktiv omskoling og fleksibel hiring og firing.",
+        "De tre argumenterer for, at kombinationen af tryghed og fleksibilitet er det, der mangler i det europæiske arbejdsmarked - og at frygt for at miste sit job gør medarbejdere mindre villige til at tage de risici, omstilling kræver."
+      ],
+      "whyItMatters": "Et fælles opråb fra en nobelprismodtager, DI's topchef og fagbevægelsens mand i industrien er usædvanligt, og det lander, mens EU-Kommissionen leder efter svar på Draghi-rapportens krav om konkurrenceevne.",
+      "analysis": "Afsenderne giver budskabet en tyngde, det ikke har haft fra dansk side alene: en udenlandsk topøkonom, der lægger navn til den danske model sammen med både arbejdsgiver- og lønmodtagerside. Det er den slags fælles front, DI og BusinessEurope har forsøgt at bygge i Bruxelles i årevis.",
+      "counterpoint": "Analysen nævner ikke, at modellens finansiering hviler på et skattetryk og en trepartskultur, der ikke uden videre lader sig overføre til lande med svagere arbejdsmarkedsparter.",
+      "image": {
+        "url": "https://www.danskindustri.dk/globalassets/di-business/arbejdsmarked/lars-claus-aghion_16-9.png",
+        "credit": "Kilde: Dansk Industri",
+        "alt": "Philippe Aghion, Lars Sandahl Sørensen og Claus Jensen, forfatterne bag analysen om den gyldne trekant",
+        "sourceUrl": "https://danskindustri.dk/di-business/arkiv/nyheder/2026/12/danmarks-gyldne-trekant-kan-inspirere-europas-arbejdsmarkeder/"
+      },
+      "topics": [
+        "eu-konkurrenceevne",
+        "arbejdsmarked",
+        "dansk-industri"
+      ],
+      "entities": [
+        "Philippe Aghion",
+        "Lars Sandahl Sørensen",
+        "Claus Jensen",
+        "Dansk Industri",
+        "CO-industri",
+        "EU"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 78,
+        "decisionValue": 80,
+        "novelty": 70,
+        "sourceQuality": 85,
+        "personalRelevance": 95,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Philippe Aghion, Lars Sandahl Sørensen og Claus Jensen argumenterer i en fælles analyse for, at Danmarks 'gyldne trekant' bør inspirere EU's arbejdsmarkedsreformer.",
+          "sourceUrls": [
+            "https://danskindustri.dk/di-business/arkiv/nyheder/2026/12/danmarks-gyldne-trekant-kan-inspirere-europas-arbejdsmarkeder/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Danmarks gyldne trekant kan inspirere Europas arbejdsmarkeder",
+          "publisher": "Dansk Industri",
+          "url": "https://danskindustri.dk/di-business/arkiv/nyheder/2026/12/danmarks-gyldne-trekant-kan-inspirere-europas-arbejdsmarkeder/",
+          "publishedAt": "2026-12-08T13:38:16Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-india-canada-trade-20261214",
+      "eventKey": "indien-canada-toldaftale-2026-12",
+      "materialFacts": [
+        "Canada og Indien har indgået en aftale, der fjerner eller reducerer told på over 95 procent af den gensidige handel",
+        "Annonceret af Mark Carney efter møde med Narendra Modi i Ottawa lørdag 12/12",
+        "Del af Canadas forsøg på at reducere økonomisk afhængighed af USA under Trump"
+      ],
+      "section": "Handelspolitik",
+      "headline": "Aftale mellem Indien og Canada reducerer told på 95 procent af handelen",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/aftale-mellem-indien-og-canada-reducerer-told-paa-95-procent-af-handelen",
+      "subheadline": "Canadas Mark Carney vil mindske afhængigheden af USA under Trump og har indgået en bred toldaftale med Indiens Narendra Modi",
+      "body": [
+        "Canada og Indien har indgået en aftale, der fjerner eller reducerer told på over 95 procent af den gensidige handel. Aftalen blev annonceret af Mark Carney på X, efter han lørdag mødtes med Narendra Modi i Ottawa.",
+        "Aftalen kommer, efter at forholdet i flere år har været belastet af drabet på sikh-lederen Hardeep Singh Nijjar i British Columbia i 2023, som canadiske myndigheder dengang kædede sammen med Indien. Siden Carney tiltrådte i marts har han prioriteret at genoprette forbindelserne."
+      ],
+      "whyItMatters": "Endnu et eksempel på, at lande uden for EU diversificerer væk fra USA under Trump - en bevægelse, der også ændrer de handelsmønstre, dansk eksport mærker.",
+      "analysis": "At Canada reparerer et anstrengt forhold til Indien for at sprede sin handel, er et svar på den usikkerhed, Trumps toldpolitik skaber hos handelspartnere globalt - en dynamik, EU selv kæmper med over for Washington.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/x1ml1jmq/20261212-225316-2.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Canadas premierminister Mark Carney og Indiens premierminister Narendra Modi",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/aftale-mellem-indien-og-canada-reducerer-told-paa-95-procent-af-handelen"
+      },
+      "topics": [
+        "handelspolitik",
+        "de-risking",
+        "udland"
+      ],
+      "entities": [
+        "Canada",
+        "Indien",
+        "Mark Carney",
+        "Narendra Modi"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 72,
+        "decisionValue": 65,
+        "novelty": 68,
+        "sourceQuality": 80,
+        "personalRelevance": 75,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Canada og Indien har indgået en aftale, der fjerner eller reducerer told på over 95 procent af den gensidige handel.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/aftale-mellem-indien-og-canada-reducerer-told-paa-95-procent-af-handelen"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Aftale mellem Indien og Canada reducerer told på 95 procent af handelen",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/aftale-mellem-indien-og-canada-reducerer-told-paa-95-procent-af-handelen",
+          "publishedAt": "2026-12-13T03:16:05Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-norway-chinese-ev-20261214",
+      "eventKey": "norge-kinesiske-elbiler-panik-2026-12",
+      "materialFacts": [
+        "Hver femte nye bil solgt i Norge i november var kinesisk",
+        "Møller Mobility-topchef Petter Hellman: bilforhandlere importerer kinesiske mærker for at afdække risiko",
+        "Kina stod for 60 procent af den globale elbilproduktion sidste år"
+      ],
+      "section": "Industri",
+      "headline": "Advarer mot kinesiske elbiler: – Tegn til panikk",
+      "primarySourceUrl": "https://www.e24.no/naeringsliv/i/kMRnKB/advarer-mot-kinesiske-elbiler-tegn-til-panikk",
+      "subheadline": "Hver femte nye bil solgt i Norge i november var kinesisk, og bilbranchen frygter, at import af kinesiske mærker er blevet en nødvendig afdækning",
+      "body": [
+        "Møller Mobility-topchef Petter Hellman: 'Hvis man ser på bilbranchen i Norge nu, er der nogle tegn til panik. De fleste aktører på forhandlersiden føler, de må importere kinesiske mærker for at afdække sig.' Kina stod for 60 procent af den globale elbilproduktion sidste år.",
+        "RSA-direktør Frank Dunvold mener ikke, det kræver politisk handling: 'Norge er ikke en del af EU, og vi har helt andre toldregler end EU. Denne diskussion er noget konstrueret,' siger han."
+      ],
+      "whyItMatters": "Norge har ingen EU-told på kinesiske elbiler og er dermed et tidligt varsel om, hvad der sker med et marked, EU's egne toldbarrierer endnu holder delvist ude.",
+      "analysis": "Sagen illustrerer den afvejning, dansk og europæisk industri selv står i: Kinas overkapacitet presser priserne ned for forbrugerne, men rejser spørgsmål om afhængighed og konkurrenceevne for producenter, der ikke kan følge med på pris.",
+      "image": {
+        "url": "https://akamai.vgc.no/v2/images/7c2734d0-9798-3335-bb11-2e4589348cfe?fit=crop&h=675&upscale=true&w=1200&s=cc1efbe48aa9cbc08202c81f8fff23aab4b8461e",
+        "credit": "Kilde: E24",
+        "alt": "Kinesiske biler klar til eksport i Suzhou, Kina",
+        "sourceUrl": "https://www.e24.no/naeringsliv/i/kMRnKB/advarer-mot-kinesiske-elbiler-tegn-til-panikk"
+      },
+      "topics": [
+        "kina",
+        "de-risking",
+        "bilindustri"
+      ],
+      "entities": [
+        "Petter Hellman",
+        "Møller Mobility Group",
+        "Frank Dunvold",
+        "RSA",
+        "Norge",
+        "Kina"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 65,
+        "decisionValue": 60,
+        "novelty": 62,
+        "sourceQuality": 70,
+        "personalRelevance": 70,
+        "contrast": 65
+      },
+      "claims": [
+        {
+          "text": "Hver femte nye bil solgt i Norge i november var kinesisk, og bilbranchen føler sig presset til at importere kinesiske mærker som afdækning.",
+          "sourceUrls": [
+            "https://www.e24.no/naeringsliv/i/kMRnKB/advarer-mot-kinesiske-elbiler-tegn-til-panikk"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Advarer mot kinesiske elbiler: – Tegn til panikk",
+          "publisher": "E24",
+          "url": "https://www.e24.no/naeringsliv/i/kMRnKB/advarer-mot-kinesiske-elbiler-tegn-til-panikk",
+          "publishedAt": "2026-12-13T06:06:58Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-landvindmoller-dk-20261214",
+      "eventKey": "landvindmoeller-ni-2027-2026-12",
+      "materialFacts": [
+        "Kun ni nye landvindmøller ventes opstillet i Danmark i 2027",
+        "Dansk Erhverv: det kalder på politisk handling fra regeringen",
+        "EA Energianalyse: ambitiøs udbygning kan sænke el-regningen med 2,8 mia. kr. årligt"
+      ],
+      "section": "Energi",
+      "headline": "Kun ni nye landvindmøller i 2027 kalder på politisk handling",
+      "primarySourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/kun-ni-nye-landvindmoller-i-2027-kalder-pa-politisk-handling/",
+      "subheadline": "Dansk Erhverv kalder det dybt bekymrende, at så få landvindmøller er på vej, og efterlyser en samlet politisk pakke",
+      "body": [
+        "Kun ni nye landvindmøller ventes opstillet i Danmark i 2027, viser en rundspørge blandt udviklere. 'Det er dybt bekymrende, at der kun er udsigt til, at der bliver opstillet ni landvindmøller i Danmark næste år,' siger Ulrich Bang, vicedirektør i Dansk Erhverv.",
+        "Bang peger på, at det skal være mere økonomisk attraktivt for kommunerne at stille arealer til rådighed for vindmøller og solceller: 'Det kalder på politisk handling. Fra Dansk Erhvervs side vil vi derfor presse på for, at regeringen snarest præsenterer en samlet pakke af initiativer.'"
+      ],
+      "whyItMatters": "EA Energianalyse vurderer, at en ambitiøs udbygning af landvind og batterier kan sænke el-regningen med 2,8 mia. kr. om året.",
+      "analysis": "Ni møller er et markant fald i forhold til tidligere år og sætter Danmarks grønne førertrøje under pres, netop som energipriser og forsyningssikkerhed igen er et centralt konkurrenceparameter for dansk industri.",
+      "image": {
+        "url": "https://danskerhverv.imgix.net/contentassets/e785d994f4994a2699ce179ac0a1ca56/vestas-vindmolle-netvark-WGl3Sk15R0tMM3FUbUpXa0M0WTV2dmttTXVFPQ.jpg",
+        "credit": "Kilde: Dansk Erhverv",
+        "alt": "Illustration af en landvindmølle, anvendt af Dansk Erhverv",
+        "sourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/kun-ni-nye-landvindmoller-i-2027-kalder-pa-politisk-handling/"
+      },
+      "topics": [
+        "energi",
+        "groen-omstilling",
+        "danmark"
+      ],
+      "entities": [
+        "Ulrich Bang",
+        "Dansk Erhverv",
+        "Danmark"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 70,
+        "novelty": 55,
+        "sourceQuality": 78,
+        "personalRelevance": 80,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Kun ni nye landvindmøller ventes opstillet i Danmark i 2027.",
+          "sourceUrls": [
+            "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/kun-ni-nye-landvindmoller-i-2027-kalder-pa-politisk-handling/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kun ni nye landvindmøller i 2027 kalder på politisk handling",
+          "publisher": "Dansk Erhverv",
+          "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/kun-ni-nye-landvindmoller-i-2027-kalder-pa-politisk-handling/",
+          "publishedAt": "2026-12-11T07:19:46Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-theta-facebook-alt-20261214",
+      "eventKey": "theta-facebook-alternativ-2026-12",
+      "materialFacts": [
+        "Den danske platform Theta har på en uge fået 160.000 brugere og 16.000 grupper",
+        "Udviklet af andelsforeningen Os & Data uden reklamer, officielt lanceret 11. december",
+        "Støttet af otte danske fonde"
+      ],
+      "section": "Teknologi & samfund",
+      "headline": "Danskerne har fået et alternativ til Facebook. Tre brugere fælder deres dom",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/danskerne-har-faaet-et-alternativ-til-facebook-tre-brugere-faelder-deres-dom",
+      "subheadline": "Den danske platform Theta har på en uge fået 160.000 brugere - tre brugere giver deres dom",
+      "body": [
+        "Den danske platform Theta har på en uge fået 160.000 brugere og 16.000 grupper. Den er udviklet af andelsforeningen Os & Data uden reklamer og officielt lanceret 11. december med støtte fra otte danske fonde. Digital udvikler Henrik Thue Nielsen, der grundlagde gruppen Brabrand Beboerne: 'Nu er det muligt at slippe ud af techgiganternes greb.'",
+        "Berlingskes Søren Jacobsen Damm er skeptisk og sammenligner Theta med en kommunal badmintonapp. Digitalmedie-ekspert Astrid Haug ser det mere positivt som et mere forpligtende fællesskab."
+      ],
+      "whyItMatters": "Et konkret forsøg på et dansk, reklamefrit alternativ til de amerikanske techgiganter - med reelle brugertal fra den første uge, ikke kun en hensigtserklæring.",
+      "analysis": "Om Theta holder, afhænger af, om 160.000 tidlige brugere bliver til en vedvarende vane - den slags platforme lever eller dør på, om folk stadig bruger dem, når nyhedsværdien er væk.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/3asgaa2k/theta.jpg?im=SmartCrop%2Csize%3D%28927%2C521%29",
+        "credit": "Kilde: DR",
+        "alt": "Theta-appens brugerflade",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/danskerne-har-faaet-et-alternativ-til-facebook-tre-brugere-faelder-deres-dom"
+      },
+      "topics": [
+        "teknologi",
+        "danmark",
+        "digitalisering"
+      ],
+      "entities": [
+        "Theta",
+        "Os & Data",
+        "Henrik Thue Nielsen",
+        "Astrid Haug",
+        "Søren Jacobsen Damm"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 48,
+        "decisionValue": 35,
+        "novelty": 65,
+        "sourceQuality": 78,
+        "personalRelevance": 30,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Den danske platform Theta har på en uge fået 160.000 brugere og 16.000 grupper efter officiel lancering 11. december.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/danskerne-har-faaet-et-alternativ-til-facebook-tre-brugere-faelder-deres-dom"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Danskerne har fået et alternativ til Facebook. Tre brugere fælder deres dom",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/danskerne-har-faaet-et-alternativ-til-facebook-tre-brugere-faelder-deres-dom",
+          "publishedAt": "2026-12-13T20:55:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-china-earthquake-gansu-20261214",
+      "eventKey": "kina-jordskaelv-gansu-2026-12",
+      "materialFacts": [
+        "Jordskælv af styrke 5,8 ramte Gansu-provinsen i Kina mandag kl. 05:13 lokal tid",
+        "Mindst 39 døde (37 i Gansu, 2 i Ningxia), 88 sårede, 41 fanget i sammenstyrtede bygninger",
+        "Over 1.000 reddere udsendt"
+      ],
+      "section": "Udland",
+      "headline": "39 meldes dræbt i jordskælv i det nordvestlige Kina",
+      "primarySourceUrl": "https://nyheder.tv2.dk/udland/2026-12-14-39-meldes-draebt-i-jordskaelv-i-det-nordvestlige-kina",
+      "subheadline": "Et jordskælv af styrke 5,8 har ramt Gansu-provinsen, og over 1.000 reddere er sendt til området",
+      "body": [
+        "Mindst 39 personer har mistet livet, efter et jordskælv af styrke 5,8 ramte den kinesiske Gansu-provins mandag morgen klokken 05:13 lokal tid, oplyser lokale myndigheder ifølge det statslige nyhedsbureau Xinhua via Reuters. 37 af de omkomne er fra Gansu, to fra naboregionen Ningxia.",
+        "I Gansu alene er 88 personer kommet til skade, og 41 er fanget i sammenstyrtede bygninger. Mere end 1.000 redningsarbejdere og læger er sendt til de ramte områder, mens flere veje til de hårdest ramte landsbyer er blokeret af jordskred og sammenstyrtninger."
+      ],
+      "whyItMatters": "En frisk naturkatastrofe i et af Kinas tættest befolkede indre provinser, hvor redningsarbejdet fortsat er i gang, og dødstallet kan stige yderligere.",
+      "analysis": "Gansu ligger i et seismisk aktivt bælte, og skaderne på infrastruktur og boliger vil tage tid at kortlægge, mens myndighederne fortsat arbejder på at nå de sidste fastklemte.",
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/d/8/5/d85ce608-b4ea-4671-8bea-d25ab4b6a4bb?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCwzNTgsODA5LDQ1NQ&s=1c76304d5ec64967ba680b0252c3b479",
+        "credit": "Gansu Fire And Rescue / Ritzau Scanpix",
+        "alt": "Redningsarbejdere ved et sammenstyrtet jordskredsområde i Gansu, Kina",
+        "sourceUrl": "https://nyheder.tv2.dk/udland/2026-12-14-39-meldes-draebt-i-jordskaelv-i-det-nordvestlige-kina"
+      },
+      "topics": [
+        "udland",
+        "katastrofe",
+        "kina"
+      ],
+      "entities": [
+        "Kina",
+        "Gansu",
+        "Ningxia"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 75,
+        "decisionValue": 30,
+        "novelty": 90,
+        "sourceQuality": 75,
+        "personalRelevance": 25,
+        "contrast": 95
+      },
+      "claims": [
+        {
+          "text": "Mindst 39 personer har mistet livet i et jordskælv af styrke 5,8 i Gansu-provinsen, Kina.",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/udland/2026-12-14-39-meldes-draebt-i-jordskaelv-i-det-nordvestlige-kina"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "39 meldes dræbt i jordskælv i det nordvestlige Kina",
+          "publisher": "TV 2",
+          "url": "https://nyheder.tv2.dk/udland/2026-12-14-39-meldes-draebt-i-jordskaelv-i-det-nordvestlige-kina",
+          "publishedAt": "2026-12-14T04:26:12Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-eu-product-act-20261214",
+      "eventKey": "eu-produktregulering-forbruger-2026-12",
+      "materialFacts": [
+        "EU-Kommissionens forslag til en European Product Act lægger ansvar hos myndigheder i stedet for onlinemarkedspladser",
+        "Dansk Erhverv og Forbrugerrådet Tænk kritiserer forslaget for at lade forbrugerne bære risikoen og skævvride konkurrencen",
+        "Organisationerne arbejder nu på at få Europa-Parlamentet og medlemslandene til at skærpe forslaget"
+      ],
+      "section": "Forbruger & regulering",
+      "headline": "Dansk Erhverv og Forbrugerrådet Tænk: Forbrugere og virksomheder svigtes i nyt forslag om produktregulering",
+      "primarySourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/dansk-erhverv-og-forbrugerradet-tank-forbrugere-og-virksomheder-svigtes-i-nyt-forslag-om-produktregulering",
+      "subheadline": "Dansk Erhverv og Forbrugerrådet Tænk mener, EU-Kommissionens forslag til en europæisk produktlov lader ansvaret ligge hos myndighederne frem for onlinemarkedspladserne",
+      "body": [
+        "Dansk Erhverv og Forbrugerrådet Tænk kritiserer EU's forslag til en europæisk produktlov for ikke at placere reelt ansvar hos onlinemarkedspladser, når sælgere uden for EU sælger direkte til europæiske forbrugere. 'Det betyder reelt, at det fortsat vil være forbrugerne selv, der står med risikoen,' siger Esben Grønborg Geist, Forbrugerrådet Tænk.",
+        "Henrik Hyltoft, Dansk Erhverv, peger på, at konkurrencen bliver skæv: 'Når sælgere uden for EU og onlinemarkedspladser kan tjene deres penge … uden at leve op til kravene, bliver konkurrencen skæv.' Organisationerne arbejder nu for at få forslaget skærpet."
+      ],
+      "whyItMatters": "Forslaget rammer midt i debatten om Temu og lavprisplatforme uden for EU.",
+      "analysis": "Sagen er et eksempel på den regelbyrde-diskussion, DI og BusinessEurope fører i Bruxelles: EU vil beskytte forbrugerne, men lader ansvaret ligge et sted, der ikke kan håndhæves.",
+      "image": {
+        "url": "https://www.danskerhverv.dk/contentassets/78e307ee67e748bf8c9253a1e9e83f3b/kreakom-dansk-erhverv-dobbeltmedlemskab-c3c5NDVmWDdqM1ZoYUJSQytuMCtnc25sNlFJPQ.jpg",
+        "credit": "Kilde: Dansk Erhverv",
+        "alt": "Dansk Erhverv og Forbrugerrådet Tænk: Forbrugere og virksomheder svigtes i nyt forslag om produktregulering",
+        "sourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/dansk-erhverv-og-forbrugerradet-tank-forbrugere-og-virksomheder-svigtes-i-nyt-forslag-om-produktregulering"
+      },
+      "topics": [
+        "eu-regulering",
+        "forbruger",
+        "handel"
+      ],
+      "entities": [
+        "Esben Grønborg Geist",
+        "Forbrugerrådet Tænk",
+        "Henrik Hyltoft",
+        "Dansk Erhverv",
+        "EU-Kommissionen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 62,
+        "novelty": 55,
+        "sourceQuality": 76,
+        "personalRelevance": 68,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Dansk Erhverv og Forbrugerrådet Tænk kritiserer EU's forslag til en europæisk produktlov for ikke at placere reelt ansvar hos onlinemarkedspladser.",
+          "sourceUrls": [
+            "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/dansk-erhverv-og-forbrugerradet-tank-forbrugere-og-virksomheder-svigtes-i-nyt-forslag-om-produktregulering"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dansk Erhverv og Forbrugerrådet Tænk: Forbrugere og virksomheder svigtes i nyt forslag om produktregulering",
+          "publisher": "Dansk Erhverv",
+          "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/dansk-erhverv-og-forbrugerradet-tank-forbrugere-og-virksomheder-svigtes-i-nyt-forslag-om-produktregulering",
+          "publishedAt": "2026-12-10T12:58:42Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-ai-spine-robot-20261214",
+      "eventKey": "ai-rygkirurgi-aarhus-2026-12",
+      "materialFacts": [
+        "Aarhus Universitetshospital har indført Nordens første AI-drevne rygkirurgirobot",
+        "Patienten Turan Saleh, 45, blev opereret i slutningen af oktober for to diskusprolapser med fire titanskruer",
+        "Overlæge Mikkel Mylius Rasmussen: rygkirurgien har tidligere haltet bagefter på robotfronten"
+      ],
+      "section": "Teknologi & sundhed",
+      "headline": "Nu rykker kunstig intelligens helt ind under huden på danske rygpatienter som Turan",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/nu-rykker-kunstig-intelligens-helt-ind-under-huden-paa-danske-rygpatienter-som-turan",
+      "subheadline": "Aarhus Universitetshospital har taget Nordens første AI-drevne rygkirurgirobot i brug",
+      "body": [
+        "45-årige Turan Saleh blev i slutningen af oktober opereret for to diskusprolapser på Aarhus Universitetshospital - med hjælp fra Nordens første AI-drevne rygkirurgirobot og fire titaniumskruer. 'Rygkirurgien har tidligere haltet bagefter på robotfronten,' siger overlæge Mikkel Mylius Rasmussen.",
+        "Teknologien er ifølge professor Ismail Gögenur rent faktisk i brug og behandler patienter. Rasmussen peger på, at mindre erfarne kirurger hurtigere kan opnå høj præcision med den."
+      ],
+      "whyItMatters": "Et konkret eksempel på, at kunstig intelligens nu opererer i sundhedssektoren, ikke blot analyserer billeder eller journaler - en overgang, der rejser nye spørgsmål om ansvar og oplæring.",
+      "analysis": "At Danmark får Nordens første AI-rygrobot, placerer landet foran i en teknologi, hele Norden i stigende grad skal tage stilling til, mens mindre erfarne kirurger potentielt kan opnå specialist-præcision.",
+      "image": {
+        "url": "https://asset.dr.dk/imagemanager/magic?server=api.dr.dk&file=%2Fodacache%2Fapi%2FPublication%2FImage%2Furn%3Adr%3Aod3%3Aclippublication%3A6b17cfcd5793fb0001b5d1f2%3FimageId%3D5c574d1c-ad68-4aa9-98e5-de14574ee5b1&im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Nu rykker kunstig intelligens helt ind under huden på danske rygpatienter som Turan",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/nu-rykker-kunstig-intelligens-helt-ind-under-huden-paa-danske-rygpatienter-som-turan"
+      },
+      "topics": [
+        "sundhed",
+        "teknologi",
+        "danmark"
+      ],
+      "entities": [
+        "Turan Saleh",
+        "Mikkel Mylius Rasmussen",
+        "Ismail Gögenur",
+        "Aarhus Universitetshospital"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 35,
+        "novelty": 72,
+        "sourceQuality": 78,
+        "personalRelevance": 40,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Aarhus Universitetshospital har indført Nordens første AI-drevne rygkirurgirobot og opererede patienten Turan Saleh med den i slutningen af oktober.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/nu-rykker-kunstig-intelligens-helt-ind-under-huden-paa-danske-rygpatienter-som-turan"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nu rykker kunstig intelligens helt ind under huden på danske rygpatienter som Turan",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/nu-rykker-kunstig-intelligens-helt-ind-under-huden-paa-danske-rygpatienter-som-turan",
+          "publishedAt": "2026-12-13T08:30:00Z",
+          "kind": "primary"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "Eksminister skal hjælpe danske virksomheder ind på forsvarsmarkedet",
+      "headline": "Eksminister skal hjælpe danske virksomheder ind på forsvarsmarkedet",
+      "summary": "Karsten Lauritzen er nomineret som bestyrelsesformand for den nye fond Defcon Solutions, der skal give danske virksomheder bedre adgang til det danske og europæiske forsvarsmarked. Sekretariatet lægges hos Tekniq.",
+      "url": "https://www.altinget.dk/eu/artikel/karsten-lauritzen-skal-hjaelpe-danske-virksomheder-ind-paa-forsvarsmarkedet",
+      "publisher": "Altinget",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-09T07:55:00Z"
+    },
+    {
+      "text": "DR i Serbien: Et land i dyb chok og sorg",
+      "headline": "DR i Serbien: Et land i dyb chok og sorg",
+      "summary": "En eksplosion på ammunitionsfabrikken Prva Iskra i Barič nær Beograd har kostet mindst 11 livet og såret over 1.700. Serbien har erklæret tre dages national sorg, og forsvarsministeren udelukker ikke sabotage.",
+      "url": "https://www.dr.dk/nyheder/udland/dr-i-serbien-et-land-i-dyb-chok-og-sorg",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-13T04:54:32Z"
+    },
+    {
+      "text": "Nyt angreb på CPR-registret er blevet stoppet",
+      "headline": "Nyt angreb på CPR-registret er blevet stoppet",
+      "summary": "Et angreb på det danske CPR-register blev stoppet natten til lørdag - det tredje angreb på fire måneder. Omkring 250 personers data blev tilgået, før nye sikkerhedsforanstaltninger stoppede angrebet.",
+      "url": "https://www.dr.dk/nyheder/indland/nyt-angreb-paa-cpr-registret-er-blevet-stoppet",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-13T07:12:14Z"
+    },
+    {
+      "text": "Danske fiberselskaber står til at hæve priserne med op til 35 procent",
+      "headline": "Danske fiberselskaber står til at hæve priserne med op til 35 procent",
+      "summary": "Konkurrence- og Forbrugerstyrelsens nye femårige prisramme, der træder i kraft 18. december, giver danske fiberselskaber som TDC, Norlys og Fibia lov til at hæve prislofter med 25-35 procent.",
+      "url": "https://www.computerworld.dk/art/298105",
+      "publisher": "Computerworld",
+      "section": "Forbruger",
+      "publishedAt": "2026-12-11T14:04:00Z"
+    },
+    {
+      "text": "Belgiens premierminister og regering går af",
+      "headline": "Belgiens premierminister og regering går af",
+      "summary": "Belgiens premierminister Bart De Wever og hele regeringen er gået af, efter forhandlingerne om næste års finanslov brød sammen. Kong Philippe har accepteret afskeden og bedt regeringen fortsætte som forretningsministerium. Uklart ifølge RTBF om der udskrives nyvalg.",
+      "url": "https://www.dr.dk/nyheder/seneste/belgiens-premierminister-og-regering-gaar-af",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-12T14:53:47Z"
+    },
+    {
+      "text": "'Sensationelt': Danmark vinder første medalje i 29 år ved EM i cross",
+      "headline": "'Sensationelt': Danmark vinder første medalje i 29 år ved EM i cross",
+      "summary": "Danmark vandt bronze i mixed-stafetten ved EM i cross i Beograd - landets første seniormedalje ved mesterskabet i 29 år. Kvartetten Annemarie Nissen, Juliane Falsig Hvid, Christoffer Frost Johansen og Gustav Bendsen løb i tiden 18:17.",
+      "url": "https://www.dr.dk/sporten/atletik/sensationelt-danmark-vinder-foerste-medalje-i-29-aar-i-em-cross",
+      "publisher": "DR Sporten",
+      "section": "Sport",
+      "publishedAt": "2026-12-13T10:35:14Z"
+    },
+    {
+      "text": "KARAKTERER: Dumpekarakter til begge målvogtere",
+      "headline": "KARAKTERER: Dumpekarakter til begge målvogtere",
+      "summary": "Det danske håndboldlandshold tabte 34-28 til Norge ved EM. DR's ekspert gav begge målvogtere dumpekarakter, mens topscorer Kristina Jørgensen fik en 7-tal for 8 mål på 10 forsøg.",
+      "url": "https://www.dr.dk/sporten/haandbold/kvindelandsholdet/karakterer-dumpekarakter-til-begge-maalvogtere",
+      "publisher": "DR Sporten",
+      "section": "Sport",
+      "publishedAt": "2026-12-12T20:45:12Z"
+    },
+    {
+      "text": "Pytlick om sin vilde skadesliste: 'Jeg tager sgu gerne en brækket næse for en guldmedalje'",
+      "headline": "Pytlick om sin vilde skadesliste: 'Jeg tager sgu gerne en brækket næse for en guldmedalje'",
+      "summary": "Håndboldspiller Simon Pytlick fortæller om fire års skader i den tyske Bundesliga - brækket underarm, to brækkede ribben, tre brækkede næser.",
+      "url": "https://www.dr.dk/sporten/haandbold/pytlick-om-sin-vilde-skadesliste-jeg-tager-sgu-gerne-en-braekket-naese-en-guldmedalje",
+      "publisher": "DR Sporten",
+      "section": "Sport",
+      "publishedAt": "2026-12-13T06:23:00Z"
+    },
+    {
+      "text": "336 millioner i investering til nordiske datacentre",
+      "headline": "336 millioner i investering til nordiske datacentre",
+      "summary": "Cloud-udbyderen UpCloud investerer 336 millioner kroner i to nye svenske datacentre i Piteå og Stockholm, i en periode hvor 'digital suverænitet' er blevet et centralt europæisk salgsargument.",
+      "url": "https://www.computerworld.dk/art/298076",
+      "publisher": "Computerworld",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-10T11:30:00Z"
+    },
+    {
+      "text": "Mit besøg i Kina giver mig håb for Europa",
+      "headline": "Mit besøg i Kina giver mig håb for Europa",
+      "summary": "Tidligere EU-kommissær Connie Hedegaard skriver efter et ti-dages besøg i Kina, at landets grønne omstilling giver håb for Europa, selv om den økonomiske belastning også er et advarselstegn.",
+      "url": "https://www.altinget.dk/eu/artikel/mit-besoeg-i-kina-giver-mig-haab-for-europa",
+      "publisher": "Altinget",
+      "section": "Klima",
+      "publishedAt": "2026-12-14T01:00:00Z"
+    },
+    {
+      "text": "Verdens største fabrik til produktion af grønt flybrændstof er nu under opførelse - i Kina",
+      "headline": "Verdens største fabrik til produktion af grønt flybrændstof er nu under opførelse - i Kina",
+      "summary": "Et nyt e-SAF-anlæg i Skellefteå er under opførelse med kapacitet til 130.000 ton fossilfrit flybrændstof om året - svarende til hele Sveriges indenlandske luftfartsforbrug - men et endnu større kinesisk anlæg er også på vej.",
+      "url": "https://ing.dk/artikel/verdens-stoerste-fabrik-til-produktion-af-groent-flybraendstof-er-nu-under-opfoerelse-i-kina",
+      "publisher": "Ingeniøren",
+      "section": "Energi",
+      "publishedAt": "2026-12-12T07:00:00Z"
+    },
+    {
+      "text": "USA godkender Novo-rivals vægttabspille",
+      "headline": "USA godkender Novo-rivals vægttabspille",
+      "summary": "Den amerikanske lægemiddelmyndighed FDA har godkendt Eli Lillys vægttabsmiddel Foundayo til type 2-diabetes - en direkte konkurrent til Novos Wegovy-pille. Foundayo kommer til at koste 25 dollar, knap 175 kroner, om måneden for amerikanske patienter med sundhedsforsikring.",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
+      "publisher": "DR",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-12T05:35:26Z"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-bruegel-eu-china-20261214",
+      "mode": "listen",
+      "kind": "podcast",
+      "status": "available",
+      "title": "Shared understanding, different readings: the EU-China trade arrangement",
+      "provider": "Bruegel - The Sound of Economics",
+      "url": "https://www.bruegel.org/podcast/shared-understanding-different-readings-eu-china-trade-arrangement",
+      "commitment": "37 min",
+      "description": "Yuyun Zhan, Alicia García-Herrero og Guo Kai (CF40 Research, Beijing) diskuterer, om EU's rekordstore handelsunderskud med Kina skyldes kinesisk overkapacitet eller Europas egne konkurrenceevneproblemer, i kølvandet på Šefčovič-Wang Wentao-samtalerne i Beijing.",
+      "rationale": "Direkte i forlængelse af dagens elbil- og handelshistorier, og en Bruxelles-mod-Beijing-ramme han vil genkende fra sine egne år i BusinessEurope.",
+      "topics": [
+        "eu-kina",
+        "handelspolitik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-aljazeera-killswitch-20261214",
+      "mode": "read",
+      "kind": "artikel",
+      "status": "new",
+      "title": "EU set to unveil 'kill switch' in case of trade war with China",
+      "provider": "Al Jazeera (AFP)",
+      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
+      "commitment": "5 min",
+      "description": "EU's nye hurtigtvirkende handelsforsvarsmekanisme skal give hurtigere importrestriktioner, drevet af fransk-tysk pres over kinesiske subsidier og et EU-varehandelsunderskud med Kina på cirka en milliard euro om dagen.",
+      "rationale": "Den konkrete mekanik bag EU's industripolitiske værktøjskasse, mens han selv sad i den stol, der skulle forklare den til medlemsvirksomhederne.",
+      "topics": [
+        "eu-kina",
+        "handelspolitik",
+        "eu-konkurrenceevne"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-elements-of-power-20261214",
+      "mode": "read",
+      "kind": "bog",
+      "status": "available",
+      "title": "The Elements of Power: A Story of War, Technology, and the Dirtiest Supply Chain on Earth",
+      "creator": "Nicolas Niarchos",
+      "provider": "Penguin Press / Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/nicolas-niarchos/the-elements-of-power/",
+      "description": "Undersøgende bog om kobolt-, litium- og kobberforsyningskæden bag elbiler og elektronik, centreret om håndværksmæssig minedrift i DR Congo, med Indonesien og Vestsahara også dækket.",
+      "rationale": "Den menneskelige og geopolitiske underside af den de-risking- og kritiske-råstof-historie, han følger fra industripolitikkens side.",
+      "topics": [
+        "de-risking",
+        "forsyningskaeder"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-ehpa-heatpump-map-20261214",
+      "mode": "try",
+      "kind": "værktøj",
+      "status": "new",
+      "title": "Europe's first map of large heat pumps shows their potential",
+      "provider": "European Heat Pump Association (EHPA)",
+      "url": "https://ehpa.org/news-and-resources/press-releases/europes-first-map-of-large-heat-pumps-shows-their-potential/",
+      "commitment": "10 min",
+      "description": "Nyt interaktivt, filtrerbart kort over 600 store industrielle varmepumpeanlæg i europæiske lande, lanceret på EHPA's markedsdataplatform. Direktør Paul Kenny: 'Shiny distractions like hydrogen and CCS have delivered nothing, while heat pumps have been getting on with the job.'",
+      "rationale": "Et konkret, efterprøveligt billede af grøn omstilling som industri frem for stemning - og et værktøj, ikke bare en artikel om et.",
+      "topics": [
+        "groen-omstilling",
+        "energi"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://ehpa.org/wp-content/uploads/2026/12/Screenshot-2026-11-29-220116.png",
+        "credit": "Kilde: European Heat Pump Association",
+        "alt": "Skærmbillede af EHPA's interaktive kort over store varmepumpeanlæg i Europa",
+        "sourceUrl": "https://ehpa.org/news-and-resources/press-releases/europes-first-map-of-large-heat-pumps-shows-their-potential/"
+      }
+    },
+    {
+      "id": "rec-tracey-emin-louisiana-20261214",
+      "mode": "experience",
+      "kind": "udstilling",
+      "status": "upcoming",
+      "title": "Tracey Emin: A Second Life",
+      "creator": "Tracey Emin",
+      "provider": "Louisiana Museum of Modern Art",
+      "url": "https://louisiana.dk/en/exhibition/tracey-emin/",
+      "availability": "8. oktober 2026 - 18. april 2027",
+      "description": "Næsten fire årtiers retrospektiv med Tracey Emin, arrangeret sammen med Tate Modern - maleri, tegning, skulptur, tekstil, film og installation, herunder tidligere usete værker.",
+      "rationale": "En weekendudflugt til Louisiana med en af samtidskunstens mest markante navne - serendipitet uden for både erhvervs- og udlandsstoffet.",
+      "topics": [
+        "kultur"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceQuality": 78,
+    "diversity": 70,
+    "freshness": 72
+  }
+}
