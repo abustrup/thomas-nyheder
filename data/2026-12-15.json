@@ -1,0 +1,789 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-15-01",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T06:30:00Z",
+  "readingMinutes": 11,
+  "title": "Thomas' Nyheder",
+  "dek": "G20-topmødet går hårdt til Rusland, Volvo ringer sine benzinkunder, og Skattestyrelsen lægger sag an mod et stort amerikansk advokatfirma.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-g20-miami-20261215",
+      "eventKey": "g20-miami-rusland-vaabenhvile-2026-12",
+      "materialFacts": [
+        "Merz konfronterede Lavrov direkte ved G20 i Miami",
+        "Trump annoncerede korte julevåbenhviler for Ukraine/Rusland",
+        "Ukraine var ikke selv inviteret til topmødet"
+      ],
+      "section": "Verden",
+      "headline": "Til G20-topmødet gik de europæiske ledere 'meget, meget, meget' hårdt til Rusland. 'Tak,' siger Zelenskyj",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/til-g20-topmoedet-gik-de-europaeiske-ledere-meget-meget-meget-haardt-til-rusland-tak-siger-zelenskyj",
+      "subheadline": "Den tyske kansler konfronterede Ruslands udenrigsminister direkte, mens Trump annoncerede en kort julevåbenhvile – uden Ukraine ved bordet",
+      "body": [
+        "Ved G20-topmødet i Miami gik flere europæiske ledere usædvanligt hårdt til Rusland. Tysklands forbundskansler Friedrich Merz konfronterede direkte den russiske udenrigsminister Sergej Lavrov: »Hvor mange russiske soldater mere vil De ofre i den her krig? Den her meningsløse krig?« Merz tilføjede, at Rusland 'fører krig uden at opnå noget'.",
+        "Donald Trump annoncerede ved topmødets åbning en ny våbenhvile mellem Rusland og Ukraine fra 24. til 26. december; to yderligere pauser omkring nytår var allerede aftalt af begge parter før selve topmødet. Ukraine var ikke selv inviteret, men Volodymyr Zelenskyj takkede via sociale medier de ledere, der 'har været ærlige, sagt Putin imod og støttet Ukraine'."
+      ],
+      "whyItMatters": "At europæiske regeringschefer taler så direkte til Ruslands udenrigsminister i et forum som G20, er usædvanligt og signalerer en vilje til konfrontation, Europa normalt har overladt til Washington.",
+      "analysis": "Våbenhvilerne er korte og symbolske snarere end skridt mod en fredsaftale, og Ukraines eget fravær fra topmødet understreger, at landets stemme stadig vejer mindre end de stormagters, der forhandler om dets fremtid.",
+      "topics": [
+        "geopolitik",
+        "rusland",
+        "ukraine",
+        "udland"
+      ],
+      "entities": [
+        "Friedrich Merz",
+        "Sergej Lavrov",
+        "Volodymyr Zelenskyj",
+        "Donald Trump"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "image": {
+        "url": "https://asset.dr.dk/imagemanager/magic?server=api.dr.dk&file=%2Fodacache%2Fapi%2FPublication%2FImage%2Furn%3Adr%3Aod3%3Aclippublication%3A6b20ab4133d9e600018c5df8%3FimageId%3D28e9705b-693e-4257-9925-cf7c54a91cd1&im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Den tyske forbundskansler Friedrich Merz taler ved G20-topmødet i Miami",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/til-g20-topmoedet-gik-de-europaeiske-ledere-meget-meget-meget-haardt-til-rusland-tak-siger-zelenskyj"
+      },
+      "scores": {
+        "importance": 88,
+        "decisionValue": 55,
+        "novelty": 70,
+        "sourceQuality": 85,
+        "personalRelevance": 45,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Friedrich Merz konfronterede direkte Sergej Lavrov med spørgsmålet om, hvor mange flere russiske soldater der skal ofres i 'den her meningsløse krig'",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/til-g20-topmoedet-gik-de-europaeiske-ledere-meget-meget-meget-haardt-til-rusland-tak-siger-zelenskyj"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Trump annoncerede en ny våbenhvile 24.-26. december ved topmødets åbning; to yderligere nytårsperioder var allerede aftalt før topmødet; Ukraine var ikke inviteret",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/til-g20-topmoedet-gik-de-europaeiske-ledere-meget-meget-meget-haardt-til-rusland-tak-siger-zelenskyj"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Til G20-topmødet gik de europæiske ledere 'meget, meget, meget' hårdt til Rusland. 'Tak,' siger Zelenskyj",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/til-g20-topmoedet-gik-de-europaeiske-ledere-meget-meget-meget-haardt-til-rusland-tak-siger-zelenskyj",
+          "publishedAt": "2026-12-15T04:30:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-volvo-krisegrep-20261215",
+      "eventKey": "volvo-krisegreb-elbiler-2026-12",
+      "materialFacts": [
+        "Volvo ringer egne benzin-/dieselkunder for elbilprøveture",
+        "Driftstab 3,7 mia. SEK, Kina-omsætning næsten halveret",
+        "2.500 job nedlægges, aktien ned 80 pct. siden 2021"
+      ],
+      "section": "Erhverv",
+      "headline": "Volvos krisegrep: – Ringe alle som kjører bensin og diesel",
+      "primarySourceUrl": "https://e24.no/boers-og-finans/i/JnEokX/volvos-krisegrep-ringe-alle-som-kjoerer-bensin-og-diesel",
+      "subheadline": "Topchef Håkan Samuelsson kalder situationen 'kritisk', efter at kinesisk konkurrence har halveret Volvos Kina-omsætning",
+      "body": [
+        "Volvo Cars' topchef Håkan Samuelsson kalder situationen 'kritisk' og har beordret medarbejdere til at ringe alle eksisterende ejere af benzin- og dieselbiler for at tilbyde prøveture i elbiler – usædvanligt for en producent, der ellers har satset massivt på elektrificering.",
+        "Tredje kvartal endte 3,7 mia. svenske kroner i minus, og omsætningen faldt fra 86,4 til 66,9 mia. kr. år til år. Den kinesiske omsætning er næsten halveret, og selskabet skærer 2.500 stillinger, heraf 2.000 i Sverige, og lukker sit Stockholm-kontor."
+      ],
+      "whyItMatters": "Volvo er et af Europas mest fremskredne eksempler på elektrificering, og når selskabet må jagte konservative kunder, måler det hvor hårdt kinesisk priskonkurrence rammer europæisk bilindustri.",
+      "analysis": "Aktien er faldet over 80 pct. siden 2021-noteringen, hvilket viser, at problemet ikke kun er Kina, men også forsinkelser på den ventede EX60-model med 50.000 ordrer i kø.",
+      "topics": [
+        "eu-konkurrenceevne",
+        "kina",
+        "bilindustri",
+        "energi"
+      ],
+      "entities": [
+        "Volvo Cars",
+        "Håkan Samuelsson",
+        "Geely"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "image": {
+        "url": "https://akamai.vgc.no/v2/images/67ae9a5a-186f-3250-9edf-3cb637255f72?fit=crop&h=675&upscale=true&w=1200&s=0a5a078d36790828e37db69a13abca33de5237ec",
+        "credit": "Kilde: E24",
+        "alt": "Volvos elektriske SUV EX60, som har 50.000 bestillinger i kø",
+        "sourceUrl": "https://e24.no/boers-og-finans/i/JnEokX/volvos-krisegrep-ringe-alle-som-kjoerer-bensin-og-diesel"
+      },
+      "scores": {
+        "importance": 70,
+        "decisionValue": 60,
+        "novelty": 65,
+        "sourceQuality": 75,
+        "personalRelevance": 70,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Volvo beordrer medarbejdere til at ringe benzin-/dieselkunder og tilbyde elbilprøveture; topchefen kalder situationen 'kritisk'",
+          "sourceUrls": [
+            "https://e24.no/boers-og-finans/i/JnEokX/volvos-krisegrep-ringe-alle-som-kjoerer-bensin-og-diesel"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Driftstab 3,7 mia. SEK i Q3, omsætning ned fra 86,4 til 66,9 mia. SEK, 2.500 job nedlagt, aktien ned over 80 pct. siden 2021",
+          "sourceUrls": [
+            "https://e24.no/boers-og-finans/i/JnEokX/volvos-krisegrep-ringe-alle-som-kjoerer-bensin-og-diesel"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Volvos krisegrep: – Ringe alle som kjører bensin og diesel",
+          "publisher": "E24",
+          "url": "https://e24.no/boers-og-finans/i/JnEokX/volvos-krisegrep-ringe-alle-som-kjoerer-bensin-og-diesel",
+          "publishedAt": "2026-12-14T19:38:05Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-novo-it-sikkerhed-20261215",
+      "eventKey": "novo-it-sikkerhed-fyringer-2026-12",
+      "materialFacts": [
+        "Mark Navas, VP for IT og sikkerhed, er fyret",
+        "IT-infrastruktur og sikkerhed opsplittet igen efter et år samlet",
+        "Ca. 30 pct. af sikkerhedsafdelingen skåret væk"
+      ],
+      "section": "Erhverv",
+      "headline": "Internal email reveals: Novo fired top IT executive and scrapped controversial structure following cyberattack",
+      "primarySourceUrl": "https://ing.dk/artikel/internal-email-reveals-novo-fired-top-it-executive-and-scrapped-controversial-structure-following",
+      "subheadline": "En intern mail afslører, at Novo Nordisk har fyret sin IT-sikkerhedschef og opsplittet sin IT-struktur efter forårets cyberangreb",
+      "body": [
+        "Novo Nordisk har ifølge en intern mail fyret Mark Navas, VP for IT og sikkerhed, efter forårets cyberangreb, hvor hackergruppen FulcrumSec stjal over 1,3 terabyte data. Selskabet har opsplittet IT-infrastruktur og sikkerhed i to afdelinger igen – efter kun et år samlet.",
+        "VP for IT-infrastruktur Michael Brandt Lassen stopper også. En tidligere ansat siger til Ingeniøren, at omkring 30 pct. af den ca. 100 personer store sikkerhedsafdeling er skåret væk. Novo svarer, at cybersikkerhed er 'en topprioritet'."
+      ],
+      "whyItMatters": "Et selskab med følsomme patientdata og Danmarks mest værdifulde virksomhed skærer i sikkerhedsafdelingen, samtidig med at strukturen, der skulle styrke IT-sikkerheden efter angrebet, rulles tilbage efter kun et år.",
+      "analysis": "Sagen er kun belyst gennem én intern mail og én kildes vurdering, og Novo har ikke bekræftet omfanget offentligt – et forbehold for konklusionen om 'en lammet afdeling'.",
+      "topics": [
+        "danish-business",
+        "cybersikkerhed",
+        "ledelse",
+        "pharma"
+      ],
+      "entities": [
+        "Novo Nordisk",
+        "Mark Navas",
+        "Michael Brandt Lassen",
+        "FulcrumSec"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 55,
+        "novelty": 75,
+        "sourceQuality": 70,
+        "personalRelevance": 75,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Novo Nordisk har fyret Mark Navas, VP for IT og sikkerhed, og opsplittet IT-infrastruktur og sikkerhed i to afdelinger igen",
+          "sourceUrls": [
+            "https://ing.dk/artikel/internal-email-reveals-novo-fired-top-it-executive-and-scrapped-controversial-structure-following"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Omkring 30 pct. af den ca. 100 personer store sikkerhedsafdeling er skåret væk, ifølge en unavngiven tidligere ansat",
+          "sourceUrls": [
+            "https://ing.dk/artikel/internal-email-reveals-novo-fired-top-it-executive-and-scrapped-controversial-structure-following"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Internal email reveals: Novo fired top IT executive and scrapped controversial structure following cyberattack",
+          "publisher": "Ingeniøren",
+          "url": "https://ing.dk/artikel/internal-email-reveals-novo-fired-top-it-executive-and-scrapped-controversial-structure-following",
+          "publishedAt": "2026-12-10T08:30:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://ing.dk/sites/mi/files/styles/open_graph_image_16_9/public/2026-12/original.jpeg?itok=dtpnH3So",
+        "credit": "Kilde: Ingeniøren",
+        "alt": "Internal email reveals: Novo fired top IT executive and scrapped controversial structure following cyberattack",
+        "sourceUrl": "https://ing.dk/artikel/internal-email-reveals-novo-fired-top-it-executive-and-scrapped-controversial-structure-following"
+      }
+    },
+    {
+      "id": "story-skat-jonesday-20261215",
+      "eventKey": "skat-jones-day-millionstrid-2026-12",
+      "materialFacts": [
+        "Skattestyrelsen sagsøger Jones Day for ca. 291,9 mio. kr.",
+        "Jones Day anlagde forebyggende sag i New York",
+        "Jones Day repræsenterede North Channel Bank i udbyttesagen"
+      ],
+      "section": "Erhverv",
+      "headline": "Danmark slår tilbage mod stort advokatfirma i millionstrid",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/penge/danmark-slaar-tilbage-mod-stort-advokatfirma-i-millionstrid",
+      "subheadline": "Skattestyrelsen går efter det amerikanske advokatfirma Jones Day for 291,9 mio. kr. i den danske udbytteskattesag",
+      "body": [
+        "Skattestyrelsen har lagt sag an mod advokatfirmaet Jones Day ved Københavns Byret og kræver ca. 291,9 mio. kr. i forbindelse med udbyttesagen. Jones Day anlagde dagen forinden en sag i New York for at blokere den danske retssag.",
+        "Myndighederne kalder det 'illoyal forumshopping' og mener, søgsmålet krænker dansk suverænitet. Jones Day repræsenterede North Channel Bank, der har erkendt medvirken og betalt 110 mio. kr. i bøde; en lignende sag mod Bech-Bruun endte i 2023 med en dom på 400 mio. kr."
+      ],
+      "whyItMatters": "Sagen er et forsøg på at få et internationalt advokatfirma til at hæfte for sin rolle i sagen, der kostede Danmark ca. 12,7 mia. kr., og viser, at myndighederne vil kæmpe om, hvor den føres.",
+      "analysis": "At Jones Day forsøgte at komme den danske sag i forkøbet i New York, viser, hvor meget selve jurisdiktionsspørgsmålet betyder i grænseoverskridende svindelsager.",
+      "topics": [
+        "danish-business",
+        "jura",
+        "udbyttesagen"
+      ],
+      "entities": [
+        "Skattestyrelsen",
+        "Jones Day",
+        "North Channel Bank"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/oullaouo/20260112-104700-6.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Skattestyrelsens hovedsæde",
+        "sourceUrl": "https://www.dr.dk/nyheder/penge/danmark-slaar-tilbage-mod-stort-advokatfirma-i-millionstrid"
+      },
+      "scores": {
+        "importance": 62,
+        "decisionValue": 50,
+        "novelty": 70,
+        "sourceQuality": 85,
+        "personalRelevance": 55,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Skattestyrelsen kræver ca. 291,9 mio. kr. af Jones Day ved Københavns Byret; Jones Day anlagde forinden sag i New York",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/danmark-slaar-tilbage-mod-stort-advokatfirma-i-millionstrid"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "North Channel Bank har erkendt medvirken og betalt 110 mio. kr. i bøde; Bech-Bruun-sagen endte i 2023 med en dom på 400 mio. kr.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/danmark-slaar-tilbage-mod-stort-advokatfirma-i-millionstrid"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Danmark slår tilbage mod stort advokatfirma i millionstrid",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/penge/danmark-slaar-tilbage-mod-stort-advokatfirma-i-millionstrid",
+          "publishedAt": "2026-12-14T12:00:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-tysk-industrikrise-20261215",
+      "eventKey": "tysk-industrikrise-2026-12",
+      "materialFacts": [
+        "Tysk industriproduktion faldt 2,8 pct. m/m i oktober",
+        "Indenlandske ordrer faldt 10,5 pct.",
+        "Offentligt underskud kan nå 4 pct. af BNP"
+      ],
+      "section": "Erhverv",
+      "headline": "Massiv offentlig stimulans skjuler tysk industrikrise",
+      "primarySourceUrl": "https://ugebrev.dk/ledelse/brev-fra-chefredaktoeren-massiv-offentlig-stimulans-skjuler-tysk-industrikrise/",
+      "subheadline": "Tysk industriproduktion styrtdykkede i oktober, mens offentlig stimulans holder BNP-tallet oppe – en advarsel for Danmarks største eksportmarked",
+      "body": [
+        "Tysk industriproduktion faldt 2,8 pct. fra september til oktober mod ventet -0,2 pct., og 2,4 pct. år til år. Indenlandske ordrer faldt 10,5 pct. og bilsektorens ordreindgang 7,9 pct. – et bredt fald, ifølge Ugebrevs chefredaktør Morten W. Langer.",
+        "Bundesbank kalder finanspolitikken 'meget ekspansiv', og underskuddet kan nå 4 pct. af BNP, drevet af forsvarsudgifter. Privatforbruget voksede kun 0,1 pct., mens OECD venter tysk BNP-vækst på omkring 1 pct. i både 2026 og 2027."
+      ],
+      "whyItMatters": "Tyskland er Danmarks største eksportmarked, og når vækstmotoren ikke leverer, mens kun stimulans og en fortsat OECD-prognose holder tallet oppe, er det et tidligt varsel om svagere dansk eksportefterspørgsel.",
+      "analysis": "Analysen er Ugebrevs egen fortolkning, ikke en uafhængig prognose, men tallene selv – ordrenedgang, produktionsfald – er primærdata fra tyske myndigheder og dermed det mest solide grundlag, der findes.",
+      "topics": [
+        "makro",
+        "eu-konkurrenceevne",
+        "dansk-eksport"
+      ],
+      "entities": [
+        "Morten W. Langer",
+        "Bundesbank",
+        "Tyskland"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "image": {
+        "url": "https://ugebrev.dk/wp-content/uploads/2026/12/Tysk-oekonomi.jpg",
+        "credit": "Kilde: Økonomisk Ugebrev",
+        "alt": "Massiv offentlig stimulans skjuler tysk industrikrise",
+        "sourceUrl": "https://ugebrev.dk/ledelse/brev-fra-chefredaktoeren-massiv-offentlig-stimulans-skjuler-tysk-industrikrise/"
+      },
+      "scores": {
+        "importance": 65,
+        "decisionValue": 55,
+        "novelty": 60,
+        "sourceQuality": 65,
+        "personalRelevance": 80,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Tysk industriproduktion faldt 2,8 pct. m/m i oktober mod ventet -0,2 pct., ned 2,4 pct. år til år",
+          "sourceUrls": [
+            "https://ugebrev.dk/ledelse/brev-fra-chefredaktoeren-massiv-offentlig-stimulans-skjuler-tysk-industrikrise/"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Bundesbank kalder finanspolitikken 'kraftigt ekspansiv'; offentligt underskud kan nå 4 pct. af BNP",
+          "sourceUrls": [
+            "https://ugebrev.dk/ledelse/brev-fra-chefredaktoeren-massiv-offentlig-stimulans-skjuler-tysk-industrikrise/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Massiv offentlig stimulans skjuler tysk industrikrise",
+          "publisher": "Økonomisk Ugebrev",
+          "url": "https://ugebrev.dk/ledelse/brev-fra-chefredaktoeren-massiv-offentlig-stimulans-skjuler-tysk-industrikrise/",
+          "publishedAt": "2026-12-14T09:00:57Z",
+          "kind": "analysis"
+        }
+      ]
+    },
+    {
+      "id": "story-nasdaq-koebenhavn-20261215",
+      "eventKey": "nasdaq-koebenhavn-ny-boerschef-2026-12",
+      "materialFacts": [
+        "Mark Jessen udnævnt til direktør for Nasdaq Copenhagen",
+        "Nul nye hovedmarkedsnoteringer i 2025, 13 afnoteringer",
+        "Ugebrev foreslår statslig medfinansiering og EIFO-involvering"
+      ],
+      "section": "Erhverv",
+      "headline": "Ny børschef: Han kan gøre en forskel, men får han lov?",
+      "primarySourceUrl": "https://ugebrev.dk/finans/ny-boerschef-han-kan-goere-en-forskel-men-faar-han-lov/",
+      "subheadline": "Mark Jessen tiltræder som direktør for Nasdaq Copenhagen efter et år med nul nye hovedmarkedsnoteringer",
+      "body": [
+        "Mark Jessen er udnævnt til direktør for Nasdaq Copenhagen fra 1. februar 2027. Nasdaq Copenhagen havde nul nye noteringer på hovedmarkedet i 2025, mens 13 selskaber blev afnoteret fra hovedbørsen og First North tilsammen – trods 259 mio. kr. i driftsresultat på 382 mio. kr. omsætning.",
+        "Ugebrev foreslår, at staten medfinansierer halvdelen af noteringsomkostninger på First North, giver skattefradrag til vækstinvestorer og lader EIFO bruge børsnotering systematisk som exit for sine porteføljeselskaber."
+      ],
+      "whyItMatters": "En årrække uden nye danske vækstnoteringer betyder færre analytikerdækkede selskaber og mindre kapitaladgang for mellemstore virksomheder – dem, dansk erhvervsliv har brug for at få finansieret videre.",
+      "analysis": "Forslagene om statslig medfinansiering er Ugebrevs egne, ikke vedtaget politik, og artiklen spørger selv: vil Jessens ejere give mandat til at prioritere vækstbørsen frem for bundlinjen?",
+      "topics": [
+        "danish-business",
+        "kapitalmarked",
+        "ledelse",
+        "eifo"
+      ],
+      "entities": [
+        "Mark Jessen",
+        "Nasdaq Copenhagen",
+        "EIFO"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "image": {
+        "url": "https://ugebrev.dk/wp-content/uploads/2026/12/Mark-Jessen-1536x887.png",
+        "credit": "Foto: LinkedIn",
+        "alt": "Mark Jessen, ny direktør for Nasdaq Copenhagen",
+        "sourceUrl": "https://ugebrev.dk/finans/ny-boerschef-han-kan-goere-en-forskel-men-faar-han-lov/"
+      },
+      "scores": {
+        "importance": 58,
+        "decisionValue": 60,
+        "novelty": 65,
+        "sourceQuality": 65,
+        "personalRelevance": 85,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Mark Jessen tiltræder 1. februar 2027 som direktør for Nasdaq Copenhagen og chef for noteringer i Danmark",
+          "sourceUrls": [
+            "https://ugebrev.dk/finans/ny-boerschef-han-kan-goere-en-forskel-men-faar-han-lov/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Nasdaq Copenhagen havde nul nye hovedmarkedsnoteringer og 13 afnoteringer i 2025, trods 259 mio. kr. i driftsresultat på 382 mio. kr. omsætning",
+          "sourceUrls": [
+            "https://ugebrev.dk/finans/ny-boerschef-han-kan-goere-en-forskel-men-faar-han-lov/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ny børschef: Han kan gøre en forskel, men får han lov?",
+          "publisher": "Økonomisk Ugebrev",
+          "url": "https://ugebrev.dk/finans/ny-boerschef-han-kan-goere-en-forskel-men-faar-han-lov/",
+          "publishedAt": "2026-12-14T10:19:07Z",
+          "kind": "analysis"
+        }
+      ]
+    },
+    {
+      "id": "story-dansk-vaekst-20261215",
+      "eventKey": "dansk-vaekst-redegoerelse-2026-12",
+      "materialFacts": [
+        "Ny regeringsredegørelse venter 4,2 pct. vækst i 2026",
+        "Vækst falder til 2,1 pct. i 2027",
+        "Novo Nordisks bidrag til væksten ventes at svinde"
+      ],
+      "section": "Erhverv",
+      "headline": "Dansk vækst blandt de højeste i Europa, erfarer TV 2 fra ny redegørelse",
+      "primarySourceUrl": "https://nyheder.tv2.dk/samfund/2026-12-14-dansk-vaekst-blandt-de-hoejeste-i-europa-erfarer-tv-2-fra-ny-redegoerelse",
+      "subheadline": "En ny regeringsredegørelse venter fortsat høj dansk vækst i år, men tempoet halveres næste år, når Novo Nordisks bidrag svinder",
+      "body": [
+        "En ny regeringsredegørelse, som TV 2 har set, venter 4,2 pct. dansk BNP-vækst i 2026 – blandt det højeste i Europa – faldende til 2,1 pct. i 2027, i takt med bred europæisk svaghed. Høj beskæftigelse og stærk eksport driver væksten nu.",
+        "Redegørelsen peger på, at Novo Nordisks bidrag til væksten ventes at svinde, fordi lavere amerikansk-forhandlede priser på selskabets produkter trækker ned i den eksportværdi, der har båret en stor del af tallene de seneste år."
+      ],
+      "whyItMatters": "Danmarks vækstbillede har i flere år reelt været to økonomier i én: en pharmadrevet eksportmotor og resten af erhvervslivet. Når redegørelsen selv regner med en svækket motor, er det tallet bag tallet, der betyder noget.",
+      "analysis": "Et halveret væksttempo lyder dramatisk, men 2026-tallet på 4,2 pct. er i sig selv blandt det højeste i Europa – pointen er ikke opbremsning, men konvergens mod normalt tempo, når én virksomheds medvind aftager.",
+      "topics": [
+        "makro",
+        "danish-business"
+      ],
+      "entities": [
+        "Novo Nordisk",
+        "Danmark"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 40,
+        "novelty": 45,
+        "sourceQuality": 70,
+        "personalRelevance": 70,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Ny regeringsredegørelse venter 4,2 pct. BNP-vækst i 2026, faldende til 2,1 pct. i 2027",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/samfund/2026-12-14-dansk-vaekst-blandt-de-hoejeste-i-europa-erfarer-tv-2-fra-ny-redegoerelse"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Novo Nordisks bidrag til væksten ventes at svinde pga. lavere amerikansk-forhandlede priser",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/samfund/2026-12-14-dansk-vaekst-blandt-de-hoejeste-i-europa-erfarer-tv-2-fra-ny-redegoerelse"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dansk vækst blandt de højeste i Europa, erfarer TV 2 fra ny redegørelse",
+          "publisher": "TV 2",
+          "url": "https://nyheder.tv2.dk/samfund/2026-12-14-dansk-vaekst-blandt-de-hoejeste-i-europa-erfarer-tv-2-fra-ny-redegoerelse",
+          "publishedAt": "2026-12-14T20:00:51Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/a/4/a/a4a85c26-a1a3-47cd-941c-5ee967f12fab?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCwwLDY3ODEsMzgyMA&s=af79a1c03a099b2955b83ab340f59d46",
+        "credit": "Kilde: TV 2",
+        "alt": "Dansk vækst blandt de højeste i Europa, erfarer TV 2 fra ny redegørelse",
+        "sourceUrl": "https://nyheder.tv2.dk/samfund/2026-12-14-dansk-vaekst-blandt-de-hoejeste-i-europa-erfarer-tv-2-fra-ny-redegoerelse"
+      }
+    },
+    {
+      "id": "story-sicilien-mafia-20261215",
+      "eventKey": "sicilien-mafia-turisme-2026-12",
+      "materialFacts": [
+        "Borgmesteren i Corleone vil bøde 'mafia-turister'",
+        "Turister tager selfies ved mafiabosser Riina og Provenzanos grave"
+      ],
+      "section": "Verden",
+      "headline": "Borgmester på Sicilien vil sætte en stopper for 'makaber' mafia-turisme",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/borgmester-paa-sicilien-vil-saette-en-stopper-makaber-mafia-turisme",
+      "subheadline": "Corleones borgmester vil indføre bøder for turister, der tager selfies ved kendte mafiabossers grave",
+      "body": [
+        "Borgmesteren i Corleone på Sicilien, Walter Rà, vil indføre bøder for turister, der tager selfies ved graven til mafiabosser som Totò Riina og Bernardo Provenzano. Han kalder det 'makaber turisme', der reflekterer dårligt på Corleone.",
+        "Byen, med omkring 10.000 indbyggere, har længe forsøgt at distancere sig fra sine 'Gudfaderen'-associationer. Riina ledede Corleonesi-fraktionen i 1980'erne og 90'erne og blev dømt for at have bestilt over 150 mord, heriblandt dommerne Falcone og Borsellino."
+      ],
+      "whyItMatters": "Sagen er et lille, menneskeligt eksempel på, hvordan et sted forsøger at tage definitionsmagten over sin egen historie tilbage fra en global popkulturel fortælling, det aldrig selv bad om.",
+      "analysis": "At byen i stedet fremhæver de myrdede dommere på sit hovedtorv, er et bevidst valg af hvilke navne, der skal huskes – et modstykke til den 'Gudfaderen'-turisme, der stadig kan friste et lille bysamfund.",
+      "topics": [
+        "kultur",
+        "italien",
+        "serendipitet"
+      ],
+      "entities": [
+        "Walter Rà",
+        "Corleone",
+        "Totò Riina",
+        "Bernardo Provenzano"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/xplbf4as/20171117-121433-l.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Arkivfoto: Byskiltet ved Corleone på Sicilien",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/borgmester-paa-sicilien-vil-saette-en-stopper-makaber-mafia-turisme"
+      },
+      "scores": {
+        "importance": 30,
+        "decisionValue": 10,
+        "novelty": 70,
+        "sourceQuality": 75,
+        "personalRelevance": 5,
+        "contrast": 85
+      },
+      "claims": [
+        {
+          "text": "Borgmester Walter Rà vil indføre bøder for selfies ved Totò Riinas og Bernardo Provenzanos grave og kalder det 'makaber turisme'",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/borgmester-paa-sicilien-vil-saette-en-stopper-makaber-mafia-turisme"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Borgmester på Sicilien vil sætte en stopper for 'makaber' mafia-turisme",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/borgmester-paa-sicilien-vil-saette-en-stopper-makaber-mafia-turisme",
+          "publishedAt": "2026-12-14T16:37:51Z",
+          "kind": "reporting"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "Burnham advarer: Vi kan være uger væk fra farlig AI-hændelse",
+      "headline": "Burnham advarer: Vi kan være uger væk fra farlig AI-hændelse",
+      "url": "https://www.dr.dk/nyheder/udland/burnham-advarer-vi-kan-vaere-uger-vaek-fra-farlig-ai-haendelse",
+      "publisher": "DR",
+      "section": "Verden",
+      "publishedAt": "2026-12-14T23:28:27Z",
+      "summary": "Britisk premierminister Andy Burnham siger efter et møde med AI-topfolk ved G20, at verden kan være 'uger' fra en farlig AI-hændelse, og vil gøre AI-sikkerhed til topprioritet under Storbritanniens G20-formandskab."
+    },
+    {
+      "text": "Eurosedlerne får nyt design",
+      "headline": "Eurosedlerne får nyt design",
+      "url": "https://www.dr.dk/nyheder/udland/eu/eurosedlerne-faar-nyt-design",
+      "publisher": "DR",
+      "section": "Verden",
+      "publishedAt": "2026-12-14T19:13:58Z",
+      "summary": "ECB har valgt et nyt design til eurosedler med fugle og floder, udvalgt blandt 10 forslag efter to offentlige høringer. Sedlerne ventes i omløb i begyndelsen af 2030'erne – det første redesign siden 2002."
+    },
+    {
+      "text": "Mistanke om russiske 'mordpatruljer': Danmark kræver stop for turistvisa",
+      "headline": "Mistanke om russiske 'mordpatruljer': Danmark kræver stop for turistvisa",
+      "url": "https://www.dr.dk/nyheder/udland/mistanke-om-russiske-mordpatruljer-danmark-kraever-stop-turistvisa",
+      "publisher": "DR",
+      "section": "Verden",
+      "publishedAt": "2026-12-14T09:54:40Z",
+      "summary": "Udenrigsminister Lars Løkke Rasmussen vil have EU til at stoppe turistvisa til russere efter PET's afsløring af et angiveligt mordforsøg i Danmark. Frankrig, Italien og Spanien blokerer et fuldt forbud."
+    },
+    {
+      "text": "Terma køber stor nordjysk satellitproducent",
+      "headline": "Terma køber stor nordjysk satellitproducent",
+      "url": "https://ing.dk/artikel/terma-koeber-stor-nordjysk-satellitproducent",
+      "publisher": "Ingeniøren",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-14T11:16:02Z",
+      "summary": "Terma opkøber den Aalborg-baserede satellitproducent Space Inventor, hvilket gør Terma i stand til at udvikle, producere og drive satellitter fra ende til anden. Købesummen oplyses ikke i den tilgængelige del af artiklen."
+    },
+    {
+      "text": "Monterro køber Impero for 9,70 kr. pr. aktie",
+      "headline": "Monterro køber Impero for 9,70 kr. pr. aktie",
+      "url": "https://ugebrev.dk/flashnews/monterro-koeber-impero-for-970-kr-pr-aktie/",
+      "publisher": "Økonomisk Ugebrev",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-14T16:28:15Z",
+      "summary": "Over 90 pct. af Impero-aktionærerne har accepteret Monterros bud, en præmie på 21,3 pct. til lukkekursen. Afnotering ventes ca. 23. december."
+    },
+    {
+      "text": "Matas presses på indtjeningen",
+      "headline": "Matas presses på indtjeningen",
+      "url": "https://ugebrev.dk/formue/matas-presses-paa-indtjeningen/",
+      "publisher": "Økonomisk Ugebrev",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-14T10:40:02Z",
+      "summary": "Matas' H1 EBITDA-margin på 11,9 pct. ligger under det fulde års guidance på 14,0-14,5 pct. Ny topchef Mette Uglebjergs strategiopdatering ventes 12. marts 2027."
+    },
+    {
+      "text": "37-årig mand idømt forvaring for voldtægt og grov vold",
+      "headline": "37-årig mand idømt forvaring for voldtægt og grov vold",
+      "url": "https://nyheder.tv2.dk/krimi/2026-12-14-37-aarig-mand-idoemt-forvaring-for-voldtaegt-og-grov-vold",
+      "publisher": "TV 2",
+      "section": "Danmark",
+      "publishedAt": "2026-12-14T09:23:33Z",
+      "summary": "En tidligere gymnasielærer er idømt forvaring for ni voldtægter mod fire kvinder samt grov vold ved Sønderborg Ret. Han er frifundet for tre af 16 forhold – vidnetrusler samt to underforhold om psykisk vold eller vold – og har anket dommen."
+    },
+    {
+      "text": "Kør forsigtigt: Risiko for isglatte veje i hele landet",
+      "headline": "Kør forsigtigt: Risiko for isglatte veje i hele landet",
+      "url": "https://www.dr.dk/nyheder/indland/koer-forsigtigt-risiko-isglatte-veje-i-hele-landet",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-14T05:54:33Z",
+      "summary": "DMI advarer om isglatte veje i hele landet og sne i Sydjylland. Politiet opfordrer til at køre tidligt afsted og sænke farten på usaltede veje."
+    },
+    {
+      "text": "Direkte togrute mellem København og Stockholm genåbnes",
+      "headline": "Direkte togrute mellem København og Stockholm genåbnes",
+      "url": "https://www.dr.dk/nyheder/indland/direkte-togrute-mellem-koebenhavn-og-stockholm-genaabnes",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-14T10:04:03Z",
+      "summary": "Svenske SJ genåbner direkte togforbindelse fra 20. januar med 4 daglige afgange, der udvides til 10 på hverdage. Ruten har været lukket siden 2024 for togmodernisering."
+    },
+    {
+      "text": "Rigspolitiet åbner personalesag efter konge-kommentar",
+      "headline": "Rigspolitiet åbner personalesag efter konge-kommentar",
+      "url": "https://nyheder.tv2.dk/krimi/2026-12-14-rigspolitiet-aabner-personalesag-efter-konge-kommentar",
+      "publisher": "TV 2",
+      "section": "Danmark",
+      "publishedAt": "2026-12-14T12:38:57Z",
+      "summary": "En kendt trafikbetjent står i en personalesag, efter at han i en Instagram-julekalender fortalte en anekdote om angiveligt at have standset kong Frederik for fartoverskridelse."
+    },
+    {
+      "text": "Thomas Frank og co. slår United: - Jeg skal have et stort glas rødvin",
+      "headline": "Thomas Frank og co. slår United: - Jeg skal have et stort glas rødvin",
+      "url": "https://sport.tv2.dk/fodbold/2026-12-13-thomas-frank-og-co-slaar-united-jeg-skal-have-et-stort-glas-roedvin",
+      "publisher": "TV 2 Sport",
+      "section": "Sport",
+      "publishedAt": "2026-12-13T23:03:59Z",
+      "summary": "Dansk manager Thomas Frank fik sin første Premier League-sejr med Crystal Palace, der slog Manchester United 2-1. Jean-Philippe Mateta scorede begge mål."
+    },
+    {
+      "text": "KARAKTERER Landstræneren dumper efter EM-nedtur",
+      "headline": "KARAKTERER Landstræneren dumper efter EM-nedtur",
+      "url": "https://www.dr.dk/sporten/karakterer-landstraeneren-dumper-efter-em-nedtur",
+      "publisher": "DR Sporten",
+      "section": "Sport",
+      "publishedAt": "2026-12-14T20:46:35Z",
+      "summary": "Danmarks kvindelandshold i håndbold røg ud af EM's mellemrunde efter 27-31-nederlag til Ungarn. DR-ekspert Lars Krogh Jeppesen giver landstræner Helle Thomsen en dumpekarakter."
+    },
+    {
+      "text": "Transferdommen: Amerikansk forstærkning til den dansk-norske succes",
+      "headline": "Transferdommen: Amerikansk forstærkning til den dansk-norske succes",
+      "url": "https://sport.tv2.dk/cykling/2026-12-14-transferdommen-amerikansk-forstaerkning-til-den-dansk-norske-succes",
+      "publisher": "TV 2 Sport",
+      "section": "Sport",
+      "publishedAt": "2026-12-14T08:32:29Z",
+      "summary": "Uno-X Mobility henter amerikaneren Magnus Sheffield fra Netcompany INEOS samt Casper Pedersen efter en gennembrudssæson, men mister Magnus Cort og Alexander Kamp."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-camille-henrot-20261215",
+      "mode": "experience",
+      "kind": "Kunstudstilling",
+      "status": "available",
+      "title": "Camille Henrot: Paper Planes",
+      "creator": "Camille Henrot",
+      "provider": "Copenhagen Contemporary",
+      "url": "https://copenhagencontemporary.org/en/camille-henrot",
+      "availability": "Åben nu, lukker 31. december 2026",
+      "commitment": "1-2 timer",
+      "description": "Henrots største soloudstilling i Skandinavien, med den skandinaviske premiere på filmen 'In the Veins' om dyrelivstab, optaget i Guatemala, Costa Rica og Arizona, side om side med bronzeskulpturer, maleri og installation fra det seneste årti.",
+      "rationale": "En ren serendipitetsgevinst uden forbindelse til erhverv eller politik – og med kun to uger tilbage, før udstillingen lukker, er tidspunktet en del af grunden til at tage den med nu frem for at udsætte den.",
+      "topics": [
+        "kunst",
+        "serendipitet"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://pub-9197c3231b124e16ba861d7731d9ca6c.r2.dev/Paper-Planes_Camille-Henrot_CC_003_Photo-by-David-Stjernholm.jpg",
+        "credit": "Foto: David Stjernholm / Copenhagen Contemporary",
+        "alt": "Værk fra Camille Henrots udstilling Paper Planes på Copenhagen Contemporary",
+        "sourceUrl": "https://copenhagencontemporary.org/en/camille-henrot"
+      }
+    },
+    {
+      "id": "rec-ai-governance-panel-20261215",
+      "mode": "watch",
+      "kind": "Paneldebat",
+      "status": "available",
+      "title": "AI Governance and Board-Level Risk",
+      "provider": "AI Security Summit Copenhagen",
+      "url": "https://www.youtube.com/watch?v=R_YanvLcBXI",
+      "availability": "Frit tilgængeligt på YouTube",
+      "commitment": "30-40 minutter",
+      "description": "Peter Jayatissa (TDC Brands) og Tom John Fischer Jensen (Semler Gruppen) diskuterer, hvad bestyrelser bør spørge om AI og autonome agenter, og hvad reelt bestyrelsestilsyn ser ud som, optaget ved AI Security Summits københavnske udgave.",
+      "rationale": "Dansk, bestyrelsesnært AI-governance-stof fra navngivne sikkerhedschefer i danske koncerner – direkte brugbart for nogen, der genopbygger en rådgivningspraksis blandt netop den slags virksomheder, og et konkret modstykke til dagens Burnham-signal uden at gentage det.",
+      "topics": [
+        "ai",
+        "ai-sikkerhed",
+        "ledelse"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-macrovoices-562-20261215",
+      "mode": "listen",
+      "kind": "Podcast",
+      "status": "new",
+      "title": "MacroVoices #562: Jim Bianco - Where The Risks Are: FOMC, Encryption, Gold and France",
+      "creator": "Erik Townsend og Patrick Ceresna (værter), Jim Bianco (gæst)",
+      "provider": "MacroVoices",
+      "url": "https://www.macrovoices.com/podcast-transcripts/1659-jim-bianco-where-the-risks-are-fomc-encryption-gold-and-france",
+      "availability": "Frit tilgængeligt med transskription",
+      "commitment": "60-75 minutter",
+      "description": "Jim Bianco gennemgår Fed-rentebeslutningen, om AI-investeringsboomet er bæredygtigt, krypteringssårbarheder fundet af avancerede AI-modeller, og hvorfor Frankrigs gældskrise er en reel trussel mod eurostabiliteten.",
+      "rationale": "Binder tre af hans faste interesser – makro, AI-investeringernes holdbarhed og europæisk finanspolitisk risiko – sammen i én kildebelagt samtale, og supplerer dagens tyske industrihistorie med et bredere blik på eurozonens sårbarheder.",
+      "topics": [
+        "makro",
+        "ai",
+        "eu-konkurrenceevne"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-end-of-everything-20261215",
+      "mode": "read",
+      "kind": "Roman",
+      "status": "new",
+      "title": "The End of Everything",
+      "creator": "M. John Harrison",
+      "provider": "Serpent's Tail",
+      "url": "https://thebookerprizes.com/the-booker-library/books/the-end-of-everything",
+      "availability": "I boghandlen nu",
+      "commitment": "208 sider",
+      "description": "Årets Booker Prize-vinder: en dystopisk satire om en strandsamler på en nær-fremtidig kyst i Kent. Første science fiction-roman, der har vundet Booker-prisen, og med en 81-årig forfatter den ældste vinder nogensinde.",
+      "rationale": "Ren litterær serendipitet uden forbindelse til erhverv, AI eller politik – kort nok til en weekend, og en påmindelse om, at årets mest anerkendte roman kom fra et hjørne af litteraturen, ingen ventede det fra.",
+      "topics": [
+        "litteratur",
+        "serendipitet"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "importance": 62,
+    "decisionValue": 48,
+    "novelty": 65,
+    "sourceQuality": 73,
+    "personalRelevance": 61,
+    "contrast": 41
+  }
+}
