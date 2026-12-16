@@ -1,0 +1,833 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-16-01",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T01:12:05Z",
+  "readingMinutes": 11,
+  "title": "Thomas' Nyheder",
+  "dek": "Nvidia mister halvdelen af sin værdi efter topchefens affæreskandale, EU lancerer sin hidtil mest vidtgående handelsbeskyttelsespakke, og en togulykkes-sag ender med en dom, der ikke giver forældrene svar.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "quality": {
+    "importance": 72,
+    "decisionValue": 52,
+    "novelty": 61,
+    "sourceQuality": 73,
+    "personalRelevance": 51,
+    "contrast": 33
+  },
+  "stories": [
+    {
+      "id": "story-nvidia-huang-20261216",
+      "eventKey": "nvidia-huang-skandale-kinastop-2026-12",
+      "materialFacts": [
+        "Nvidia-aktien halveret siden 6. oktober; tab på ca. 2.900 mia. dollar",
+        "Udløst af topchef Jensen Huangs afslørede forhold til Alice Huang (Megaspeed), mistænkt for at videregive oplysninger til Kina",
+        "Huang midlertidigt afgået og genindsat i november; nu kongres-undersøgelse",
+        "Nvidia har indstillet leverancer af fire eksportgodkendte chips til Kina"
+      ],
+      "section": "Erhverv",
+      "headline": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
+      "primarySourceUrl": "https://avisendanmark.dk/udland/nvidia-har-mistet-halvdelen-af-vaerdien-under-krise",
+      "subheadline": "Aktien er halveret siden oktober, mens selskabet nu stopper AI-chips til Kina midt i skandalen om topchef Jensen Huangs affære.",
+      "body": [
+        "Nvidia har mistet omkring halvdelen af sin børsværdi siden 6. oktober, hvor aktien toppede i 243,37 dollar – tirsdag faldt den yderligere 3,6 procent til 119,18 dollar. Samlet tab: 2.900 mia. dollar. Udløseren var afsløringen i oktober af, at topchef Jensen Huang har haft et forhold til Alice Huang, tidligere chef hos chip-kunden Megaspeed, som amerikanske myndigheder mistænker for at lække oplysninger til Kina.",
+        "Huang trådte midlertidigt tilbage i november og blev genindsat 11 dage senere, efter en intern undersøgelse. Nvidia har nu indstillet leverancer til Kina af fire eksportgodkendte chips; alene RTX Pro 5500-kortet var bestilt i over tre mio. eksemplarer af Alibaba, Tencent og ByteDance for over 35 mia. dollar."
+      ],
+      "whyItMatters": "For danske og europæiske virksomheder, der bruger Nvidias chips til AI-infrastruktur, er sagen et varsel om en politisk ustabil forsyningskæde",
+      "analysis": "Timingen peger på en politisk snarere end juridisk årsag: stoppet kommer, mens minister Lutnick torsdag skal forklare Kongressen, hvordan Nvidia-chips er endt i Kina.",
+      "counterpoint": "Huang fastholder, at Nvidia har 'overholdt alle gældende eksportkontrol- og sikkerhedslove' og ikke solgte til kunder, man mente ville videresende chips til Kina.",
+      "topics": [
+        "ai",
+        "halvledere",
+        "geopolitik",
+        "eu-kina",
+        "usa-kina"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "Alice Huang",
+        "Megaspeed",
+        "Howard Lutnick",
+        "Kina",
+        "USA"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "image": {
+        "url": "https://images.jfmedier.dk/images/e/ee/eec/eec0cd98-27f4-492f-a059-5d20aa2b25ff_0_90_0_182_2019_1136_1920_1080_b7db46ed.jpg",
+        "credit": "Foto: Evelyn Hockstein/Reuters",
+        "alt": "Jensen Huang, administrerende direktør i Nvidia (arkivfoto)",
+        "sourceUrl": "https://avisendanmark.dk/udland/nvidia-har-mistet-halvdelen-af-vaerdien-under-krise"
+      },
+      "scores": {
+        "importance": 92,
+        "decisionValue": 80,
+        "novelty": 85,
+        "sourceQuality": 78,
+        "personalRelevance": 70,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Nvidia-aktien er faldet fra 243,37 dollar (6. oktober) til 119,18 dollar (15. december), et samlet værditab på ca. 2.900 mia. dollar",
+          "sourceUrls": [
+            "https://avisendanmark.dk/udland/nvidia-har-mistet-halvdelen-af-vaerdien-under-krise"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Nvidia har indstillet leverancer til Kina af fire eksportgodkendte AI-chips (L20, RTX Pro 5000, RTX Pro 6000D, RTX Pro 5500); alene RTX Pro 5500 var bestilt i over 3 mio. eksemplarer af Alibaba, Tencent og ByteDance for over 35 mia. dollar",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/298145/nvidia-indstiller-leverancer-af-ai-chips-til-kina",
+            "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Jensen Huang trådte midlertidigt tilbage som topchef og blev genindsat 11 dage senere; handelsminister Lutnick skal 17/12 i kongreshøring om sagen",
+          "sourceUrls": [
+            "https://avisendanmark.dk/udland/nvidia-har-mistet-halvdelen-af-vaerdien-under-krise"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
+          "publisher": "Avisen Danmark",
+          "url": "https://avisendanmark.dk/udland/nvidia-har-mistet-halvdelen-af-vaerdien-under-krise",
+          "publishedAt": "2026-12-15T23:20:03Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Nvidia indstiller leverancer af AI-chips til Kina",
+          "publisher": "Computerworld.dk",
+          "url": "https://www.computerworld.dk/art/298145/nvidia-indstiller-leverancer-af-ai-chips-til-kina",
+          "publishedAt": "2026-12-15T09:59:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+          "publishedAt": "2026-12-14T19:38:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-eu-diversifyeu-20261216",
+      "eventKey": "eu-diversifyeu-pakke-2026-12",
+      "materialFacts": [
+        "Kommissionen vedtog 9. december 'DiversifyEU'-pakken",
+        "941 produkter identificeret med for få leverandører",
+        "260 handelsforsvarsforanstaltninger beskytter 700.000+ job; nye sager næsten firedoblet i 2026",
+        "Tre spor: Diversification Instrument, hurtigere handelsforsvar, ReadyEU"
+      ],
+      "section": "EU og handel",
+      "headline": "DiversifyEU: new measures to protect Europe's economic security, diversify our supply chains and strengthen our trade toolbox",
+      "primarySourceUrl": "https://www.eeas.europa.eu/delegations/norway/diversifyeu-new-measures-protect-europes-economic-security-diversify-our-supply-chains-and_en",
+      "subheadline": "EU-Kommissionen lancerer sin hidtil mest vidtgående pakke mod ensidige leverandørafhængigheder, med skærpet handelsforsvar og en ny solidaritetsmekanisme.",
+      "body": [
+        "EU-Kommissionen vedtog 9. december pakken 'DiversifyEU' for at mindske afhængigheden af enkelte leverandører i strategiske forsyningskæder. For 941 produkter er EU i dag afhængig af én eller for få leverandører.",
+        "260 handelsforsvarsforanstaltninger beskytter over 700.000 job, og nye antidumping- og antisubsidiesager er næsten firedoblet i 2026. Pakken hviler på tre spor: et nyt instrument til alternative leverandører, hurtigere handelsforsvar – foranstaltninger kan nu komme to måneder tidligere – og 'ReadyEU', en solidaritetsmekanisme mod pres udefra."
+      ],
+      "whyItMatters": "For danske eksportvirksomheder betyder det et mere interventionistisk EU, villigt til at gribe hurtigere ind over for ensidige afhængigheder af fx kinesiske komponenter.",
+      "analysis": "Pakken er et svar på et EU, der har indset, at frihandel for enhver pris ikke er holdbart, når få lande kan lukke for kritiske varer fra den ene dag til den anden.",
+      "topics": [
+        "eu-handel",
+        "eu-kina",
+        "de-risking",
+        "eu-konkurrenceevne"
+      ],
+      "entities": [
+        "Europa-Kommissionen",
+        "EU",
+        "Maroš Šefčovič",
+        "Kina"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/%C5%A0ef%C4%8Dovi%C4%8D_EC_Portrait_2024.jpg/1920px-%C5%A0ef%C4%8Dovi%C4%8D_EC_Portrait_2024.jpg",
+        "credit": "Foto: EU-Kommissionen / Wikimedia Commons",
+        "alt": "Maroš Šefčovič, EU's kommissær for handel og økonomisk sikkerhed, hvis ressort omfatter DiversifyEU-pakken",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C5%A0ef%C4%8Dovi%C4%8D_EC_Portrait_2024.jpg"
+      },
+      "scores": {
+        "importance": 82,
+        "decisionValue": 70,
+        "novelty": 65,
+        "sourceQuality": 75,
+        "personalRelevance": 88,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "For 941 produkter er EU over reliant på én eller for få leverandører",
+          "sourceUrls": [
+            "https://www.eeas.europa.eu/delegations/norway/diversifyeu-new-measures-protect-europes-economic-security-diversify-our-supply-chains-and_en"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "260 handelsforsvarsforanstaltninger er i kraft og beskytter over 700.000 job",
+          "sourceUrls": [
+            "https://www.eeas.europa.eu/delegations/norway/diversifyeu-new-measures-protect-europes-economic-security-diversify-our-supply-chains-and_en"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "DiversifyEU: new measures to protect Europe's economic security, diversify our supply chains and strengthen our trade toolbox",
+          "publisher": "EU-Udenrigstjenesten (EEAS)",
+          "url": "https://www.eeas.europa.eu/delegations/norway/diversifyeu-new-measures-protect-europes-economic-security-diversify-our-supply-chains-and_en",
+          "publishedAt": "2026-12-10T00:00:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-danskerhverv-regelbyrde-20261216",
+      "eventKey": "danskerhverv-regelbyrde-reduktion-2026-12",
+      "materialFacts": [
+        "Administrativ byrde anslået til 68 mia. kr. årligt, 2/3 fra EU-regulering",
+        "Regeringsmål: 25 pct. reduktion inden 2035 (~17 mia. kr./år)",
+        "30 regelsæt under gennemgang, dækker ~80 pct. af byrden",
+        "66 pct. af medlemmer: regulering har bremset væksten markant"
+      ],
+      "section": "Erhverv og politik",
+      "headline": "Nu angriber erhvervsministeren den største hovedpine i dansk erhvervsliv",
+      "primarySourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/nu-angriber-erhvervsministeren-den-storste-hovedpine-i-dansk-erhvervsliv",
+      "subheadline": "Regeringen sætter et konkret tal på afbureaukratisering, mens Dansk Erhverv dokumenterer, hvor hårdt reglerne rammer væksten.",
+      "body": [
+        "Dansk Erhverv anslår, at administrative byrder koster dansk erhvervsliv omkring 68 milliarder kroner om året, hvoraf to tredjedele stammer fra EU-regulering. Regeringen sætter nu et mål om at reducere byrden 25 procent inden 2035 - cirka 17 milliarder kroner årligt.",
+        "30 regelsæt, der dækker omkring 80 procent af byrden, gennemgås først: bogføringsloven, momsloven, arbejdsmiljøloven og GDPR. For EU-regler, der koster erhvervslivet over 25 millioner kroner årligt, undersøges alternative måder at implementere dem på."
+      ],
+      "whyItMatters": "66 procent af Dansk Erhvervs medlemmer siger, at regulering har bremset væksten markant det seneste år - 77 procent i engroshandel, 79 procent i fremstilling.",
+      "analysis": "Direktør Morten Langager kalder det medlemmernes 'største vækstbarriere'. At to tredjedele kommer fra EU viser, at dansk deregulering i praksis handler lige så meget om Bruxelles som Christiansborg.",
+      "topics": [
+        "dansk-erhvervsliv",
+        "regulatorisk-byrde",
+        "eu-konkurrenceevne"
+      ],
+      "entities": [
+        "Dansk Erhverv",
+        "Morten Langager",
+        "regeringen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 72,
+        "novelty": 60,
+        "sourceQuality": 72,
+        "personalRelevance": 90,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Administrativ byrde for dansk erhvervsliv anslås til ca. 68 mia. kr. i 2025, hvoraf ca. to tredjedele stammer fra EU-regulering; regeringens mål er 25 pct. reduktion inden 2035",
+          "sourceUrls": [
+            "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/nu-angriber-erhvervsministeren-den-storste-hovedpine-i-dansk-erhvervsliv"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "66 pct. af Dansk Erhvervs medlemmer angiver, at besværlig regulering har hæmmet væksten markant det seneste år",
+          "sourceUrls": [
+            "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/regeringens-plan-kan-accelerere-vakst-og-konkurrencekraft--denne-gang-skal-ambition-omsattes-til-handling"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nu angriber erhvervsministeren den største hovedpine i dansk erhvervsliv",
+          "publisher": "Dansk Erhverv",
+          "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/nu-angriber-erhvervsministeren-den-storste-hovedpine-i-dansk-erhvervsliv",
+          "publishedAt": "2026-12-15T18:19:59Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Regeringens plan kan accelerere vækst og konkurrencekraft – denne gang skal ambition omsættes til handling",
+          "publisher": "Dansk Erhverv",
+          "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/regeringens-plan-kan-accelerere-vakst-og-konkurrencekraft--denne-gang-skal-ambition-omsattes-til-handling",
+          "publishedAt": "2026-12-15T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://www.danskerhverv.dk/contentassets/78e307ee67e748bf8c9253a1e9e83f3b/kreakom-dansk-erhverv-dobbeltmedlemskab-c3c5NDVmWDdqM1ZoYUJSQytuMCtnc25sNlFJPQ.jpg",
+        "credit": "Kilde: Dansk Erhverv",
+        "alt": "Nu angriber erhvervsministeren den største hovedpine i dansk erhvervsliv",
+        "sourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/nu-angriber-erhvervsministeren-den-storste-hovedpine-i-dansk-erhvervsliv"
+      }
+    },
+    {
+      "id": "story-raoni-metuktire-20261216",
+      "eventKey": "raoni-metuktire-doed-2026-12",
+      "materialFacts": [
+        "Kayapo-høvding Raoni Metuktire død, ca. 94 år",
+        "Globalt kendt fra 1980'erne gennem turné med Sting for regnskoven",
+        "Ledte i 1970'erne protester mod motorvej gennem Kayapo-territorium"
+      ],
+      "section": "Verden",
+      "headline": "Amazonas-høvding kendt for global kamp for regnskoven er død",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/seneste/amazonas-hoevding-kendt-global-kamp-regnskoven-er-doed",
+      "subheadline": "Raoni Metuktire blev i årtier det mest genkendelige globale ansigt for Amazonas og oprindelige folks rettigheder.",
+      "body": [
+        "Kayapo-høvdingen Raoni Metuktire er død, omkring 94 år gammel, ifølge hans barnebarn. Han blev globalt kendt i 1980'erne, da han turnerede sammen med musikeren Sting for at sætte fokus på Amazonas og oprindelige folks rettigheder.",
+        "I 1970'erne ledte han protester mod en planlagt motorvej gennem Kayapo-territorium, dengang Brasilien var styret af et militærdiktatur. Med sin store læbeskive og fjerpynt blev han et af de mest genkendelige globale symboler på kampen for regnskoven."
+      ],
+      "whyItMatters": "Hans død markerer afslutningen på en af de få oprindelige stemmer, der formåede at gøre Amazonas' skæbne til en global sag, længe før klima og regnskov var del af den almindelige nyhedsdagsorden.",
+      "analysis": "Raonis livshistorie – fra diktaturets modstander til globalt ikon takket være en popstjernes platform – siger noget om, hvor afhængig miljøbevægelsen historisk har været af enkeltpersoners symbolkraft.",
+      "topics": [
+        "miljoe",
+        "urbefolkning",
+        "sydamerika",
+        "kultur"
+      ],
+      "entities": [
+        "Raoni Metuktire",
+        "Kayapo",
+        "Brasilien",
+        "Sting"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/txxnvv0j/20261214-193318-l_crop001.jpg?im=SmartCrop%2Csize%3D%28700%2C394%29",
+        "credit": "Kilde: DR",
+        "alt": "Kayapo-høvdingen Raoni Metuktire med sin karakteristiske læbeskive og fjerpynt",
+        "sourceUrl": "https://www.dr.dk/nyheder/seneste/amazonas-hoevding-kendt-global-kamp-regnskoven-er-doed"
+      },
+      "scores": {
+        "importance": 58,
+        "decisionValue": 20,
+        "novelty": 70,
+        "sourceQuality": 80,
+        "personalRelevance": 10,
+        "contrast": 85
+      },
+      "claims": [
+        {
+          "text": "Kayapo-høvdingen Raoni Metuktire er død, ca. 94 år, ifølge hans barnebarn; han turnerede i 1980'erne med Sting for Amazonas og oprindelige folks rettigheder og ledte i 1970'erne protester mod en motorvej gennem Kayapo-territorium",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/seneste/amazonas-hoevding-kendt-global-kamp-regnskoven-er-doed"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Amazonas-høvding kendt for global kamp for regnskoven er død",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/seneste/amazonas-hoevding-kendt-global-kamp-regnskoven-er-doed",
+          "publishedAt": "2026-12-14T20:04:54Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-cph-lufthavn-20261216",
+      "eventKey": "cph-lufthavn-sikkerhedstest-bombeattrapper-2026-12",
+      "materialFacts": [
+        "Bombeattrapper kom uopdaget gennem CPH's sikkerhedskontrol under en test",
+        "Stikprøvekontrol hævet fra 5 til 20 pct., skaber lange køer frem mod jul",
+        "Norwegian kritiserer lufthavnen for manglende orientering"
+      ],
+      "section": "Danmark",
+      "headline": "Lange køer og ekstra kontrol i Københavns Lufthavn: Bombeattrapper er årsag til ekstra sikkerhed",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/lange-koeer-og-ekstra-kontrol-i-koebenhavns-lufthavn-bombeattrapper-er-aarsag-til-ekstra-sikkerhed",
+      "subheadline": "Et påbud fra Trafikstyrelsen efter fejlslagne sikkerhedstests sender ventetiden i vejret frem mod jul, og Norwegian anklager lufthavnen for at skjule testfejlene.",
+      "body": [
+        "Testpersoner fik bombeattrapper gennem sikkerhedskontrollen i Københavns Lufthavn, og Trafikstyrelsen pålagde 6. oktober et påbud om skærpet kontrol. Stikprøvetjek af håndbagage blev sat op fra 5 til 20 procent, men skruet ned til 15 procent samme dag for at mindske køerne - det er uvist, om niveauet er det samme i dag.",
+        "Driftsdirektør Kristoffer Plenge-Brandt siger: 'Det er til enhver tid sikkert at flyve fra Københavns Lufthavn.' Norwegian kritiserer lufthavnen for ikke selv at have orienteret flyselskaberne om testfejlene og siger, det først fik det at vide via DR's dækning."
+      ],
+      "whyItMatters": "Påbuddet gælder fortsat, og det er Trafikstyrelsen, der afgør, hvornår lufthavnen kan vende tilbage til normal drift – køerne kan altså fortsætte hele julen.",
+      "analysis": "Norwegians kritik handler mindre om selve sikkerhedsbristen og mere om, at lufthavnen ikke selv informerede flyselskaberne om den.",
+      "topics": [
+        "transport",
+        "sikkerhed",
+        "luftfart"
+      ],
+      "entities": [
+        "Københavns Lufthavn",
+        "Trafikstyrelsen",
+        "Norwegian",
+        "Kristoffer Plenge-Brandt"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/uvcldpcj/20261023-145357-4.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Rejsende i kø ved sikkerhedskontrollen i Københavns Lufthavn",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/lange-koeer-og-ekstra-kontrol-i-koebenhavns-lufthavn-bombeattrapper-er-aarsag-til-ekstra-sikkerhed"
+      },
+      "scores": {
+        "importance": 55,
+        "decisionValue": 40,
+        "novelty": 65,
+        "sourceQuality": 75,
+        "personalRelevance": 30,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Bombeattrapper kom uopdaget gennem CPH's sikkerhedskontrol; Trafikstyrelsen pålagde i oktober et påbud, der hævede stikprøvekontrollen fra 5 til 20 pct.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/lange-koeer-og-ekstra-kontrol-i-koebenhavns-lufthavn-bombeattrapper-er-aarsag-til-ekstra-sikkerhed"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Norwegian kritiserer CPH for ikke selv at have orienteret flyselskaberne og siger at have fået det at vide via DR's dækning",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/norwegian-retter-haardt-angreb-mod-koebenhavns-lufthavn"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lange køer og ekstra kontrol i Københavns Lufthavn: Bombeattrapper er årsag til ekstra sikkerhed",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/lange-koeer-og-ekstra-kontrol-i-koebenhavns-lufthavn-bombeattrapper-er-aarsag-til-ekstra-sikkerhed",
+          "publishedAt": "2026-12-15T05:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Norwegian retter hårdt angreb mod Københavns Lufthavn",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/norwegian-retter-haardt-angreb-mod-koebenhavns-lufthavn",
+          "publishedAt": "2026-12-15T09:33:36Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-jernbane-doedsfald-20261216",
+      "eventKey": "jernbaneklokker-tyveri-dom-nicklas-2026-12",
+      "materialFacts": [
+        "52-årig idømt ét års fængsel for tyveri af jernbanealarmklokker",
+        "Retten fandt ingen bevist sammenhæng til Nicklas Schlaikjer Hansens død 5. juli 2025",
+        "Forældrene: 'Vi får sgu ikke vores Nicklas tilbage igen'"
+      ],
+      "section": "Danmark",
+      "headline": "52-årig mand straffes med ét års fængsel for tyveri af jernbaneklokker",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/52-aarig-mand-straffes-med-et-aars-faengsel-tyveri-af-jernbaneklokker",
+      "subheadline": "Retten fandt ingen sammenhæng mellem tyveriet og togulykken, der kostede 24-årige Nicklas Schlaikjer Hansen livet.",
+      "body": [
+        "En 52-årig mand er idømt ét års ubetinget fængsel for tyveri af jernbanealarmklokker ved en overkørsel mellem Tinglev og Sønderborg – en af gangene natten før 24-årige Nicklas Schlaikjer Hansen omkom, da hans varevogn blev ramt af et tog 5. juli 2025.",
+        "Retten fandt ingen bevist sammenhæng mellem tyveriet og dødsfaldet, da advarselslysene virkede og var synlige 650 meter væk, og frifandt manden for manddrab. Nicklas' far, Werner Hansen, sagde efter dommen: 'Han skal ind og mærke, hvad han har gjort, for vi får sgu ikke vores Nicklas tilbage igen.'"
+      ],
+      "whyItMatters": "For forældrene efterlader dommen en kløft mellem det juridisk bevislige og det, de selv oplever som sammenhængen mellem tyveriet og deres søns død.",
+      "analysis": "Sagen viser, hvor snævert strafferetten definerer årsagssammenhæng: at advarselssystemet virkede netop den nat, friholder manden for ansvar for dødsfaldet.",
+      "topics": [
+        "kriminalitet",
+        "transport",
+        "domstole"
+      ],
+      "entities": [
+        "Nicklas Schlaikjer Hansen",
+        "Lise Ann W. Schlaikjer",
+        "Werner Hansen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/ppqbjopv/20261215-102947-2_crop001.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Jernbaneoverkørslen mellem Tinglev og Sønderborg, hvor Nicklas Schlaikjer Hansen omkom",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/foraeldrene-efter-dom-i-jernbane-sag-vi-faar-sgu-ikke-vores-nicklas-tilbage-igen"
+      },
+      "scores": {
+        "importance": 48,
+        "decisionValue": 25,
+        "novelty": 60,
+        "sourceQuality": 78,
+        "personalRelevance": 10,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "52-årig mand idømt ét års ubetinget fængsel for tyveri af jernbanealarmklokker; retten fandt ingen bevist sammenhæng til dødsfaldet 5. juli 2025, da advarselslysene virkede og var synlige 650 meter væk",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/52-aarig-mand-straffes-med-et-aars-faengsel-tyveri-af-jernbaneklokker"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Nicklas' far, Werner Hansen: 'Han skal ind og mærke, hvad han har gjort, for vi får sgu ikke vores Nicklas tilbage igen'",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/foraeldrene-efter-dom-i-jernbane-sag-vi-faar-sgu-ikke-vores-nicklas-tilbage-igen"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "52-årig mand straffes med ét års fængsel for tyveri af jernbaneklokker",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/52-aarig-mand-straffes-med-et-aars-faengsel-tyveri-af-jernbaneklokker",
+          "publishedAt": "2026-12-15T08:20:16Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Forældrene efter dom i jernbane-sag: 'Vi får sgu ikke vores Nicklas tilbage igen'",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/foraeldrene-efter-dom-i-jernbane-sag-vi-faar-sgu-ikke-vores-nicklas-tilbage-igen",
+          "publishedAt": "2026-12-15T14:40:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-aarhus-udvisning-20261216",
+      "eventKey": "aarhus-far-udvisning-genopdragelsesrejse-2026-12",
+      "materialFacts": [
+        "51-årig idømt 3,5 års fængsel og permanent udvisning",
+        "Sendte datter på fire år lang 'genopdragelsesrejse' til Libanon (2017-2021)",
+        "Dømt for gentagne trusler og vold; frifundet for to ældre, forældede episoder (pistol mod panden, spark); 60.000 kr. i erstatning"
+      ],
+      "section": "Danmark",
+      "headline": "Far får 3,5 års fængsel og udvisning i voldsom sag fra Aarhus",
+      "primarySourceUrl": "https://nyheder.tv2.dk/krimi/2026-12-15-far-faar-35-aars-faengsel-og-udvisning-i-voldsom-sag-fra-aarhus",
+      "subheadline": "En 12-årig pige blev sendt på en fire år lang 'genopdragelsesrejse' til Libanon – og senere udsat for vold efter hjemkomsten.",
+      "body": [
+        "En 51-årig mand fra Aarhus er idømt 3,5 års ubetinget fængsel og permanent udvisning for at sende sin dengang 12-årige datter på en fire år lang 'genopdragelsesrejse' til Libanon fra 2017 til 2021.",
+        "Retten fandt ham skyldig i gentagne gange at have udsat datteren for trusler og vold, der bragte hendes sundhed og udvikling i alvorlig fare - men frifandt ham for to ældre episoder (bl.a. en pistol mod panden og spark i hovedet), fordi de var forældede. Han skal betale datteren, nu 21 år, 60.000 kroner i erstatning."
+      ],
+      "whyItMatters": "Sagen er et af de hårdeste eksempler på en 'genopdragelsesrejse', hvor et barn fjernes fra Danmark som straf eller kontrol.",
+      "analysis": "At udvisningen kommer oveni en dom for gentagne trusler og vold gennem årene viser, at sagen ikke stod alene – selvom to af de mest alvorlige enkeltepisoder var forældede og endte med frifindelse.",
+      "topics": [
+        "kriminalitet",
+        "domstole",
+        "udvisning",
+        "boern"
+      ],
+      "entities": [
+        "Aarhus",
+        "Libanon"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/0/d/4/0d482022-dc8b-4644-b0aa-10cb12957f67?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCw0OCw3MjY4LDQwODg&s=079ef33d11989432b9f94ab286bf29ba",
+        "credit": "Kilde: TV 2",
+        "alt": "Retsbygning i forbindelse med straffesagen fra Aarhus (arkivfoto)",
+        "sourceUrl": "https://nyheder.tv2.dk/krimi/2026-12-15-far-faar-35-aars-faengsel-og-udvisning-i-voldsom-sag-fra-aarhus"
+      },
+      "scores": {
+        "importance": 50,
+        "decisionValue": 20,
+        "novelty": 55,
+        "sourceQuality": 75,
+        "personalRelevance": 5,
+        "contrast": 25
+      },
+      "claims": [
+        {
+          "text": "51-årig mand fra Aarhus idømt 3,5 års ubetinget fængsel og permanent udvisning for at sende sin dengang 12-årige datter på en genopdragelsesrejse til Libanon 2017-2021; dømt for gentagne trusler og vold, men frifundet for to ældre, forældede episoder (pistol mod panden, spark i hovedet)",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/krimi/2026-12-15-far-faar-35-aars-faengsel-og-udvisning-i-voldsom-sag-fra-aarhus",
+            "https://www.dr.dk/nyheder/indland/51-aarig-udvises-af-danmark-sende-datter-paa-genopdragelsesrejse"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Far får 3,5 års fængsel og udvisning i voldsom sag fra Aarhus",
+          "publisher": "TV 2",
+          "url": "https://nyheder.tv2.dk/krimi/2026-12-15-far-faar-35-aars-faengsel-og-udvisning-i-voldsom-sag-fra-aarhus",
+          "publishedAt": "2026-12-15T13:24:44.893Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "51-årig udvises af Danmark for at sende datter på genopdragelsesrejse",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/51-aarig-udvises-af-danmark-sende-datter-paa-genopdragelsesrejse",
+          "publishedAt": "2026-12-15T13:28:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-skjelmose-lidltrek-20261216",
+      "eventKey": "skjelmose-lidl-trek-giro-2027",
+      "materialFacts": [
+        "Skjelmose forlænger med Lidl-Trek til 2028",
+        "Springer Ardennerklassikerne over i 2027 for at co-lede Giro d'Italia med Felix Gall",
+        "Mads Pedersen fastholder kaptajnrollen i de belgiske klassikere"
+      ],
+      "section": "Sport",
+      "headline": "Skjelmose måtte ringe: - Er der noget, I ikke fortæller mig?",
+      "primarySourceUrl": "https://sport.tv2.dk/cykling/2026-12-15-skjelmose-maatte-ringe-er-der-noget-i-ikke-fortaeller-mig",
+      "subheadline": "Mattias Skjelmose har forlænget til 2028 og dropper Ardennerne i 2027 for at co-lede Giro d'Italia.",
+      "body": [
+        "Mattias Skjelmose har forlænget sin kontrakt med Lidl-Trek til 2028, efter at han i oktober måtte ringe til sin agent, da vedholdende men ubegrundede transferrygter cirkulerede.",
+        "I 2027 springer han Ardennerklassikerne over for i stedet at co-lede Giro d'Italia sammen med Felix Gall og koncentrere resten af sæsonen om VM. Holdkammerat Mads Pedersen fastholder samtidig sin rolle som kaptajn i de belgiske klassikere: 'Så længe jeg er her, og så længe jeg kører, som jeg gør, så er jeg kaptajn.'"
+      ],
+      "whyItMatters": "Det er et sjældent indblik i, hvordan et topcykelhold deler kaptajnrollen mellem to danske stjerner uden at det kommer til åben konflikt.",
+      "analysis": "Ved at lade Skjelmose fokusere på Giroen og VM, mens Pedersen holder fast i Flandern-Roubaix-programmet, undgår Lidl-Trek det sammenstød, rygterne lagde op til.",
+      "topics": [
+        "cykling",
+        "danske-sportsfolk"
+      ],
+      "entities": [
+        "Mattias Skjelmose",
+        "Lidl-Trek",
+        "Felix Gall",
+        "Mads Pedersen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/1/5/b/15b09ac0-4b4f-424d-bcbf-caf96ae16f45?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCwwLDE5MjAsMTA4MA&s=2b36beab4793a7ea4274711512154a91",
+        "credit": "Kilde: TV 2",
+        "alt": "Mattias Skjelmose på cykel i Lidl-Trek-trøjen",
+        "sourceUrl": "https://sport.tv2.dk/cykling/2026-12-15-skjelmose-maatte-ringe-er-der-noget-i-ikke-fortaeller-mig"
+      },
+      "scores": {
+        "importance": 35,
+        "decisionValue": 15,
+        "novelty": 60,
+        "sourceQuality": 70,
+        "personalRelevance": 40,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Skjelmose har forlænget sin kontrakt med Lidl-Trek til 2028 og co-leder Giro d'Italia med Felix Gall i 2027 i stedet for Ardennerklassikerne",
+          "sourceUrls": [
+            "https://sport.tv2.dk/cykling/2026-12-15-skjelmose-maatte-ringe-er-der-noget-i-ikke-fortaeller-mig"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Mads Pedersen: 'Så længe jeg er her, og så længe jeg kører, som jeg gør, så er jeg kaptajn'",
+          "sourceUrls": [
+            "https://sport.tv2.dk/cykling/2026-12-15-ikke-andre-konklusioner-ekspert-tolker-paa-mads-p-udtalelse"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Skjelmose måtte ringe: - Er der noget, I ikke fortæller mig?",
+          "publisher": "TV 2",
+          "url": "https://sport.tv2.dk/cykling/2026-12-15-skjelmose-maatte-ringe-er-der-noget-i-ikke-fortaeller-mig",
+          "publishedAt": "2026-12-15T20:05:19.626Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Ikke andre konklusioner – ekspert tolker på Mads P.-udtalelse",
+          "publisher": "TV 2",
+          "url": "https://sport.tv2.dk/cykling/2026-12-15-ikke-andre-konklusioner-ekspert-tolker-paa-mads-p-udtalelse",
+          "publishedAt": "2026-12-15T15:47:50.097Z",
+          "kind": "reporting"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "Inflationen steg i november",
+      "headline": "Inflationen steg i november",
+      "url": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=53349",
+      "publisher": "Danmarks Statistik",
+      "section": "Makroøkonomi",
+      "publishedAt": "2026-12-10T07:00:00Z",
+      "summary": "Forbrugerprisindekset steg 2,3 pct. år-til-år i november, op fra 2,2 pct. i oktober. Bolig, vand, el, gas og andet brændsel bidrog mest til stigningen."
+    },
+    {
+      "text": "Forvaltere af gearede fonde skal have robust beredskab mod markedsstress",
+      "headline": "Forvaltere af gearede fonde skal have robust beredskab mod markedsstress",
+      "url": "https://www.finanstilsynet.dk/nyheder-og-presse/nyheder-og-pressemeddelelser/2026/dec/forvaltere-af-gearede-fonde-skal-have-robust-beredskab-mod-markedsstress",
+      "publisher": "Finanstilsynet",
+      "section": "Finans",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "summary": "Finanstilsynet kræver risikorammer, likviditetsbuffere og stresstests af forvaltere, der bruger gearing på kreditspænd-strategier, efter at stærkt gearede fonde er blevet en voksende del af det danske marked for korte realkreditobligationer."
+    },
+    {
+      "text": "850 mio. kr. skal åbne døren til nye markeder for danske virksomheder",
+      "headline": "850 mio. kr. skal åbne døren til nye markeder for danske virksomheder",
+      "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/850-mio.-kr.-skal-abne-doren-til-nye-markeder-for-danske-virksomheder",
+      "publisher": "Dansk Erhverv",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-09T12:02:20Z",
+      "summary": "850 mio. kr. afsættes 2026-2029 fordelt på fem instrumenter - fra tilskud på 500.000 kr. til lån på 15 mio. kr. - målrettet bl.a. Indien, Ukraine og Kenya."
+    },
+    {
+      "text": "Dansk Erhverv om ny cyberpakke: Staten bør gå forrest, men husk de private leverandører",
+      "headline": "Dansk Erhverv om ny cyberpakke: Staten bør gå forrest, men husk de private leverandører",
+      "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/dansk-erhverv-om-ny-cyberpakke-staten-bor-ga-forrest-men-husk-de-private-leverandorer",
+      "publisher": "Dansk Erhverv",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-15T09:43:46Z",
+      "summary": "822 mio. kr. afsættes 2027-2030 til Datatilsynet, politiet og it-styrelser; Dansk Erhverv opfordrer til tidlig inddragelse af private leverandører og fælles stresstest på tværs af brancher."
+    },
+    {
+      "text": "Sjælden fugl fra Sibirien invaderer Danmark: 13-årige Asmus kom helt tæt på",
+      "headline": "Sjælden fugl fra Sibirien invaderer Danmark: 13-årige Asmus kom helt tæt på",
+      "url": "https://www.dr.dk/nyheder/indland/sjaelden-fugl-fra-sibirien-invaderer-danmark-13-aarige-asmus-kom-helt-taet-paa",
+      "publisher": "DR",
+      "section": "Natur",
+      "publishedAt": "2026-12-15T20:24:00Z",
+      "summary": "En invasion af tyndnæbbet nøddekrige fra Sibirien rammer Fyn - den største siden 1968, ifølge ornitolog Henrik Kalckar."
+    },
+    {
+      "text": "Seks ud af ti danskere vil forbyde fyrværkerisalg til private",
+      "headline": "Seks ud af ti danskere vil forbyde fyrværkerisalg til private",
+      "url": "https://www.dr.dk/nyheder/indland/seks-ud-af-ti-danskere-vil-forbyde-fyrvaerkerisalg-til-private",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-15T07:06:00Z",
+      "summary": "En Epinion-måling for DR viser, at 61 pct. ønsker et forbud mod privat fyrværkerisalg; 227 fik skadestuebehandling for fyrværkeriskader sidste nytår."
+    },
+    {
+      "text": "DF forsøger utraditionelt greb for at forbyde muslimske tørklæder",
+      "headline": "DF forsøger utraditionelt greb for at forbyde muslimske tørklæder",
+      "url": "https://www.dr.dk/nyheder/indland/df-forsoeger-utraditionelt-greb-forbyde-muslimske-toerklaeder",
+      "publisher": "DR",
+      "section": "Politik",
+      "publishedAt": "2026-12-15T12:44:00Z",
+      "summary": "Dansk Folkeparti fremsætter denne uge forslag om kommunale tørklæde-forbud i syv kommuner; KL advarer om konflikt med Menneskerettighedskonventionen."
+    },
+    {
+      "text": "Svensk minister vil forbyde tørklæder for piger under 14 år",
+      "headline": "Svensk minister vil forbyde tørklæder for piger under 14 år",
+      "url": "https://www.dr.dk/nyheder/seneste/svensk-minister-vil-forbyde-toerklaeder-piger-under-14-aar",
+      "publisher": "DR",
+      "section": "Verden",
+      "publishedAt": "2026-12-14T19:33:16Z",
+      "summary": "Sveriges integrationsminister Romina Pourmokhtari bakker nu op om et forbud mod tørklæder for piger under 14 år i skole og daginstitution, efter tidligere at have været imod."
+    },
+    {
+      "text": "Statens It ramt af problemer",
+      "headline": "Statens It ramt af problemer",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-15-statens-it-ramt-af-problemer",
+      "publisher": "TV 2",
+      "section": "Samfund",
+      "publishedAt": "2026-12-15T09:34:30.319Z",
+      "summary": "En netværksfejl ramte Statens It, som betjener ca. 60.000 statsansatte; løst samme formiddag, intet tegn på cyberangreb."
+    },
+    {
+      "text": "Danske Rederier slår alarm over markant flere piratangreb",
+      "headline": "Danske Rederier slår alarm over markant flere piratangreb",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-15-danske-rederier-slaar-alarm-over-markant-flere-piratangreb",
+      "publisher": "TV 2",
+      "section": "Samfund",
+      "publishedAt": "2026-12-15T12:43:33.494Z",
+      "summary": "Piratangreb ud for Somalia og Det Røde Hav er steget fra 5 til 19 i år, ifølge Danske Rederier; containerskibet Marsa Virgo blev entret."
+    },
+    {
+      "text": "International politiaktion mod russisk hackergruppe",
+      "headline": "International politiaktion mod russisk hackergruppe",
+      "url": "https://www.dr.dk/nyheder/seneste/international-politiaktion-mod-russisk-hackergruppe",
+      "publisher": "DR",
+      "section": "Verden",
+      "publishedAt": "2026-12-14T14:50:49Z",
+      "summary": "13-lande-aktion mod ransomware-gruppen Akira: over 300 servere beslaglagt, én anholdt i Rumænien; gruppen mistænkes for afpresning for over 2,5 mia. kr. globalt."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-pogacar-anatomy-of-a-goat-20261216",
+      "mode": "watch",
+      "kind": "Sportsdokumentar",
+      "status": "new",
+      "title": "Tadej Pogačar: Anatomy of a G.O.A.T.",
+      "creator": "Antoine Magnan",
+      "provider": "Eurosport / Max (HBO Max)",
+      "url": "https://www.hbomax.com/movie/c27b8163-2ce5-456b-9689-0ea725d86f39",
+      "availability": "Tilgængelig i Danmark via Max (tidl. HBO Max); cykelindhold ligger typisk under sporttillægget (ca. 40 kr./md.) eller på Eurosport",
+      "commitment": "45 minutter",
+      "description": "Dokumentar der bruger hidtil upublicerede Whoop-søvn- og pulsdata til at forklare, hvad der fysiologisk adskiller Tadej Pogačar fra andre ryttere. Eddy Merckx medvirker og siger, at Pogačar nu står over ham.",
+      "rationale": "Ikke highlights, men egentlig sportsvidenskab: de data, hold normalt holder tæt, lagt åbent frem om den rytter, der definerer cykelsporten lige nu.",
+      "topics": [
+        "cykling",
+        "sportsvidenskab"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://frontend-assets.clipsource.com/dis-613765c33c1ce/anatomy-of-a-g-o-a-t-tnts-16x9_6aeb285d5c027_thumbnail.png",
+        "credit": "Kilde: Eurosport / TNT Sports",
+        "alt": "Tadej Pogačar på cyklen i dokumentaren Anatomy of a G.O.A.T.",
+        "sourceUrl": "https://www.hbomax.com/movie/c27b8163-2ce5-456b-9689-0ea725d86f39"
+      }
+    },
+    {
+      "id": "rec-afterimages-asbaek-20261216",
+      "mode": "experience",
+      "kind": "Kunstudstilling",
+      "status": "new",
+      "title": "Afterimages",
+      "creator": "Oscar Eriksson Furunes, Jonas Kolecki, Amanda Seibæk",
+      "provider": "Martin Asbæk Gallery",
+      "url": "https://ma.to/event/afterimages-opening-04-dec-2026",
+      "availability": "Gratis galleribesøg i København, til 23. januar 2027",
+      "commitment": "30-45 minutter",
+      "description": "Tre kunstnere fra Norge, Tyskland og Danmark arbejder på tværs af foto, video, collage og maleri med fragmenterede arkiver og falmende erindring.",
+      "rationale": "En stille modvægt til en læsning tung af handel og AI-skandaler - ingen konklusion at tage med sig, bare noget at stå foran.",
+      "topics": [
+        "kunst",
+        "kultur"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-amodei-60minutes-20261216",
+      "mode": "watch",
+      "kind": "Interview",
+      "status": "new",
+      "title": "Anthropic CEO Dario Amodei on promises and perils of AI",
+      "creator": "Ross Douthat / Dario Amodei",
+      "provider": "CBS News / 60 Minutes",
+      "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+      "availability": "Gratis på CBS News, intet abonnement",
+      "commitment": "ca. 25 minutter",
+      "description": "Anthropics topchef forklarer, hvorfor han anser AI's uforudsigelighed for kvalitativt anderledes end tidligere teknologibølger, og hvorfor selv folk inde i branchen er dybt bekymrede.",
+      "rationale": "En af de få AI-topchefer, der taler åbent om risiko frem for kun muligheder - værd at høre direkte frem for refereret.",
+      "topics": [
+        "ai",
+        "ai-sikkerhed",
+        "governance"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-apa-embodiment-20261216",
+      "mode": "read",
+      "kind": "Essay",
+      "status": "new",
+      "title": "AI and Embodiment: Hume, Wittgenstein, and the Record of Experience",
+      "creator": "Charlie Taben",
+      "provider": "APA (American Philosophical Association) Blog",
+      "url": "https://blog.apaonline.org/2026/12/10/ai-and-embodiment-hume-wittgenstein-and-the-record-of-experience/",
+      "availability": "Gratis, ingen login",
+      "commitment": "10-15 minutter",
+      "description": "Kort filosofiessay, der argumenterer for, at krop ikke er nødvendig for viden, men derimod for moralsk status - en skarp indgang til debatten om AI og bevidsthed.",
+      "rationale": "Kort nok til morgenkaffen, men med et argument, der faktisk flytter noget i en debat, der ellers mest er synsninger.",
+      "topics": [
+        "ai",
+        "filosofi"
+      ],
+      "isFeatured": false
+    }
+  ]
+}
