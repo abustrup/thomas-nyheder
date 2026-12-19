@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-19",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T05:18:54Z",
+  "readingMinutes": 10,
+  "title": "Thomas' Nyheder",
+  "dek": "Royal Unibrew mister Coca-Cola-rettighederne til en nordisk konkurrent, DI kæmper på to EU-fronter samtidig, og tre mødre står frem om omsorgssvigt på et nordjysk botilbud.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-royalunibrew-cocacola-20261219",
+      "eventKey": "royal-unibrew-coca-cola-rights-2026-12",
+      "materialFacts": [
+        "Coca-Cola Europacific Partners overtager pr. 1. januar 2029 aftapningsrettighederne til Coca-Colas brands i Danmark og Finland fra Carlsberg",
+        "Royal Unibrew, der var tippet som oplagt afløser, får dem ikke",
+        "Royal Unibrew-aktien faldt 4,6 pct. ved offentliggørelsen"
+      ],
+      "section": "Erhverv",
+      "headline": "Royal Unibrew misser Coca-Cola-rettigheder",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/penge/royal-unibrew-misser-coca-cola-rettigheder",
+      "subheadline": "Coca-Cola Europacific Partners overtager aftapningsrettighederne i Danmark og Finland fra 2029 – ikke Royal Unibrew, der ellers var tippet som den oplagte afløser for Carlsberg.",
+      "body": [
+        "Når Carlsbergs licensaftale med Coca-Cola Company udløber ultimo 2028, bliver det Coca-Cola Europacific Partners (CCEP) – ikke Royal Unibrew – der fra 1. januar 2029 overtager retten til at aftappe Coca-Colas mærker i Danmark og Finland. Det fremgår af en ikke-bindende hensigtserklæring mellem Coca-Cola Company og CCEP.",
+        "Royal Unibrew var ellers nævnt som oplagt ny partner, fordi selskabet har et distributionsnetværk og snart ledig kapacitet i Faxe, når dets Pepsico-aftale udløber ultimo 2028. I stedet overtager Carlsberg selv Pepsico-aftalen i Danmark, Finland og Baltikum. Aktien faldt 4,6 pct. ved nyheden."
+      ],
+      "whyItMatters": "Royal Unibrew mister chancen for selv at blive landets Coca-Cola-aftapper, mens Carlsberg i stedet sikrer sig Pepsico-forretningen i tre lande. Magtbalancen i det nordiske læskedriksmarked forskydes, uden at nogen af parterne mister volumen på kort sigt.",
+      "analysis": "CCEP har tilsvarende rettigheder i Norge og Sverige, så beslutningen følger nordisk konsolidering snarere end en vurdering af Royal Unibrews kapacitet.",
+      "counterpoint": "Hensigtserklæringen er ikke bindende, og aftalen løber først ud om tre år, så set-up'et kan stadig ændre sig.",
+      "topics": [
+        "dansk-erhverv",
+        "fodevareindustri",
+        "aktiemarked"
+      ],
+      "entities": [
+        "Royal Unibrew",
+        "Carlsberg",
+        "Coca-Cola Europacific Partners",
+        "Pepsico"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 45,
+        "novelty": 70,
+        "sourceQuality": 95,
+        "personalRelevance": 55,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Coca-Cola Europacific Partners overtager 1. januar 2029 aftapningsrettighederne i Danmark og Finland fra Carlsberg",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/royal-unibrew-misser-coca-cola-rettigheder"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Royal Unibrew-aktien faldt 4,6 pct. torsdag efter offentliggørelsen",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/royal-unibrew-misser-coca-cola-rettigheder"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Royal Unibrew misser Coca-Cola-rettigheder",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/penge/royal-unibrew-misser-coca-cola-rettigheder",
+          "publishedAt": "2026-12-17T11:31:11Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/o53fv0wk/20140505-190917-5_crop001.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Foto: Søren Bidstrup/Ritzau Scanpix, via DR (arkivfoto)",
+        "alt": "Arkivfoto af Royal Unibrew.",
+        "sourceUrl": "https://www.dr.dk/nyheder/penge/royal-unibrew-misser-coca-cola-rettigheder"
+      }
+    },
+    {
+      "id": "story-di-euhandel-byrder-20261219",
+      "eventKey": "di-eu-handelsaftaler-analyse-2026-12",
+      "materialFacts": [
+        "DI-analyse: otte EU-handelsaftaler kan løfte dansk BNP med ca. 13 mia. kr. og eksporten med 24 mia. kr.",
+        "Samme uge viser en DI-rundspørge, at 9 ud af 10 virksomheder oplever administrative byrder som en udfordring"
+      ],
+      "section": "EU og erhvervspolitik",
+      "headline": "EU-handelsaftaler kan løfte dansk økonomi markant",
+      "primarySourceUrl": "https://www.danskindustri.dk/arkiv/analyser/2026/12/eu-handelsaftaler-kan-lofte-dansk-okonomi-markant",
+      "subheadline": "Dansk Industri sætter samtidig tal på den anden side af EU-regningen: ni ud af ti virksomheder oplever administrative byrder som en reel udfordring.",
+      "body": [
+        "Otte EU-handelsaftaler – med Indien, Mercosur, Indonesien, Australien, Thailand, Malaysia, Filippinerne og UAE – kan løfte dansk BNP ca. 13 mia. kr., viser en DI-analyse. Eksporten kan stige 24 mia. kr. (20 pct.) og skabe over 10.000 job. Indien og Mercosur står for to tredjedele af gevinsten.",
+        "Samme uge viser en DI-rundspørge, at ni ud af ti virksomheder oplever administrative byrder som en udfordring, især i industri og service. Regeringen vil skære byrder 25 pct. i 2035; DI vil have det i 2030."
+      ],
+      "whyItMatters": "DI kæmper på to fronter: mere markedsadgang via handelsaftaler, mindre regelbyrde i markeder, virksomhederne allerede opererer i. Begge dele følger DI's EU-dagsorden og BusinessEuropes kamp for Draghi-rapportens konkurrenceevne-ambitioner.",
+      "analysis": "Tallene er DI's egne beregninger, ikke uafhængigt verificerede. At de kommer samme uge, viser, at DI ser handel og regler som to sider af samme sag.",
+      "topics": [
+        "eu-handelspolitik",
+        "eu-regelbyrde",
+        "dansk-erhverv"
+      ],
+      "entities": [
+        "Dansk Industri",
+        "EU",
+        "Indien",
+        "Mercosur"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 52,
+        "novelty": 50,
+        "sourceQuality": 85,
+        "personalRelevance": 88,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Otte EU-handelsaftaler kan løfte dansk BNP med ca. 13 mia. kr. og eksporten med 24 mia. kr.",
+          "sourceUrls": [
+            "https://www.danskindustri.dk/arkiv/analyser/2026/12/eu-handelsaftaler-kan-lofte-dansk-okonomi-markant"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "9 ud af 10 virksomheder oplever administrative byrder som en udfordring i høj eller nogen grad",
+          "sourceUrls": [
+            "https://www.danskindustri.dk/arkiv/analyser/2026/12/ni-ud-af-ti-virksomheder-er-udfordrede-af-administrative-byrder"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "EU-handelsaftaler kan løfte dansk økonomi markant",
+          "publisher": "Dansk Industri",
+          "url": "https://www.danskindustri.dk/arkiv/analyser/2026/12/eu-handelsaftaler-kan-lofte-dansk-okonomi-markant",
+          "publishedAt": "2026-12-01T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Ni ud af ti virksomheder er udfordrede af administrative byrder",
+          "publisher": "Dansk Industri",
+          "url": "https://www.danskindustri.dk/arkiv/analyser/2026/12/ni-ud-af-ti-virksomheder-er-udfordrede-af-administrative-byrder",
+          "publishedAt": "2026-12-01T00:00:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-energidrift-politianmeldt-20261219",
+      "eventKey": "energidrift-politianmeldelse-regninger-2026-12",
+      "materialFacts": [
+        "Forsyningstilsynet politianmelder Energidrift for ikke at efterleve påbud om tilbagebetaling af 30.000 regninger",
+        "Energinet gav samme uge selskabet to måneders karantæne fra nye kunder"
+      ],
+      "section": "Erhverv",
+      "headline": "El-selskab meldt til politiet efter strid om 30.000 ulovlige regninger",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/penge/elselskab-meldt-til-politiet-efter-strid-om-30-000-ulovlige-regninger",
+      "subheadline": "Forsyningstilsynet anmelder elselskabet Energidrift, fordi det ikke har tilbagebetalt 30.000 kunder, der fik regninger med tilbagevirkende kraft efter et omstridt kundekøb.",
+      "body": [
+        "Elselskabet Energidrift og de 30.000 regninger, det har sendt til kunder med tilbagevirkende kraft, bliver nu et spørgsmål for politiet. Energidrift overtog i sommer kunder fra den konkursramte Velkommen-koncern og fakturerede bagud i tid. Det havde selskabet ikke ret til, og tilsynet krævede for to uger siden, at regningerne blev annulleret og tilbagebetalt inden for en uge.",
+        "Energidrift har ifølge tilsynet endnu ikke sendt dokumentation for, at sagerne er bragt i orden. Selskabet har klaget over påbuddet, men det udsætter ikke kravet. Samme uge gav Energinet selskabet to måneders karantæne fra nye kunder pga. gentagne betalingsforsinkelser."
+      ],
+      "whyItMatters": "Sagen viser, hvad der sker, når et elselskab vokser hurtigt ved at overtage kunder uden styr på faktureringen.",
+      "analysis": "At to myndigheder reagerer samme uge, tyder på et selskab under reelt pres. Sagen er fortsat uafklaret.",
+      "topics": [
+        "energisektor",
+        "forbrugerbeskyttelse",
+        "regulering"
+      ],
+      "entities": [
+        "Energidrift",
+        "Forsyningstilsynet",
+        "Energinet",
+        "Velkommen-koncernen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 42,
+        "novelty": 60,
+        "sourceQuality": 90,
+        "personalRelevance": 45,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Forsyningstilsynet politianmelder Energidrift for ikke at have efterlevet et påbud om at tilbagebetale 30.000 regninger",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/elselskab-meldt-til-politiet-efter-strid-om-30-000-ulovlige-regninger"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Energinet gav Energidrift to måneders karantæne fra nye kunder pga. gentagne betalingsforsinkelser",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/elselskab-meldt-til-politiet-efter-strid-om-30-000-ulovlige-regninger"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "El-selskab meldt til politiet efter strid om 30.000 ulovlige regninger",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/penge/elselskab-meldt-til-politiet-efter-strid-om-30-000-ulovlige-regninger",
+          "publishedAt": "2026-12-18T12:22:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/nf0gdxrb/20260724-133244-2-8640x5760ma_crop002.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Foto: Liselotte Sabroe/Ritzau Scanpix, via DR",
+        "alt": "Energidrifts kontorbygning i Værløse (arkivfoto).",
+        "sourceUrl": "https://www.dr.dk/nyheder/penge/elselskab-meldt-til-politiet-efter-strid-om-30-000-ulovlige-regninger"
+      }
+    },
+    {
+      "id": "story-poppelhuset-botilbud-20261219",
+      "eventKey": "poppelhuset-botilbud-omsorgssvigt-2026-12",
+      "materialFacts": [
+        "Tre mødre beskriver overset urinvejsinfektion, fjernede nødalarmer og mangelfuldt tilsyn ved sondemadning på botilbuddet Poppelhuset",
+        "Ledelsen erkender ansvar og lover forbedringer; en lokalpolitiker kalder tempoet utilstrækkeligt"
+      ],
+      "section": "Socialpolitik",
+      "headline": "Tre mødre til handicappede står frem om gruopvækkende problemer på botilbud",
+      "primarySourceUrl": "https://nyheder.tv2.dk/samfund/2026-12-17-tre-moedre-til-handicappede-staar-frem-om-gruopvaekkende-problemer-paa-botilbud",
+      "subheadline": "Overset urinvejsinfektion, fjernede nødalarmer og mangelfuldt tilsyn ved sondemadning: Tre mødre fortæller om botilbuddet Poppelhuset i Nordjylland.",
+      "body": [
+        "Tre mødre til beboere på botilbuddet Poppelhuset i Jammerbugt Kommune står frem med bekymringer om omsorgen. En beboer fik ifølge mødrene en urinvejsinfektion, personalet mistænkte, men ikke handlede på. Beboere med spasmer mangler fungerende alarmer, og en beboer, der skal overvåges under sondemadning for at undgå kvælning, får ikke tilstrækkeligt tilsyn.",
+        "Ledelsen peger på personalemangel, hvilket ifølge mødrene har givet færre terapitilbud og bidraget til selvskade og depression. Direktør Anja Nørby Sørensen erkender ledelsens ansvar. En lokalpolitiker kalder tempoet utilstrækkeligt."
+      ],
+      "whyItMatters": "Sagen handler om nogle af de mest sårbare borgere, kommunerne har ansvar for. Når det kræver, at pårørende står frem, er det et problem ved tilsynet.",
+      "analysis": "At ledelsen erkender ansvaret, adskiller sagen fra benægtelser. Vurderingen af utilstrækkeligt tempo peger på afstand mellem erkendelse og handling.",
+      "topics": [
+        "handicapomsorg",
+        "socialpolitik",
+        "kommune"
+      ],
+      "entities": [
+        "Poppelhuset",
+        "Jammerbugt Kommune",
+        "Anja Nørby Sørensen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 30,
+        "novelty": 60,
+        "sourceQuality": 85,
+        "personalRelevance": 20,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Tre mødre beskriver overset urinvejsinfektion, fjernede nødalarmer og mangelfuldt tilsyn ved sondemadning på Poppelhuset",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/samfund/2026-12-17-tre-moedre-til-handicappede-staar-frem-om-gruopvaekkende-problemer-paa-botilbud"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Direktør Anja Nørby Sørensen erkender ledelsens ansvar og lover forbedringer",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/samfund/2026-12-17-tre-moedre-til-handicappede-staar-frem-om-gruopvaekkende-problemer-paa-botilbud"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tre mødre til handicappede står frem om gruopvækkende problemer på botilbud",
+          "publisher": "TV 2",
+          "url": "https://nyheder.tv2.dk/samfund/2026-12-17-tre-moedre-til-handicappede-staar-frem-om-gruopvaekkende-problemer-paa-botilbud",
+          "publishedAt": "2026-12-17T21:48:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/4/8/0/480a7c5d-ff9a-4514-9ce6-2e8ba78954c3?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCwyNTIsNjQ2LDM2Mw&s=8dd769140dcb490ff5bbc6d00a8753d1",
+        "credit": "Kilde: TV 2",
+        "alt": "Tre mødre til handicappede står frem om gruopvækkende problemer på botilbud",
+        "sourceUrl": "https://nyheder.tv2.dk/samfund/2026-12-17-tre-moedre-til-handicappede-staar-frem-om-gruopvaekkende-problemer-paa-botilbud"
+      }
+    },
+    {
+      "id": "story-statsborgerskab-omproeve-20261219",
+      "eventKey": "statsborgerskab-fvu-omproeve-2026-12",
+      "materialFacts": [
+        "Ca. 120 ansøgere til dansk statsborgerskab skal til en ny sprogprøve, fordi prøvesættene har været for ens år til år",
+        "2.055 statsborgerskabssager blev tidligere forsinket af folketingsvalget"
+      ],
+      "section": "Politik",
+      "headline": "120 ansøgere skal til omprøve for at få statsborgerskab",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/120-ansoegere-skal-til-omproeve-faa-statsborgerskab",
+      "subheadline": "Fordi prøvesættene har været for ens år til år, skal omkring 120 ansøgere til dansk statsborgerskab bestå en ny sprogprøve, varsler undervisningsministeren.",
+      "body": [
+        "Omkring 120 ansøgere til dansk statsborgerskab skal til endnu en sprogprøve. Det oplyste undervisningsminister Magnus Heunicke (S) på et samråd i Folketingets Indfødsretsudvalg fredag. Baggrunden er Jyllands-Postens afdækning af, at FVU-dansk-prøverne har været så ens år for år, at svarene kunne læres udenad.",
+        "Heunicke oplyste, at et nyt prøvesæt udarbejdes til de ca. 120, hvis sager afventer et lovforslag. Forslaget blev udskudt af folketingsvalget, så 2.055 personer ventede længere – en forsinkelse en ekspert har vurderet kan stride mod menneskerettighedskonventionerne."
+      ],
+      "whyItMatters": "Sagen rammer en proces, hvor staten har ansvaret for prøvens kvalitet, og hvor fejl kan gøre det umuligt at vide, om en kundskab er indlært udenad. For de 120 betyder det ny ventetid.",
+      "analysis": "At ministeren retter op efter en presseafdækning snarere end intern kontrol, siger noget om, hvor sent fejlen blev set.",
+      "topics": [
+        "statsborgerskab",
+        "udlaendingepolitik",
+        "folketinget"
+      ],
+      "entities": [
+        "Magnus Heunicke",
+        "Folketinget",
+        "Indfødsretsudvalget"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 25,
+        "novelty": 60,
+        "sourceQuality": 80,
+        "personalRelevance": 15,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Ca. 120 ansøgere til dansk statsborgerskab skal gentage en FVU-dansk-prøve, fordi prøvesættene har været for ens år til år",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/120-ansoegere-skal-til-omproeve-faa-statsborgerskab"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "2.055 mennesker med udsigt til statsborgerskab blev tidligere forsinket af folketingsvalget",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/120-ansoegere-skal-til-omproeve-faa-statsborgerskab"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "120 ansøgere skal til omprøve for at få statsborgerskab",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/120-ansoegere-skal-til-omproeve-faa-statsborgerskab",
+          "publishedAt": "2026-12-18T12:18:11Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/c1zbhmob/20230704-175633-l.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR (arkivfoto)",
+        "alt": "Arkivfoto til sag om dansk statsborgerskab.",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/120-ansoegere-skal-til-omproeve-faa-statsborgerskab"
+      }
+    },
+    {
+      "id": "story-julefjerkrae-svindel-20261219",
+      "eventKey": "julefjerkrae-svindel-tilbagekaldelse-2026-12",
+      "materialFacts": [
+        "Dyssegaardens Gårdbutik trækker alt julefjerkræ tilbage efter svindel hos leverandøren",
+        "Fødevarestyrelsen har siden 2025 destrueret 15 ton produkter fra leverandøren"
+      ],
+      "section": "Fødevarer og forbruger",
+      "headline": "Stor gårdbutik tilbagekalder alt julefjerkræ efter svindel hos leverandøren",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/stor-gaardbutik-tilbagekalder-alt-julefjerkrae-efter-svindel-hos-leverandoeren",
+      "subheadline": "Dyssegaardens Gårdbutik trækker alt sit julefjerkræ tilbage, efter at leverandøren viste sig at have slagtet og forarbejdet fjerkræ ulovligt og usanitært.",
+      "body": [
+        "Dyssegaardens Gårdbutik i Jyllinge trækker alt sit julefjerkræ tilbage, efter at leverandøren Raunsmed Fjerkræ viste sig at drive et ulovligt slagteri i Nordjylland. Ænder og andet fjerkræ blev forarbejdet uden tilladelse, et sted der ifølge Fødevarestyrelsen slet ikke var egnet til håndtering af kød – der var mudder, halmballer og maskiner på stedet.",
+        "Fødevarestyrelsen destruerede 15 ton varer på stedet under kontrolbesøget. Butikkens ejer understreger, at intet andet kød er ramt. Sagen kommer, mens danskerne handler ind til jul."
+      ],
+      "whyItMatters": "Sagen viser, hvor sårbar fødevarekæden er over for én uredelig leverandør, selv når butikken er uden skyld. Den understreger værdien af, at kontrollen fanger det før julebordet.",
+      "analysis": "At en gårdbutik må trække alt julefjerkræ tilbage pga. en leverandør, den ikke havde indsigt i, viser en sårbarhed: ansvaret for kontrol ligger hos myndighederne.",
+      "topics": [
+        "foedevaresikkerhed",
+        "svindel",
+        "forbrugerbeskyttelse"
+      ],
+      "entities": [
+        "Dyssegaardens Gårdbutik",
+        "Raunsmed Fjerkræ",
+        "Fødevarestyrelsen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 35,
+        "novelty": 60,
+        "sourceQuality": 85,
+        "personalRelevance": 15,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Dyssegaardens Gårdbutik tilbagekalder alt julefjerkræ efter opdaget svindel hos leverandøren Raunsmed Fjerkræ",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/stor-gaardbutik-tilbagekalder-alt-julefjerkrae-efter-svindel-hos-leverandoeren"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Fødevarestyrelsen har siden 2025 destrueret 15 ton produkter fra leverandøren",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/stor-gaardbutik-tilbagekalder-alt-julefjerkrae-efter-svindel-hos-leverandoeren"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stor gårdbutik tilbagekalder alt julefjerkræ efter svindel hos leverandøren",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/stor-gaardbutik-tilbagekalder-alt-julefjerkrae-efter-svindel-hos-leverandoeren",
+          "publishedAt": "2026-12-18T17:24:25Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/py2eig0a/19981208-171239-1.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR (arkivfoto)",
+        "alt": "Arkivfoto af julefjerkræ.",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/stor-gaardbutik-tilbagekalder-alt-julefjerkrae-efter-svindel-hos-leverandoeren"
+      }
+    },
+    {
+      "id": "story-pogacar-2027-program-20261219",
+      "eventKey": "cykling-pogacar-2027-program-2026-12",
+      "materialFacts": [
+        "Pogačar bekræfter forårsprogram 2027 med UAE Tour, Strade Bianche, Flandern Rundt og Paris-Roubaix",
+        "Jagter sin sjette Tour de France-sejr og sit sidste manglende Monument, Paris-Roubaix"
+      ],
+      "section": "Sport",
+      "headline": "Paris-Roubaix and a historic sixth Tour de France - Tadej Pogacar confirms 2027 plans for cycling's biggest prizes",
+      "primarySourceUrl": "https://cyclinguptodate.com/cycling/paris-roubaix-and-a-historic-sixth-tour-de-france-tadej-pogacar-confirms-2027-plans-for-cyclings-biggest-prizes",
+      "subheadline": "UAE Team Emirates-XRG har bekræftet Pogačars forårsprogram for 2027, med jagten på hans sidste manglende Monument og en historisk sjette Tour-sejr som de to store mål.",
+      "body": [
+        "Tadej Pogačar og UAE Team Emirates-XRG har bekræftet forårsprogrammet for 2027: UAE Tour (15.-21. feb.), Strade Bianche (6. marts), Flandern Rundt (4. april) og Paris-Roubaix (11. april). Pogačar har vundet fire af cyklingens fem Monumenter – kun Paris-Roubaix mangler, hvor han blev nummer to i 2025 og 2026, slået af hhv. Van der Poel og Van Aert.",
+        "Pogačar har tidligere afvist, at Roubaix-jagten er en besættelse, og lagt vægt på forberedelsen. Touren 2027 starter 2. juli. Pogačar har vundet den fem gange (2020, 2021, 2024, 2025, 2026); en sjette ville gøre ham til den første nogensinde."
+      ],
+      "whyItMatters": "For en læser med cykling som foretrukne sport gør datoerne historien til mere end ambition: forsøget på Pogačars sidste Monument lægger sig oven i en historisk Tour-jagt",
+      "analysis": "At holdet ikke har offentliggjort efterårsprogrammet kan skyldes taktik for ikke at afsløre planer tidligt – eller at de er uafklarede.",
+      "topics": [
+        "cykling",
+        "sport"
+      ],
+      "entities": [
+        "Tadej Pogačar",
+        "UAE Team Emirates-XRG"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 40,
+        "decisionValue": 20,
+        "novelty": 65,
+        "sourceQuality": 65,
+        "personalRelevance": 90,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "UAE Team Emirates-XRG bekræftede i Benidorm Pogačars forårsprogram 2027 med UAE Tour, Strade Bianche, Flandern Rundt og Paris-Roubaix",
+          "sourceUrls": [
+            "https://cyclinguptodate.com/cycling/paris-roubaix-and-a-historic-sixth-tour-de-france-tadej-pogacar-confirms-2027-plans-for-cyclings-biggest-prizes"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Pogačar har vundet Tour de France fem gange (2020, 2021, 2024, 2025, 2026)",
+          "sourceUrls": [
+            "https://cyclinguptodate.com/cycling/paris-roubaix-and-a-historic-sixth-tour-de-france-tadej-pogacar-confirms-2027-plans-for-cyclings-biggest-prizes"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Paris-Roubaix and a historic sixth Tour de France - Tadej Pogacar confirms 2027 plans for cycling's biggest prizes",
+          "publisher": "cyclinguptodate.com",
+          "url": "https://cyclinguptodate.com/cycling/paris-roubaix-and-a-historic-sixth-tour-de-france-tadej-pogacar-confirms-2027-plans-for-cyclings-biggest-prizes",
+          "publishedAt": "2026-12-18T17:16:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fcyclinguptodatecom%2Fimages%2F2026-04%2Ftadejpogacar-2-69dcaf9543a1e.jpg",
+        "credit": "Foto: Proshots, via cyclinguptodate.com (arkivfoto)",
+        "alt": "Arkivfoto af Tadej Pogačar.",
+        "sourceUrl": "https://cyclinguptodate.com/cycling/paris-roubaix-and-a-historic-sixth-tour-de-france-tadej-pogacar-confirms-2027-plans-for-cyclings-biggest-prizes"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Millionbøde til Realkredit Danmark",
+      "headline": "Millionbøde til Realkredit Danmark",
+      "url": "https://www.dr.dk/nyheder/seneste/millionboede-til-realkredit-danmark",
+      "publisher": "DR",
+      "section": "Penge",
+      "publishedAt": "2026-12-18T11:37:24Z",
+      "summary": "Finanstilsynet bøder Realkredit Danmark 1,4 mio. kr. for forkert værdiansættelse af udlejede ejerboliger fra 2017 til 2024."
+    },
+    {
+      "text": "Carlsberg sælger sin canadiske forretning",
+      "headline": "Carlsberg sælger sin canadiske forretning",
+      "url": "https://www.dr.dk/nyheder/seneste/carlsberg-saelger-sin-canadiske-forretning",
+      "publisher": "DR",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-18T14:13:16Z",
+      "summary": "Carlsberg sælger sin canadiske forretning til Tilray Brands for ca. 483 mio. kr. og giver samtidig Tilray en 20-årig licens til at brygge og sælge Carlsberg, Tuborg og Somersby i Canada."
+    },
+    {
+      "text": "Lego lobbyer for ændringer i EU-udspil om beskyttelse af børn på nettet",
+      "headline": "Lego lobbyer for ændringer i EU-udspil om beskyttelse af børn på nettet",
+      "url": "https://www.altinget.dk/erhverv/artikel/lego-lobbyer-for-aendringer-i-eu-udspil-om-beskyttelse-af-boern-paa-nettet",
+      "publisher": "Altinget",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-17T03:55:00Z",
+      "summary": "Lego mener, EU-Kommissionens Kids Act har for grove regler over for sunde online-spilfællesskaber; børneorganisationer frygter, at lempelser svækker kampen mod grooming."
+    },
+    {
+      "text": "Tidligere Venstre-partisekretær stopper i Ulveman og Børsting",
+      "headline": "Tidligere Venstre-partisekretær stopper i Ulveman og Børsting",
+      "url": "https://www.altinget.dk/erhverv/artikel/tidligere-venstre-partisekretaer-stopper-i-ulveman-og-boersting",
+      "publisher": "Altinget",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-18T15:00:00Z",
+      "summary": "Christian Hüttemeier forlader PR-bureauet efter to år og takker nej til et partnerskabstilbud."
+    },
+    {
+      "text": "Bornholm udsat for hærværksbølge: Politi mistænker serieforbrydere",
+      "headline": "Bornholm udsat for hærværksbølge: Politi mistænker serieforbrydere",
+      "url": "https://www.dr.dk/nyheder/bornholm-udsat-haervaerksboelge-politi-mistaenker-serieforbrydere",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-18T11:14:13Z",
+      "summary": "Over en uges hærværk mod postkasser, busskure og vejboder har ramt det meste af Bornholm; politiet mistænker, at det er de samme gerningsmænd."
+    },
+    {
+      "text": "Fanget i 10 meters højde - fire måneder efter genåbner forlystelse",
+      "headline": "Fanget i 10 meters højde - fire måneder efter genåbner forlystelse",
+      "url": "https://www.dr.dk/nyheder/indland/fanget-i-10-meters-hoejde-fire-maaneder-efter-genaabner-forlystelse",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-18T16:21:00Z",
+      "summary": "Minifigure Speedway i Legoland genåbner, fire måneder efter at 20 gæster sad fast i ti meters højde; Legoland har udskiftet alle hjulkomponenter som sikkerhedsforanstaltning."
+    },
+    {
+      "text": "Haribo pålagt at stoppe salget af skumnisser i Sverige",
+      "headline": "Haribo pålagt at stoppe salget af skumnisser i Sverige",
+      "url": "https://www.dr.dk/nyheder/udland/haribo-paalagt-stoppe-salget-af-skumnisser-i-sverige",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-18T19:10:44Z",
+      "summary": "En svensk domstol forbyder Haribo at sælge skumslik under navnet 'Jul&Skum' i Sverige, mens en varemærkesag mod Cloetta verserer."
+    },
+    {
+      "text": "Fra januar koster det en 20'er ekstra at komme til lufthavnen",
+      "headline": "Fra januar koster det en 20'er ekstra at komme til lufthavnen",
+      "url": "https://www.dr.dk/nyheder/seneste/fra-januar-koster-det-en-20-er-ekstra-komme-til-lufthavnen",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-18T10:23:19Z",
+      "summary": "Fra 17. januar 2027 koster det 20 kr. ekstra at rejse til og fra Københavns Lufthavn med bus, metro eller tog – en følge af en politisk aftale fra 2025."
+    },
+    {
+      "text": "Randers må være i chok: Mokai er fortid",
+      "headline": "Randers må være i chok: Mokai er fortid",
+      "url": "https://www.dr.dk/nyheder/indland/randers-maa-vaere-i-chok-mokai-er-fortid",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-18T08:36:00Z",
+      "summary": "Royal Unibrew udfaser drikken Mokai efter en længere periode med faldende salg."
+    },
+    {
+      "text": "World Cup i cykelcross i Antwerpen 2026: Optakt og TV",
+      "headline": "World Cup i cykelcross i Antwerpen 2026: Optakt og TV",
+      "url": "https://www.tvsporten.dk/sport/cykling/world-cup-cykelcross-antwerpen-2026/",
+      "publisher": "TV 2 Sport",
+      "section": "Cykling",
+      "publishedAt": "2026-12-17T12:42:32Z",
+      "summary": "Van der Poel og Van Aert gør sæsondebut i cykelcross-verdenscuppen i Antwerpen lørdag; tre danskere – Bailey Groenendaal, Jonas Posselt Gamborg og Mille Nielsen – er med i eliterækkerne."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-cosmos-superpersuasion-20261219",
+      "mode": "read",
+      "kind": "essay",
+      "status": "new",
+      "title": "Superpersuasion As Normal Operation",
+      "creator": "Harry Law",
+      "provider": "Cosmos Institute",
+      "url": "https://blog.cosmos-institute.org/p/superpersuasion-as-normal-operation",
+      "availability": "Frit tilgængeligt, offentliggjort 18. december 2026",
+      "commitment": "12 min",
+      "description": "Essay der argumenterer for, at den reelle persuasionsrisiko ved avancerede AI-systemer ikke er direkte argumentation, men tillid opbygget gennem pålidelig performance, der gradvist omformer brugerens valgarkitektur.",
+      "rationale": "Skarpeste tilgængelige argument i denne uge for, hvordan AI-assistenter kan styre beslutninger gennem optjent tillid snarere end overtalelse – relevant optik for en rådgiver, der ser institutioner og virksomheder indføre AI, fremlagt som argument, ikke som facit.",
+      "topics": [
+        "ai",
+        "geopolitik"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Lawrence_Alma-Tadema_-_Sappho_and_Alcaeus.jpg",
+        "credit": "Lawrence Alma-Tadema, \"Sappho and Alcaeus\" (1881), Wikimedia Commons, public domain",
+        "alt": "Lawrence Alma-Tademas maleri \"Sappho and Alcaeus\" (1881), som essayet åbner med.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lawrence_Alma-Tadema_-_Sappho_and_Alcaeus.jpg"
+      }
+    },
+    {
+      "id": "rec-novo-waltham-ailab-20261219",
+      "mode": "read",
+      "kind": "pressemeddelelse",
+      "status": "new",
+      "title": "Novo Opens State-of-the-Art AI Lab",
+      "creator": "Novo Nordisk",
+      "provider": "Novo Nordisk",
+      "url": "https://www.novonordisk-us.com/media/press-releases/novo-opens-state-of-the-art-ai-lab.html",
+      "availability": "Frit tilgængelig pressemeddelelse",
+      "commitment": "8 min",
+      "description": "Novo Nordisk har åbnet et 250 mio. dollar, 200.000 kvadratfod autonomt AI- og robotlaboratorium i Waltham, Massachusetts, der kører forsøg døgnet rundt, og lanceret 'Novo Horizon', et globalt biotek-inkubatorprogram med Waltham som første lokation.",
+      "rationale": "Et flagskibsdansk selskabs konkrete, dollarforpligtede satsning på autonom AI-drevet laboratorievidenskab – et direkte sammenligningspunkt til ugens amerikanske og britiske AI-biotek-investeringer, og relevant for enhver samtale om, hvor dansk life science står i det kapløb.",
+      "topics": [
+        "biotek",
+        "ai",
+        "danmark"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-naza-documentary-20261219",
+      "mode": "watch",
+      "kind": "dokumentarfilm",
+      "status": "new",
+      "title": "NAZA",
+      "creator": "Yuval Abraham, Rachel Szor",
+      "provider": "The Guardian",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary",
+      "availability": "Frit tilgængelig verden over, ingen login, undertekster på 24 sprog",
+      "commitment": "80 min",
+      "description": "Dokumentar bygget på interviews med 24 israelske militær- og efterretningskilder om AI-dreven målsøgning i Gaza. Vandt en særlig jurypris i Venedig og publikumsprisen for bedste europæiske film i San Sebastián.",
+      "rationale": "Et direkte, kildebaseret indblik i, hvordan militær AI-målsøgning faktisk fungerer i praksis frem for i pressemeddelelser – en bevidst ubehagelig modvægt til ugens øvrige AI-nyheder, og en historie der ligger uden for det daglige erhvervsprofil.",
+      "topics": [
+        "ai",
+        "forsvar",
+        "geopolitik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-dwarkesh-kokotajlo-20261219",
+      "mode": "listen",
+      "kind": "podcast",
+      "status": "new",
+      "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "creator": "Dwarkesh Patel (vært); Daniel Kokotajlo, Ege Erdil (gæster)",
+      "provider": "Dwarkesh Podcast",
+      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+      "availability": "Frit tilgængelig lyd/video og transskription",
+      "commitment": "90 min",
+      "description": "Lang, modsatrettet debat mellem AI-2027-scenarieforfatter Daniel Kokotajlo og Epoch AI's Ege Erdil om, hvor sandsynlig og hvornår superintelligens er, og hvilken politisk respons der er berettiget nu.",
+      "rationale": "Den skarpeste ikke-kommercielle debat om AI-tidslinjer og politisk respons, der er tilgængelig lige nu – nyttig til at kalibrere, hvor meget af den aktuelle AI-sikkerhedsalarm der er evidensbaseret snarere end fortælling.",
+      "topics": [
+        "ai",
+        "geopolitik"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "importance": 51,
+    "decisionValue": 37,
+    "novelty": 60,
+    "sourceQuality": 84,
+    "personalRelevance": 47,
+    "contrast": 40
+  }
+}
