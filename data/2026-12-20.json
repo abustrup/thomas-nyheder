@@ -1,0 +1,790 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-20-01",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:49:35Z",
+  "readingMinutes": 11,
+  "title": "Thomas' Nyheder",
+  "dek": "Vækst drevet af én medicinpille, en bilindustri i opbrud, og et korn-lager med rotter — søndagens otte historier og dagens sport.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-dk-vaekst-pharma-20261220",
+      "eventKey": "dk-vaekstskoen-pharma-2026",
+      "materialFacts": [
+        "Regeringen opjusterer 2026-væksten til 4,2 pct. (fra 3,7 pct.) og nedjusterer 2027 til 2,1 pct., 2028 til 1,7 pct.",
+        "Uden Novo Nordisks nye vægttabspille er den underliggende vækst kun 2,4 pct. (2026), 1,7 pct. (2027), 1,5 pct. (2028)"
+      ],
+      "section": "erhverv",
+      "headline": "Dansk økonomi buldrer frem: Men væksten bliver halveret næste år",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/penge/dansk-oekonomi-buldrer-frem-men-vaeksten-bliver-halveret-naeste-aar",
+      "subheadline": "Regeringens økonomiske redegørelse viser en vækst på 4,2 pct. i år – men trækkes Novo Nordisks nye vægttabspille fra, er fremgangen under det halve",
+      "body": [
+        "Regeringen opjusterer i sin nye Økonomiske Redegørelse væksten for 2026 til 4,2 pct., mod en forventning på 3,7 pct. tidligere på året. Men fremgangen slår ikke igennem i prognosen for 2027, hvor væksten ventes at falde til 2,1 pct., og yderligere til 1,7 pct. i 2028.",
+        "Fungerende skatte- og vækstminister Lars Aagaard (M) peger selv på årsagen: redegørelsen fastslår, at »den høje vækst i år skal især ses i sammenhæng med Novo Nordisks lancering af en ny vægttabspille i starten af 2026«. Renses tallene for lægemiddelindustriens bidrag, er den underliggende vækst kun 2,4 pct. i år og falder til 1,5 pct. i 2028."
+      ],
+      "whyItMatters": "Danmarks Statistik har vist, at virksomheder med over 250 ansatte nu står for over halvdelen af dansk vareeksport. Tallene her sætter for første gang et konkret omfang på, hvor stor en del af BNP-fremgangen der stammer fra én medicinsk produktserie hos én virksomhed.",
+      "analysis": "Regeringen kalder selv økonomien »stærk og robust« sammenlignet med andre europæiske lande, men erkender, at »de kommende år vil kræve hårdere budgetprioriteringer, end vi er vant til«. Spørgsmålet er, om den offentlige økonomi er bygget til en periode uden den positive overraskelse.",
+      "topics": [
+        "makro",
+        "pharma-koncentration",
+        "bnp"
+      ],
+      "entities": [
+        "Novo Nordisk",
+        "Lars Aagaard",
+        "Skatte- og Vækstministeriet"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 78,
+        "decisionValue": 72,
+        "novelty": 65,
+        "sourceQuality": 85,
+        "personalRelevance": 90,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Regeringen opjusterer 2026-væksten til 4,2 pct. (fra 3,7 pct.) og nedjusterer 2027 til 2,1 pct.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/dansk-oekonomi-buldrer-frem-men-vaeksten-bliver-halveret-naeste-aar"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Uden Novo Nordisks nye vægttabspille er den underliggende vækst kun 2,4 pct. (2026), 1,7 pct. (2027), 1,5 pct. (2028)",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/dansk-oekonomi-buldrer-frem-men-vaeksten-bliver-halveret-naeste-aar"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Virksomheder med 250+ ansatte stod for 496 mia. kr. i vareeksport i 2025, lige over halvdelen af al dansk vareeksport",
+          "sourceUrls": [
+            "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=58439"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dansk økonomi buldrer frem: Men væksten bliver halveret næste år",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/penge/dansk-oekonomi-buldrer-frem-men-vaeksten-bliver-halveret-naeste-aar",
+          "publishedAt": "2026-12-15T11:06:10Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Store virksomheder dominerer dansk eksport",
+          "publisher": "Danmarks Statistik",
+          "url": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=58439",
+          "publishedAt": "2026-11-09T09:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/j5gb2l20/15093938_snx_indland_oekonomiskredegoerelse-11592602.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Fungerende skatte- og vækstminister Lars Aagaard fremlægger regeringens Økonomiske Redegørelse på en pressebriefing.",
+        "sourceUrl": "https://www.dr.dk/nyheder/penge/dansk-oekonomi-buldrer-frem-men-vaeksten-bliver-halveret-naeste-aar"
+      }
+    },
+    {
+      "id": "story-trade-section301-20261220",
+      "eventKey": "us-section301-toldforslag-2026",
+      "materialFacts": [
+        "USTR's forslag (25. november) rammer 40 lande inkl. alle 27 EU-lande, men fastholder det aftalte loft på 15 pct. på EU-oprindelige varer",
+        "Retsgrundlaget skifter fra Trade Act §122 (tidsbegrænset) til §301 (åbent, uden tidsbegrænsning)"
+      ],
+      "section": "handelspolitik",
+      "headline": "Trump varsler nye toldsatser: Hvad betyder det for danske virksomheder?",
+      "primarySourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/november/trump-varsler-nye-toldsatser-hvad-betyder-det-for-danske-virksomheder",
+      "subheadline": "USTR's nye toldforslag rammer 40 lande, men fastholder det aftalte loft på 15 pct. for EU-varer – og skifter samtidig retsgrundlag til en model uden tidsbegrænsning",
+      "body": [
+        "USTR offentliggjorde 25. november et forslag til nye toldsatser mod 40 lande, heriblandt alle 27 EU-lande, begrundet i landerapporter om industriel overkapacitet og barrierer for amerikanske virksomheder.",
+        "For danske eksportvirksomheder er nyheden, at toldloftet på 15 pct. for EU-varer fastholdes – mod 40 pct. for Kina og 25 pct. for Indien. Storbritannien ser ud til at blive undtaget helt."
+      ],
+      "whyItMatters": "Det, der adskiller forslaget, er retsgrundlaget: den foregående runde var hjemlet i §122, tidsbegrænset og med krav om kongresgodkendelse. Det nye forslag bygger på §301 – uden tidsbegrænsning, hvilket giver præsidenten langt større frihed.",
+      "analysis": "Høringsfristen er 5. januar 2027, afgørelse senest 11. marts. Det giver en vis planlægningshorisont – loftet ligger fast – men §301 betyder, at usikkerheden ikke har en indbygget udløbsdato.",
+      "topics": [
+        "handelspolitik",
+        "eu-us",
+        "told"
+      ],
+      "entities": [
+        "USTR",
+        "Jamieson Greer",
+        "EU"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 72,
+        "decisionValue": 80,
+        "novelty": 45,
+        "sourceQuality": 72,
+        "personalRelevance": 92,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "USTR's forslag (25. november) rammer 40 lande inkl. alle 27 EU-lande, men fastholder det aftalte loft på 15 pct. på EU-oprindelige varer",
+          "sourceUrls": [
+            "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/november/trump-varsler-nye-toldsatser-hvad-betyder-det-for-danske-virksomheder"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Retsgrundlaget skifter fra Trade Act §122 til §301, hvilket giver præsidenten langt større frihed uden tidsbegrænsning eller krav om kongresgodkendelse",
+          "sourceUrls": [
+            "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/november/trump-varsler-nye-toldsatser-hvad-betyder-det-for-danske-virksomheder"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Trump varsler nye toldsatser: Hvad betyder det for danske virksomheder?",
+          "publisher": "Dansk Erhverv",
+          "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/november/trump-varsler-nye-toldsatser-hvad-betyder-det-for-danske-virksomheder",
+          "publishedAt": "2026-11-26T11:00:33Z",
+          "kind": "analysis"
+        }
+      ],
+      "image": {
+        "url": "https://danskerhverv.imgix.net/siteassets/trump-told-TTFNZ1U2eXBTdHFnczFuMTJFNGVFMk1sd2RFPQ.jpg",
+        "credit": "Kilde: Dansk Erhverv",
+        "alt": "Trump varsler nye toldsatser: Hvad betyder det for danske virksomheder?",
+        "sourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/november/trump-varsler-nye-toldsatser-hvad-betyder-det-for-danske-virksomheder"
+      }
+    },
+    {
+      "id": "story-eu-bilindustri-krise-20261220",
+      "eventKey": "eu-bilindustri-krise-2026",
+      "materialFacts": [
+        "Ford lukker Köln-fabrik midt 2028, over 3.500 job berørt",
+        "VW skærer yderligere ca. 50.000 stillinger oveni de 50.000, der allerede var planlagt nedlagt"
+      ],
+      "section": "eu-konkurrenceevne",
+      "headline": "Fyringer og lukninger rammer europæisk bilindustri: Er det game over for europæiske biler?",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/penge/fyringer-og-lukninger-rammer-europaeisk-bilindustri-er-det-game-over-europaeiske-biler",
+      "subheadline": "Ford lukker sin fabrik i Köln i 2028, VW skærer yderligere 50.000 stillinger – presset kommer fra kinesisk konkurrence og amerikansk told på samme tid",
+      "body": [
+        "Fords fabrik i Köln – i drift i over hundrede år – lukker midt i 2028, og over 3.500 medarbejdere mister jobbet. Hos Volkswagen er yderligere ca. 50.000 stillinger varslet nedlagt, oven i de 50.000, der allerede var planlagt afviklet.",
+        "Mercedes-Benz' medarbejdere har accepteret 2,5 ekstra ugentlige timer uden kompensation, og Volvo Cars har indkaldt til krisemøder efter betydelige tab. »Tæppet er trukket væk under dem i Kina og til dels i USA,« siger bilanalytiker Torben Arent, FDM, til DR."
+      ],
+      "whyItMatters": "Bilindustrien beskæftiger ca. 13 mio. mennesker i Europa og står for ca. 7 pct. af EU's BNP. Kinesiske producenter udvider samtidig i Europa med nye fabrikker i Spanien, Slovakiet og Ungarn.",
+      "analysis": "Arent erklærer ikke branchen færdig – blot mindre i skala. Tænketanken Europas Ditte Brasso Sørensen advarer dog om, at industriel knowhow forsvinder, når afskedigede søger mod servicefag.",
+      "topics": [
+        "eu-konkurrenceevne",
+        "industri",
+        "handelspolitik"
+      ],
+      "entities": [
+        "Ford",
+        "Volkswagen",
+        "Mercedes-Benz",
+        "Volvo Cars"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 68,
+        "novelty": 48,
+        "sourceQuality": 80,
+        "personalRelevance": 78,
+        "contrast": 58
+      },
+      "claims": [
+        {
+          "text": "Ford lukker sin Köln-fabrik midt 2028, over 3.500 job berørt",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/fyringer-og-lukninger-rammer-europaeisk-bilindustri-er-det-game-over-europaeiske-biler"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "VW skærer yderligere ca. 50.000 stillinger oveni de 50.000 der allerede var planlagt",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/fyringer-og-lukninger-rammer-europaeisk-bilindustri-er-det-game-over-europaeiske-biler"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Sektoren beskæftiger ca. 13 mio. mennesker i Europa, svarende til ca. 7 pct. af EU's BNP",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/fyringer-og-lukninger-rammer-europaeisk-bilindustri-er-det-game-over-europaeiske-biler"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fyringer og lukninger rammer europæisk bilindustri: Er det game over for europæiske biler?",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/penge/fyringer-og-lukninger-rammer-europaeisk-bilindustri-er-det-game-over-europaeiske-biler",
+          "publishedAt": "2026-12-12T20:45:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/bbyneejo/20261201-111810-1_crop001.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Foto: Roberto Pfeil/AFP/Ritzau Scanpix",
+        "alt": "En bil bliver malet på Fords fabrik i Köln. Fabrikken forventes at lukke i midten af 2028.",
+        "sourceUrl": "https://www.dr.dk/nyheder/penge/fyringer-og-lukninger-rammer-europaeisk-bilindustri-er-det-game-over-europaeiske-biler"
+      }
+    },
+    {
+      "id": "story-di-leder-to-tempi-20261220",
+      "eventKey": "di-2027-udsyn-to-tempi",
+      "materialFacts": [
+        "DI: de 20 største danske koncerner stod for mere end hele stigningen i erhvervsinvesteringer 2022-2025",
+        "95 pct. af privat beskæftigelse ligger i den brede del af erhvervslivet, hvor produktivitet og vækst ifølge DI er svag"
+      ],
+      "section": "erhverv",
+      "headline": "Dansk erhvervsliv går ind i 2027 i to tempi",
+      "primarySourceUrl": "https://www.danskindustri.dk/di-business/arkiv/ledere/2026/12/dansk-erhvervsliv-gar-ind-i-2027-i-to-tempi",
+      "subheadline": "DI's egen analyse: De 20 største danske koncerner har stået for mere end hele stigningen i erhvervsinvesteringer siden 2022 – resten af erhvervslivet investerede samlet mindre",
+      "body": [
+        "I sin nytårsleder peger DI's direktør, Lars Sandahl Sørensen, på en skævhed: De 20 største danske koncerner har alene stået for mere end hele stigningen i erhvervsinvesteringer 2022-2025 – resten af erhvervslivet investerede samlet mindre.",
+        "95 pct. af den private beskæftigelse ligger i denne brede del, hvor produktivitet og vækst ifølge DI er svag. Sørensen opfordrer til bedre investerings- og vækstvilkår for at sikre levestandarden og finansiere fremtidens velfærd."
+      ],
+      "whyItMatters": "Pointen er fremsat i en leder, der samtidig er DI's prioritetsliste for 2027: skattelettelser, færre byrder, bedre adgang til arbejdskraft og forberedelse til overenskomstforhandlingerne 2028.",
+      "analysis": "Tallet er skarpt, men det kommer fra DI selv og tjener organisationens egen dagsorden – ikke en uafhængig opgørelse. Retningen er genkendelig: Danmarks Statistik har vist, at store virksomheder nu dominerer dansk vareeksport.",
+      "topics": [
+        "erhverv",
+        "di",
+        "investeringer"
+      ],
+      "entities": [
+        "Lars Sandahl Sørensen",
+        "Dansk Industri"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 68,
+        "novelty": 55,
+        "sourceQuality": 70,
+        "personalRelevance": 88,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "De 20 største danske koncerner stod for mere end hele stigningen i erhvervsinvesteringer 2022-2025",
+          "sourceUrls": [
+            "https://www.danskindustri.dk/di-business/arkiv/ledere/2026/12/dansk-erhvervsliv-gar-ind-i-2027-i-to-tempi"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "95 pct. af den private beskæftigelse ligger i den brede del af erhvervslivet, hvor produktivitet og vækst er svag",
+          "sourceUrls": [
+            "https://www.danskindustri.dk/di-business/arkiv/ledere/2026/12/dansk-erhvervsliv-gar-ind-i-2027-i-to-tempi"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dansk erhvervsliv går ind i 2027 i to tempi",
+          "publisher": "Dansk Industri",
+          "url": "https://www.danskindustri.dk/di-business/arkiv/ledere/2026/12/dansk-erhvervsliv-gar-ind-i-2027-i-to-tempi",
+          "publishedAt": "2026-12-18T08:00:00Z",
+          "kind": "analysis"
+        }
+      ],
+      "image": {
+        "url": "https://www.danskindustri.dk/globalassets/om-di/personfoto-af-talspersoner/169-talspersoner-og-direktorer/lars-sandahl-sorensen/lars-sandahl-sorensen_ulrik-jantzen_041_1600x900.png",
+        "credit": "Foto: Ulrik Jantzen/Dansk Industri",
+        "alt": "Lars Sandahl Sørensen, administrerende direktør i Dansk Industri.",
+        "sourceUrl": "https://www.danskindustri.dk/di-business/arkiv/ledere/2026/12/dansk-erhvervsliv-gar-ind-i-2027-i-to-tempi"
+      }
+    },
+    {
+      "id": "story-danskerhverv-horesta-20261220",
+      "eventKey": "danskerhverv-horesta-fusion-2027",
+      "materialFacts": [
+        "Horesta fusioneres ind i Dansk Erhverv fra 1. januar 2027, 30 medarbejdere overføres",
+        "Tre navngivne Horesta-ledere får nye poster i Dansk Erhverv"
+      ],
+      "section": "erhverv",
+      "headline": "Dansk Erhverv sætter et nyt hold for turismen i Danmark",
+      "primarySourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/dansk-erhverv-satter-et-nyt-hold-for-turismen-i-danmark",
+      "subheadline": "Horesta fusioneres ind i Dansk Erhverv fra nytår, og tre af brancheforeningens tidligere direktører får nye poster i den samlede organisation",
+      "body": [
+        "Fra 1. januar 2027 fusioneres Horesta ind i Dansk Erhverv, og ca. 30 medarbejdere overføres. Jeppe Møller-Herskind, hidtil adm. direktør i Horesta, bliver kommerciel direktør i Dansk Erhverv.",
+        "Lars Ramme Nielsen rykker til vicedirektør for turisme, kultur og oplevelser, mens Karina Lindewald, hidtil juridisk direktør i Horesta, bliver underdirektør for ansættelsesret. »Nu samles en række virksomheder fra hoteller til attraktioner og rejser ét sted,« siger Dansk Erhvervs direktør, Brian Mikkelsen."
+      ],
+      "whyItMatters": "Fusionen er en konkret konsolidering: en hel brancheforening opløses ind i en større interesseorganisation, og tre navngivne ledere flytter med op eller sidelæns.",
+      "analysis": "Fusionen føjer sig til et mønster, hvor Dansk Erhverv optager brancheforeninger snarere end at konkurrere med dem. For Horestas medlemmer betyder det bredere rækkevidde, men mindre selvstændig profil.",
+      "topics": [
+        "erhverv",
+        "organisationer",
+        "navnestof"
+      ],
+      "entities": [
+        "Dansk Erhverv",
+        "Horesta",
+        "Jeppe Møller-Herskind",
+        "Lars Ramme Nielsen",
+        "Karina Lindewald",
+        "Brian Mikkelsen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 48,
+        "decisionValue": 58,
+        "novelty": 65,
+        "sourceQuality": 75,
+        "personalRelevance": 80,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Horesta fusioneres ind i Dansk Erhverv fra 1. januar 2027, 30 medarbejdere overføres",
+          "sourceUrls": [
+            "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/dansk-erhverv-satter-et-nyt-hold-for-turismen-i-danmark"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dansk Erhverv sætter et nyt hold for turismen i Danmark",
+          "publisher": "Dansk Erhverv",
+          "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/dansk-erhverv-satter-et-nyt-hold-for-turismen-i-danmark",
+          "publishedAt": "2026-12-10T13:44:30Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://danskerhverv.imgix.net/contentassets/5818d37611ad4a3da4065dbad18bb1da/lars-ramme-fusion-900-TU0zQUt2RVBNUTBKNXJRWWcrcU9zSTMzODhZPQ.jpg",
+        "credit": "Kilde: Dansk Erhverv",
+        "alt": "Lars Ramme Nielsen, der bliver vicedirektør i Dansk Erhverv med ansvar for turisme, kultur og oplevelser.",
+        "sourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/dansk-erhverv-satter-et-nyt-hold-for-turismen-i-danmark"
+      }
+    },
+    {
+      "id": "story-havvind-nordsoeen-20261220",
+      "eventKey": "dk-havvind-nordsoeen-syd-2026",
+      "materialFacts": [
+        "Udbuddet for Nordsøen Syd udvides til 1 GW, støtteloft hævet til 26,2 mia. kr., tidsplan rykket et år frem"
+      ],
+      "section": "energi",
+      "headline": "Ny aftale om havvindsudbud i Nordsøen",
+      "primarySourceUrl": "https://www.kefm.dk/aktuelt/nyheder/ny-aftale-om-havvindsudbud-i-nordsoeen",
+      "subheadline": "Udbuddet for Nordsøen Syd udvides til 1 GW, støtteloftet hæves til 26,2 mia. kr., og tidsplanen rykkes et år frem",
+      "body": [
+        "Regeringen har indgået en bred aftale med V, K, Enhedslisten, Danmarksdemokraterne og Alternativet om at udvide havvindmølleparken Nordsøen Syd til 1 GW – svarende til elforbruget i ca. 1 mio. danske husstande.",
+        "Støtteloftet hæves til 26,2 mia. kr., og etableringen fremrykkes et år. Støtten løber over 20 år, men de faktiske omkostninger afhænger af budprisen og elprisen. »Grøn strøm i Europa er fremtiden,« siger klima-, energi- og forsyningsminister Samira Nawa."
+      ],
+      "whyItMatters": "Et forhøjet støtteloft signalerer typisk mindre markedsinteresse til den oprindelige pris – relevant for alle, der følger finansieringen, ikke kun den politiske opbakning.",
+      "analysis": "Den brede opbakning – fra Enhedslisten til K – viser, at havvind fortsat er et af de få energipolitiske områder med bred konsensus, selv når prisen for at tiltrække bydere stiger.",
+      "topics": [
+        "energi",
+        "havvind",
+        "finansiering"
+      ],
+      "entities": [
+        "Klima- Energi- og Forsyningsministeriet",
+        "Samira Nawa",
+        "Nordsøen Syd"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 56,
+        "decisionValue": 58,
+        "novelty": 48,
+        "sourceQuality": 85,
+        "personalRelevance": 65,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Udbuddet for Nordsøen Syd udvides til 1 GW, støtteloft hævet til 26,2 mia. kr., tidsplan fremrykket",
+          "sourceUrls": [
+            "https://www.kefm.dk/aktuelt/nyheder/ny-aftale-om-havvindsudbud-i-nordsoeen"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ny aftale om havvindsudbud i Nordsøen",
+          "publisher": "Klima-, Energi- og Forsyningsministeriet",
+          "url": "https://www.kefm.dk/aktuelt/nyheder/ny-aftale-om-havvindsudbud-i-nordsoeen",
+          "publishedAt": "2026-12-08T09:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://cdn2.gopublic.dk/kefm/Media/639323214299946998/havvind_24-3.jpg?width=1024&height=512&format=jpg&mode=crop&quality=85",
+        "credit": "Kilde: Klima-, Energi- og Forsyningsministeriet",
+        "alt": "Arkivfoto af havvindmøller til havs — illustration af den type anlæg, Nordsøen Syd-udbuddet omfatter.",
+        "sourceUrl": "https://www.kefm.dk/aktuelt/nyheder/ny-aftale-om-havvindsudbud-i-nordsoeen"
+      }
+    },
+    {
+      "id": "story-anthropic-conjectures-20261220",
+      "eventKey": "anthropic-claude-conjectures-lancering-2026",
+      "materialFacts": [
+        "Anthropics Claude-agenter genererede flere hundrede videnskabelige konjekturer fra offentlige genomdata",
+        "Op til 100 mio. dollar i legater udloves; fire konjekturer har allerede foreløbig eksperimentel støtte"
+      ],
+      "section": "ai",
+      "headline": "Introducing Claude Conjectures",
+      "primarySourceUrl": "https://www.anthropic.com/conjectures",
+      "subheadline": "Anthropics AI-agenter har gennemgået offentlige genomdata og genereret flere hundrede videnskabelige hypoteser – bevidst holdt adskilt fra bekræftet forskning",
+      "body": [
+        "Anthropics molekylærbiologiske team har ladet Claude-agenter gennemsøge offentlige genomdata for »konjekturer« – udsagn med stærk evidens, men endnu ikke bekræftet. Virksomheden deler nu adskillige hundrede i et åbent katalog og udlover op til 100 mio. dollar i legater.",
+        "Konjekturerne spænder fra en genetisk kode aflæst i andre enheder end den kendte tredobbelte, over ukendte hjernegener, til en sammenhæng mellem RNA-splejsning og autoimmun sygdom. Forskere fra Johns Hopkins og Stanford evaluerer allerede fundene."
+      ],
+      "whyItMatters": "Anthropic fastholder skellet mellem konjektur og bekræftet opdagelse: fire konjekturer har fået foreløbig støtte, men de fleste er stadig uprøvede hypoteser.",
+      "analysis": "Hvis metoden holder, er det et konkret svar på, om sprogmodeller kan generere finansierbare hypoteser snarere end blot opsummere litteratur. Legatprogrammet gør det til en test, andre end Anthropic kan vurdere.",
+      "topics": [
+        "ai",
+        "bioteknologi",
+        "forskning"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 45,
+        "novelty": 80,
+        "sourceQuality": 85,
+        "personalRelevance": 55,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Anthropics Claude-agenter identificerede flere hundrede videnskabelige konjekturer ved at analysere offentlige genomdata",
+          "sourceUrls": [
+            "https://www.anthropic.com/conjectures"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Op til 100 mio. dollar i legater udloves, forskere fra bl.a. Johns Hopkins og Stanford er begyndt at evaluere konjekturerne",
+          "sourceUrls": [
+            "https://www.anthropic.com/conjectures"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Introducing Claude Conjectures",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures",
+          "publishedAt": "2026-12-17T12:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+        "credit": "Kilde: Anthropic",
+        "alt": "Anthropics officielle grafik til lanceringen af Claude Conjectures.",
+        "sourceUrl": "https://www.anthropic.com/conjectures"
+      }
+    },
+    {
+      "id": "story-kornlager-rotter-20261220",
+      "eventKey": "kornlager-rotter-skandale-2026",
+      "materialFacts": [
+        "Intern redegørelse: Fødevarestyrelsens ansatte oplevede, at 'direktionen ønskede ikke, vi fandt flere fejl' i sag om 50.000 ton kontamineret korn",
+        "Erhvervsminister Martin Lidegaard kalder det en af Danmarks værste fødevareskandaler, flere partier ønsker uafhængig undersøgelse"
+      ],
+      "section": "danmark",
+      "headline": "'Direktionen ønskede ikke, vi fandt flere fejl': Minister savner svar efter redegørelse om kornlager med rotter",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/politik/direktionen-oenskede-ikke-vi-skulle-finde-fejl-minister-savner-svar-efter-redegoerelse-om-kornlager",
+      "subheadline": "Interne medarbejdere i Fødevarestyrelsen oplevede pres for at gå let på en leverandør i sagen om 50.000 ton rotte- og skimmelforurenet korn",
+      "body": [
+        "Sagen om 50.000 ton korn, beslaglagt sidste år på Sydsjælland som forurenet med rottelort og skimmelsvamp, rejser fortsat spørgsmål. En intern redegørelse viser, at ansatte oplevede for tæt koordinering med leverandørens ledelse – og at »direktionen ønskede ikke, vi fandt flere fejl«.",
+        "Erhvervsminister Martin Lidegaard (RV) indkaldte torsdag Folketingets partier og kaldte sagen »en af de største og værste fødevareskandaler, vi har haft i Danmark«. Flere partier ønsker en uafhængig undersøgelse."
+      ],
+      "whyItMatters": "Sagen rammer en kerneforudsætning for fødevaretilsyn: et tilsyn, der opleves som for tæt koordineret med virksomheden, det fører tilsyn med, mister sin funktion.",
+      "analysis": "Fødevarestyrelsen afviser enhver sammenhæng mellem et hastigt møde med den tidligere fødevareminister og beslutningen om at lade melprodukter blive på hylderne – netop den sammenhæng, en uafhængig undersøgelse kunne afklare.",
+      "topics": [
+        "danmark",
+        "fødevaresikkerhed",
+        "politik"
+      ],
+      "entities": [
+        "Martin Lidegaard",
+        "Fødevarestyrelsen",
+        "Danish Agro"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 50,
+        "novelty": 55,
+        "sourceQuality": 80,
+        "personalRelevance": 30,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Fødevarestyrelsens ansatte oplevede, at 'direktionen ønskede ikke, vi fandt flere fejl' i sagen om 50.000 ton rotte-/skimmelforurenet korn",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/politik/direktionen-oenskede-ikke-vi-skulle-finde-fejl-minister-savner-svar-efter-redegoerelse-om-kornlager"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Erhvervsminister Martin Lidegaard kalder det 'en af de største og værste fødevareskandaler, vi har haft i Danmark'",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/politik/direktionen-oenskede-ikke-vi-skulle-finde-fejl-minister-savner-svar-efter-redegoerelse-om-kornlager"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "'Direktionen ønskede ikke, vi fandt flere fejl': Minister savner svar efter redegørelse om kornlager med rotter",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/politik/direktionen-oenskede-ikke-vi-skulle-finde-fejl-minister-savner-svar-efter-redegoerelse-om-kornlager",
+          "publishedAt": "2026-12-18T17:01:52Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/ewbgvfjp/20261119-123538-2.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Foto: Jens Dresling/Ritzau Scanpix",
+        "alt": "Erhvervsminister Martin Lidegaard havde indkaldt Folketingets partier til møde om Fødevarestyrelsens håndtering af det rottefyldte kornlager.",
+        "sourceUrl": "https://www.dr.dk/nyheder/politik/direktionen-oenskede-ikke-vi-skulle-finde-fejl-minister-savner-svar-efter-redegoerelse-om-kornlager"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Store virksomheder dominerer dansk eksport",
+      "headline": "Store virksomheder dominerer dansk eksport",
+      "url": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=58439",
+      "publisher": "Danmarks Statistik",
+      "section": "erhverv",
+      "publishedAt": "2026-11-09T09:00:00Z",
+      "summary": "Virksomheder med 250+ ansatte stod i 2025 for 496 mia. kr. i vareeksport — lige over halvdelen af al dansk vareeksport, mod kun 35 pct. af importen."
+    },
+    {
+      "text": "Anne Engdal Stig Christensen stopper på TV 2",
+      "headline": "Anne Engdal Stig Christensen stopper på TV 2",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-04-anne-engdal-stig-christensen-stopper-paa-tv-2",
+      "publisher": "TV 2",
+      "section": "erhverv",
+      "publishedAt": "2026-12-04T11:07:00Z",
+      "summary": "CEO'en stopper efter syv år i kølvandet på 'Alle elsker Rasmus'-sagen. Finansdirektør Jakob Fink er konstitueret, mens bestyrelsen søger en permanent efterfølger."
+    },
+    {
+      "text": "Partier vil smide techgigant ud efter AI-forsøg med danske sundhedsdata",
+      "headline": "Partier vil smide techgigant ud efter AI-forsøg med danske sundhedsdata",
+      "url": "https://ing.dk/artikel/partier-vil-smide-techgigant-ud-efter-ai-forsoeg-med-danske-sundhedsdata",
+      "publisher": "Ingeniøren",
+      "section": "ai",
+      "publishedAt": "2026-12-17T04:00:00Z",
+      "summary": "24.663 patienters følsomme data, heriblandt psykisk syge børn og kræftpatienter, blev delt med Microsoft i et AI-forsøg i to regioner. Enhedslisten og Alternativet vil konfrontere leverandøren Epic."
+    },
+    {
+      "text": "Danish software giant rolls out 'digitally sovereign AI' to 47,000 customers",
+      "headline": "Danish software giant rolls out 'digitally sovereign AI' to 47,000 customers",
+      "url": "https://ing.dk/artikel/danish-software-giant-rolls-out-digitally-sovereign-ai-47000-customers",
+      "publisher": "Ingeniøren",
+      "section": "ai",
+      "publishedAt": "2026-12-17T07:39:00Z",
+      "summary": "Den danske IT-leverandør EG ruller sin 'EG Intelligence'-assistent ud til 47.000 kunder i 14 sektorer i Norden, bygget så kunderne selv kan skifte den underliggende sprogmodel."
+    },
+    {
+      "text": "Nu rykker kunstig intelligens helt ind under huden på danske rygpatienter som Turan",
+      "headline": "Nu rykker kunstig intelligens helt ind under huden på danske rygpatienter som Turan",
+      "url": "https://www.dr.dk/nyheder/indland/nu-rykker-kunstig-intelligens-helt-ind-under-huden-paa-danske-rygpatienter-som-turan",
+      "publisher": "DR",
+      "section": "ai",
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "summary": "Aarhus Universitetshospital har fået Nordens første AI-drevne rygkirurgi-robot, der beregner skrueplacering ud fra 3D-scanninger. Færre end ti tilsvarende enheder findes i hele Europa."
+    },
+    {
+      "text": "Vestas får sin største danske ordre siden 2013",
+      "headline": "Vestas får sin største danske ordre siden 2013",
+      "url": "https://www.doi.dk/vindkraft/artikel/vestas-faar-sin-stoerste-danske-ordre-siden-2013",
+      "publisher": "doi.dk",
+      "section": "erhverv",
+      "publishedAt": "2026-12-14T08:37:00Z",
+      "summary": "En ordre på 68 MW (15 møller) fra energiselskabet NRGi til hybridprojektet Tuekær ved Aalborg er Vestas' største danske ordre siden 2013."
+    },
+    {
+      "text": "Rosa tog til læge for at få B12 – hun endte til brætspil med andre ensomme",
+      "headline": "Rosa tog til læge for at få B12 – hun endte til brætspil med andre ensomme",
+      "url": "https://www.dr.dk/nyheder/indland/rosa-tog-til-laege-faa-b12-hun-endte-til-braetspil-med-andre-ensomme",
+      "publisher": "DR",
+      "section": "danmark",
+      "publishedAt": "2026-12-19T09:46:00Z",
+      "summary": "Vejle Kommunes 'sociale recept' lader læger henvise ensomme patienter til foreningskoordinatorer frem for kun medicin. Ordningen afprøves nu også i flere andre kommuner."
+    },
+    {
+      "text": "Ung pige sigtet for at dræbte 69-årig kvinde",
+      "headline": "Ung pige sigtet for at dræbte 69-årig kvinde",
+      "url": "https://www.dr.dk/nyheder/indland/ung-pige-sigtet-draebte-69-aarig-kvinde",
+      "publisher": "DR",
+      "section": "danmark",
+      "publishedAt": "2026-12-19T07:21:00Z",
+      "summary": "En 17-årig pige er sigtet for drab på en 69-årig kvinde i Hvidovre og varetægtsfængslet i en psykiatrisk afdeling."
+    },
+    {
+      "text": "Tre konger skulder ved skulder sendte en besked til omverdenen, selv Mette Frederiksen måtte kommentere",
+      "headline": "Tre konger skulder ved skulder sendte en besked til omverdenen, selv Mette Frederiksen måtte kommentere",
+      "url": "https://www.dr.dk/nyheder/indland/tre-konger-skulder-ved-skulder-sendte-en-besked-til-omverden-selv-mette-frederiksen-maatte",
+      "publisher": "DR",
+      "section": "danmark",
+      "publishedAt": "2026-12-19T15:21:00Z",
+      "summary": "DR's årsoverblik over Kong Frederiks 2026 fremhæver billedet af de tre nordiske konger samlet ved Kong Haralds bisættelse i Oslo."
+    },
+    {
+      "text": "Tidligere Wimbledon-vinder må ikke engang se kærestens grand slam-debut efter dopingdom",
+      "headline": "Tidligere Wimbledon-vinder må ikke engang se kærestens grand slam-debut efter dopingdom",
+      "url": "https://www.dr.dk/sporten/tennis/tidligere-wimbledon-vinder-maa-ikke-engang-se-kaerestens-grand-slam-debut-efter-dopingdom",
+      "publisher": "DR",
+      "section": "sport",
+      "publishedAt": "2026-12-18T17:54:00Z",
+      "summary": "Markéta Vondroušová er idømt fire års karantæne af ITIA for at nægte en dopingtest. CAS-appel er sat til 12. februar 2027."
+    },
+    {
+      "text": "Danmarks VM-trup er udtaget",
+      "headline": "Danmarks VM-trup er udtaget",
+      "url": "https://sport.tv2.dk/live/haandbold/2026-12-17-danmarks-vm-trup-udtages",
+      "publisher": "TV 2",
+      "section": "sport",
+      "publishedAt": "2026-12-17T09:12:00Z",
+      "summary": "Landstræner Nikolaj Jacobsen har udtaget 18 spillere til VM i håndbold i januar 2027, hvor Danmark jagter en femte VM-titel i træk."
+    },
+    {
+      "text": "Van der Poel vinder suverænt i Antwerpen",
+      "headline": "Van der Poel vinder suverænt i Antwerpen",
+      "url": "https://tv2.dk/cykling/reel/2026-12-19-van-der-poel-vinder-suveraent-i-antwerpen-6409935855112",
+      "publisher": "TV 2",
+      "section": "sport",
+      "publishedAt": "2026-12-19T16:10:00Z",
+      "summary": "Mathieu van der Poel vandt cykelcross-world cup-åbningen i Antwerpen med 1:33 minuts forspring til Wout van Aert — hans 52. World Cup-sejr."
+    },
+    {
+      "text": "Arsenal - Manchester United",
+      "headline": "Arsenal - Manchester United",
+      "url": "https://sport.tv2.dk/fodbold/premier-league/herrer/kamp/2026-12-20-arsenal-mod-manchester-united",
+      "publisher": "TV 2",
+      "section": "sport",
+      "publishedAt": "2026-12-19T18:23:00Z",
+      "summary": "Arsenal, der topper Premier League, tager imod et Manchester United på 19.-pladsen i søndagens runde 16-opgør."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-artificial-film-20261220",
+      "mode": "watch",
+      "kind": "film",
+      "status": "new",
+      "title": "Artificial",
+      "creator": "Luca Guadagnino (instruktør)",
+      "provider": "NEON",
+      "url": "https://www.neonrated.com/film/artificial",
+      "availability": "Biografpremiere i udvalgte amerikanske biografer 25. december 2026, bred premiere 8. januar 2027.",
+      "commitment": "Ca. 2 timer",
+      "description": "Dramatisering af den interne magtkamp hos OpenAI omkring Sam Altmans fyring og genansættelse i 2023, med Andrew Garfield som Altman og Yura Borisov som Ilya Sutskever, instrueret af Luca Guadagnino.",
+      "rationale": "AI-styring og magtkampen om, hvem der bestemmer udviklingen af fremtidens teknologi, fortalt som persondrama snarere end endnu en analyse — et friskt indgangsvinkel til et emne, der ellers mest læses som politik.",
+      "topics": [
+        "ai",
+        "ai-governance",
+        "silicon-valley"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://www.datocms-assets.com/148598/1795111816-hxgk6skwoaajrdr.jpeg",
+        "credit": "Kilde: NEON",
+        "alt": "Det officielle plakatmotiv til filmen Artificial, i et bevidst 'glitchet' AI-genereret udtryk.",
+        "sourceUrl": "https://www.neonrated.com/film/artificial"
+      }
+    },
+    {
+      "id": "rec-cnas-ai-warfare-20261220",
+      "mode": "read",
+      "kind": "essay",
+      "status": "available",
+      "title": "Setting the Rules for AI Warfare",
+      "creator": "Paul Scharre",
+      "provider": "Center for a New American Security (CNAS)",
+      "url": "https://www.cnas.org/publications/cnas-insights/setting-the-rules-for-ai-warfare",
+      "availability": "Gratis tilgængelig online.",
+      "commitment": "Ca. 10 minutters læsning",
+      "description": "Analyse af konflikten mellem Pentagon og Anthropic om militær adgang til AI-modeller, og af hvordan USA kan accelerere militær AI-anvendelse og samtidig fastholde menneskelig kontrol.",
+      "rationale": "Skrevet af en af feltets mest citerede forsvarsanalytikere, og rammer præcis skæringspunktet mellem AI-styring og forsvarsindustri — to stående interesser på én gang, i essay-dybde frem for nyhedslængde.",
+      "topics": [
+        "ai-governance",
+        "forsvar"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-oddlots-tariff-refunds-20261220",
+      "mode": "listen",
+      "kind": "podcast",
+      "status": "timely",
+      "title": "The Scramble Is On for Businesses to Get Their Tariff Refund Checks",
+      "creator": "Joe Weisenthal og Tracy Alloway, med gæst Ryan Petersen (CEO, Flexport)",
+      "provider": "Bloomberg Odd Lots",
+      "url": "https://oddlotspodcast.com/",
+      "availability": "Gratis med reklamer; udvidet version kræver Bloomberg-abonnement.",
+      "commitment": "Ca. 45 minutter",
+      "description": "Flexports administrerende direktør gennemgår, hvordan amerikanske importører nu kæmper for at få told tilbagebetalt, efter at den amerikanske højesteret kendte Trumps 'Liberation Day'-told ulovlig.",
+      "rationale": "Handelspolitik fortalt af en, der selv står i maskinrummet og udfører tilbagebetalingen, ikke en kommentator — den slags driftsnære indsigt er sjælden i den daglige handelsdækning.",
+      "topics": [
+        "handelspolitik",
+        "usa"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-louisiana-varo-20261220",
+      "mode": "experience",
+      "kind": "exhibition",
+      "status": "available",
+      "title": "Remedios Varo",
+      "creator": "Remedios Varo (kunstner)",
+      "provider": "Louisiana Museum of Modern Art",
+      "url": "https://louisiana.dk/en/exhibitions/upcoming/",
+      "availability": "18. september 2026 – 10. januar 2027, Humlebæk.",
+      "commitment": "Et halvt besøg, ca. 2 timer",
+      "description": "Retrospektiv udstilling med den spansk-mexicanske surrealist Remedios Varo, hvis billedsprog forbinder drømmebilleder med videnskabelige og alkymistiske motiver.",
+      "rationale": "Det bevidst serendipitøse valg i dag: ingen forbindelse til handel, AI eller erhverv — blot en stærk, nærliggende udstilling, der ikke skylder noget til resten af dagens stof.",
+      "topics": [
+        "kunst",
+        "serendipitet"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "overall": 78,
+    "sourceQuality": 80,
+    "personalRelevance": 74,
+    "novelty": 68,
+    "outsideProfileStrength": 72
+  }
+}
