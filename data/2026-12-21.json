@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-21-01",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T05:36:15Z",
+  "readingMinutes": 11,
+  "title": "Thomas' Nyheder",
+  "dek": "Novo Nordisks nye vægttabsmiddel, uro i Israel, en ukrainsk julevåbenhvile og EU's industripolitiske nervekrig op til et afgørende Coreper-møde.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-novo-glemway-cagrisema-2026-12-21",
+      "eventKey": "novo-nordisk-glemway-cagrisema-fda-2026",
+      "materialFacts": [
+        "FDA godkendte 17/12/2026 Glemway (CagriSema) som første dobbelte GLP-1/amylin-kombination mod overvægt",
+        "REDEFINE 1: 22,7 pct. gennemsnitligt vægttab efter 68 uger",
+        "US-lancering primo januar 2027 via Novocare, telemedicin og apotek"
+      ],
+      "section": "Erhverv",
+      "headline": "FDA approves Novo's Glemway® (CagriSema), the first dual GLP-1 and amylin peptide combination treatment for weight loss",
+      "primarySourceUrl": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+      "subheadline": "FDA har godkendt Novo Nordisks nye kombinationsmiddel mod overvægt – endnu et eksempel på, hvor afhængig dansk eksport er af et enkelt selskabs pipeline.",
+      "body": [
+        "Det amerikanske lægemiddelagentur FDA godkendte 17. december Novo Nordisks Glemway, handelsnavnet for CagriSema – en ugentlig indsprøjtning, der kombinerer GLP-1-stoffet semaglutid med amylin-analogen cagrilintid. Det er den første godkendte kombination af de to stofklasser mod overvægt, og den første, hvor mærkningen også dækker en dokumenteret forbedring af fysisk funktion.",
+        "I det kliniske forsøg REDEFINE 1 tabte patienterne i gennemsnit 22,7 procent af kropsvægten efter 68 uger. Novo Nordisk venter amerikansk lancering primo januar 2027 via selskabets eget Novocare-program, telemedicin og almindelige apoteker."
+      ],
+      "whyItMatters": "Godkendelsen kommer samme uge, som Danmarks Statistik har vist, at dansk produktivitetsvækst næsten forsvinder, hvis man renser tallene for medicinalindustrien – 0,1 procent om året mod 2,2 procent samlet. Et enkelt amerikansk myndighedsmøde flytter dermed reelt på dansk BNP og eksportstatistik.",
+      "analysis": "Det er den koncentrationsrisiko, der bekymrer de fleste, der følger dansk erhvervsliv tæt: Når ét selskabs produktpipeline bliver en de facto konjunkturindikator for hele landet, får hvert FDA-møde makroøkonomisk rækkevidde, uanset hvem der ejer aktien.",
+      "topics": [
+        "pharma",
+        "dansk-eksport",
+        "novo-nordisk"
+      ],
+      "entities": [
+        "Novo Nordisk",
+        "FDA",
+        "USA"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 85,
+        "decisionValue": 80,
+        "novelty": 70,
+        "sourceQuality": 90,
+        "personalRelevance": 95,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "FDA godkendte 17/12/2026 Glemway (CagriSema) som første dobbelte GLP-1/amylin-kombination mod overvægt",
+          "sourceUrls": [
+            "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "REDEFINE 1 viste 22,7 pct. gennemsnitligt vægttab efter 68 uger",
+          "sourceUrls": [
+            "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Produktivitetsvæksten 2020-2025 var kun 0,1 pct. årligt uden medicinalindustrien",
+          "sourceUrls": [
+            "https://www.dst.dk/da/Statistik/nyt/NytHtml?cid=55283"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA approves Novo's Glemway® (CagriSema), the first dual GLP-1 and amylin peptide combination treatment for weight loss",
+          "publisher": "Novo Nordisk A/S",
+          "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+          "publishedAt": "2026-12-17T22:15:30Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Form 6-K",
+          "publisher": "Novo Nordisk A/S (SEC filing)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000353278/000117184326008170/f6k_121726.htm",
+          "publishedAt": "2026-12-17T22:15:30Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Betydelig produktivitetsvækst i dansk økonomi",
+          "publisher": "Danmarks Statistik",
+          "url": "https://www.dst.dk/da/Statistik/nyt/NytHtml?cid=55283",
+          "publishedAt": "2026-12-15T06:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Novo_Nordisk_headquarters_building_Denmark.jpg/1920px-Novo_Nordisk_headquarters_building_Denmark.jpg",
+        "credit": "Foto: Johan Wessman / News Øresund (CC BY 3.0)",
+        "alt": "Novo Nordisks hovedkvarter i Bagsværd med selskabets logo",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Novo_Nordisk_headquarters_building_Denmark.jpg"
+      }
+    },
+    {
+      "id": "story-israel-eisenkot-protester-2026-12",
+      "eventKey": "israel-eisenkot-protester-2026-12",
+      "materialFacts": [
+        "43 politibetjente såret under protester i Tel Aviv",
+        "11 voldelige angreb på israelske arabere registreret siden regeringsskiftet",
+        "Arabiske partier har fordoblet deres mandater fra 10 til 19"
+      ],
+      "section": "Udland",
+      "headline": "Voldsomme demonstrationer i Israel: 'Netanyahu er desperat'",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/voldsomme-demonstrationer-i-israel-netanyahu-er-desperat",
+      "subheadline": "Ti dage efter regeringsskiftet til Gadi Eisenkot er Tel Aviv ramt af de voldsomste protester i årevis, og mindst 11 angreb på israelske arabere er registreret.",
+      "body": [
+        "Mindst 43 politibetjente er blevet såret under voldsomme demonstrationer i Tel Aviv, kun ti dage efter at Gadi Eisenkot overtog posten som premierminister fra Benjamin Netanyahu.",
+        "Siden regeringsskiftet er mindst 11 voldelige angreb på israelske arabere registreret. Den opposition, der stadig samler sig om Netanyahu, kontrollerer 46 af Knessets 120 mandater, mens de arabiske partier har fordoblet deres mandattal fra 10 til 19."
+      ],
+      "whyItMatters": "Et regeringsskifte, der normalt dæmper en krise, har i stedet udløst gadevold og chikane mod en minoritet – et tegn på, hvor polariseret Israel er blevet efter krigsårene.",
+      "analysis": "At volden rammer civile og ikke kun politiske modstandere, gør konflikten sværere at løse ved et simpelt magtskifte. Eisenkots regering overtager et land, hvor valgresultatets legitimitet anfægtes i gaderne.",
+      "topics": [
+        "israel",
+        "mellemoesten",
+        "politik"
+      ],
+      "entities": [
+        "Benjamin Netanyahu",
+        "Gadi Eisenkot",
+        "Israel"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 78,
+        "decisionValue": 45,
+        "novelty": 65,
+        "sourceQuality": 85,
+        "personalRelevance": 15,
+        "contrast": 75
+      },
+      "claims": [
+        {
+          "text": "43 politibetjente såret under protester i Tel Aviv",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/voldsomme-demonstrationer-i-israel-netanyahu-er-desperat"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Mindst 11 voldelige angreb på israelske arabere siden regeringsskiftet",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/voldsomme-demonstrationer-i-israel-netanyahu-er-desperat"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Voldsomme demonstrationer i Israel: 'Netanyahu er desperat'",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/voldsomme-demonstrationer-i-israel-netanyahu-er-desperat",
+          "publishedAt": "2026-12-20T16:55:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/4kebg5dv/20261220-105610-l.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Demonstranter brænder et banner med billede af Benjamin Netanyahu under protester i Israel",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/voldsomme-demonstrationer-i-israel-netanyahu-er-desperat"
+      }
+    },
+    {
+      "id": "story-ukraine-julevaabenhvile-2026-12",
+      "eventKey": "ukraine-julevaabenhvile-2026-12",
+      "materialFacts": [
+        "Tre 48-timers våbenhviler aftalt: 24.-26/12, 31/12-2/1, 6.-8/1",
+        "Del af amerikansk-ledet initiativ fra forhandlinger i Abu Dhabi i november",
+        "Zelenskyj kalder udsigterne for en permanent våbenhvile 'en meget god chance'"
+      ],
+      "section": "Udland",
+      "headline": "Zelenskyj tror på 'gode chancer' for permanent våbenhvile",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/zelenskyj-tror-paa-gode-chancer-permanent-vaabenhvile",
+      "subheadline": "Tre korte våbenhviler hen over jul og nytår skal efter planen bane vejen for en permanent afslutning på krigen.",
+      "body": [
+        "Ukraines præsident Volodymyr Zelenskyj siger, der nu er 'en meget god chance' for en permanent våbenhvile med Rusland. Baggrunden er tre aftalte 48-timers våbenhviler: 24.-26. december, 31. december til 2. januar og 6.-8. januar.",
+        "Aftalerne er en del af et amerikansk-ledet initiativ forhandlet i Abu Dhabi i november."
+      ],
+      "whyItMatters": "Holder våbenhvilerne, bliver det den længste periode med reduceret kamp siden invasionens start – en test af, om det amerikansk-ledede spor kan lykkes, hvor tidligere forsøg er strandet.",
+      "analysis": "Tre korte, tidsafgrænsede våbenhviler er en lavere barre end en permanent løsning, men lader begge parter teste den andens vilje uden en bindende aftale med det samme.",
+      "counterpoint": "En tidligere påskevåbenhvile endte med, at begge parter beskyldte hinanden for at bryde aftalens vilkår, og ingen af parterne har bundet sig til, hvad der sker efter 8. januar.",
+      "topics": [
+        "ukraine",
+        "rusland",
+        "krig",
+        "diplomati"
+      ],
+      "entities": [
+        "Volodymyr Zelenskyj",
+        "Vladimir Putin",
+        "Donald Trump"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 82,
+        "decisionValue": 50,
+        "novelty": 70,
+        "sourceQuality": 85,
+        "personalRelevance": 20,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Tre 48-timers våbenhviler aftalt for december-januar",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/zelenskyj-tror-paa-gode-chancer-permanent-vaabenhvile"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Zelenskyj tror på 'gode chancer' for permanent våbenhvile",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/zelenskyj-tror-paa-gode-chancer-permanent-vaabenhvile",
+          "publishedAt": "2026-12-19T19:44:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/ymbjhv3j/20261215-201743-7_crop001.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Volodymyr Zelenskyj under et interview om udsigterne for en våbenhvile",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/zelenskyj-tror-paa-gode-chancer-permanent-vaabenhvile"
+      }
+    },
+    {
+      "id": "story-eu-industrial-accelerator-coreper-2026-12",
+      "eventKey": "eu-industrial-accelerator-act-mandate-2026-12",
+      "materialFacts": [
+        "Fransk-italiensk-tysk kompromis fremsat 19/12 efter irsk formandskab ikke fandt flertal 18/12",
+        "Kompromis accepterer CO2-neutrale brændstofbiler med gradvise lofter fra 1 pct. (2030) til 25 pct. (2035)",
+        "Kompromiset udelukker Japan og Sydkorea fra 'Made in Europe'-krav, modsat det irske forslag",
+        "Coreper-møde sat til 21/12 efter manglende flertal om irsk udkast"
+      ],
+      "section": "EU",
+      "headline": "Industrial Accelerator - 'surprise' proposal from Paris, Rome, Berlin postpones EU Council discussions until 21 December",
+      "primarySourceUrl": "https://agenceurope.eu/en/bulletin/article/14007/6/industrial-accelerator-surprise-proposal-from-paris-rome-berlin-postpones-eu-council-discussions-until-21-december",
+      "subheadline": "Et overraskende fransk-italiensk-tysk kompromis om EU's Industrial Accelerator Act afgøres i dag ved et afgørende Coreper-møde – kernen i Draghi-dagsordenen om europæisk konkurrenceevne.",
+      "body": [
+        "Frankrig, Italien og Tyskland fremsatte natten til 19. december et kompromis til EU's Industrial Accelerator Act, efter at det irske formandskab dagen før ikke fandt flertal for sit eget udkast til forhandlingsmandat.",
+        "Kompromiset accepterer CO2-neutrale brændstofbiler med lofter fra 1 pct. i 2030 til 25 pct. i 2035 – en sejr for Italien – og udelukker Japan og Sydkorea fra 'Made in Europe'-kravene, modsat det irske forslag om adgang frem til 2030 – en sejr for Frankrig."
+      ],
+      "whyItMatters": "Dagens Coreper-møde er medlemsstaternes anden chance for et forhandlingsmandat, efter at det irske udkast dagen før ikke fandt flertal – afgørende for, hvornår EU kan gå i forhandling med Parlamentet om loven.",
+      "analysis": "At kompromiset kommer fra Paris, Rom og Berlin uden om formandskabet, viser, hvor fastlåst striden om 'Made in Europe'-kravene har været for EU's konkurrenceevnedagsorden.",
+      "topics": [
+        "eu-konkurrenceevne",
+        "industripolitik",
+        "bilindustri"
+      ],
+      "entities": [
+        "Europa-Kommissionen",
+        "EU-Rådet",
+        "Frankrig",
+        "Italien",
+        "Tyskland"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 75,
+        "novelty": 60,
+        "sourceQuality": 60,
+        "personalRelevance": 80,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Fransk-italiensk-tysk kompromis fremsat 19/12 efter manglende flertal om irsk udkast 18/12",
+          "sourceUrls": [
+            "https://agenceurope.eu/en/bulletin/article/14007/6/industrial-accelerator-surprise-proposal-from-paris-rome-berlin-postpones-eu-council-discussions-until-21-december"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Kompromiset giver Italien sejr på CO2-neutrale brændstoffer og Frankrig sejr på at udelukke Japan/Sydkorea",
+          "sourceUrls": [
+            "https://agenceurope.eu/en/bulletin/article/14007/6/industrial-accelerator-surprise-proposal-from-paris-rome-berlin-postpones-eu-council-discussions-until-21-december"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Industrial Accelerator - 'surprise' proposal from Paris, Rome, Berlin postpones EU Council discussions until 21 December",
+          "publisher": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/14007/6/industrial-accelerator-surprise-proposal-from-paris-rome-berlin-postpones-eu-council-discussions-until-21-december",
+          "publishedAt": "2026-12-17T23:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "EU's industripolitik",
+          "publisher": "Dansk Industri",
+          "url": "https://www.danskindustri.dk/vi-radgiver-dig/internationalt/verdensdele/europa/eus-industripolitik",
+          "publishedAt": "2026-12-01T00:00:00Z",
+          "kind": "analysis"
+        }
+      ],
+      "image": {
+        "url": "https://agenceurope.eu/_site/images/twitter_card_large_en.png",
+        "credit": "Kilde: Agence Europe",
+        "alt": "Agence Europe",
+        "sourceUrl": "https://agenceurope.eu/en/bulletin/article/14007/6/industrial-accelerator-surprise-proposal-from-paris-rome-berlin-postpones-eu-council-discussions-until-21-december"
+      }
+    },
+    {
+      "id": "story-eu-diversifyeu-china-2026-12",
+      "eventKey": "eu-diversifyeu-readyeu-china-2026-12",
+      "materialFacts": [
+        "Kommissionen vedtog DiversifyEU og hurtigreaktionsinstrumentet ReadyEU 9/12",
+        "EU henter 88 pct. af sine sjældne jordarter og 92 pct. af permanente magneter fra Kina",
+        "Europa-Parlamentets handelsudvalg (INTA) gav pakken bred opbakning 14/12, men efterlyste konkrete svar"
+      ],
+      "section": "EU",
+      "headline": "European Commission adopts economic security package",
+      "primarySourceUrl": "https://www.upi.com/Top_News/World-News/2026/12/09/belgium-European-Commission-adopts-economic-security-package/5031796849351/",
+      "subheadline": "EU-Kommissionen har vedtaget en pakke, der skal gøre unionen mindre afhængig af Kina for kritiske råstoffer – men Europa-Parlamentets handelsudvalg vil se konkrete svar, før de bakker op.",
+      "body": [
+        "EU-Kommissionen har vedtaget pakken DiversifyEU og instrumentet ReadyEU som svar på økonomisk tvang udefra. Baggrunden: EU henter 88 pct. af sine sjældne jordarter og 92 pct. af sine permanente magneter fra Kina.",
+        "ReadyEU skal give EU mulighed for hurtigt at reagere på udenlandske gengældelsesforanstaltninger og beskytte væsentlige interesser som sundhed, kritisk infrastruktur og forsyninger ved overhængende fare. Parlamentets handelsudvalg INTA gav 14. december pakken bred opbakning, men efterlyste svar om den foreslåede 50 pct.-afhængighedstærskel og konsekvenserne for mindre virksomheder."
+      ],
+      "whyItMatters": "For en eksportvirksomhed er tallene konkrete: Strammer Kina eksporten af jordarter eller magneter, rammer det fra vindmøller til medicinsk udstyr, før nogen EU-mekanisme virker.",
+      "analysis": "At Parlamentet selv beder om flere detaljer, viser, at 'de-risking' fra Kina er lettere som princip end som lovtekst.",
+      "topics": [
+        "kina",
+        "eu-handelspolitik",
+        "de-risking"
+      ],
+      "entities": [
+        "Ursula von der Leyen",
+        "Europa-Kommissionen",
+        "Kina"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 72,
+        "decisionValue": 70,
+        "novelty": 55,
+        "sourceQuality": 65,
+        "personalRelevance": 75,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "EU henter 88 pct. sjældne jordarter og 92 pct. permanente magneter fra Kina",
+          "sourceUrls": [
+            "https://www.upi.com/Top_News/World-News/2026/12/09/belgium-European-Commission-adopts-economic-security-package/5031796849351/"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "INTA-udvalget gav pakken en forsigtig velkomst 16/12 men efterlyste konkrete svar",
+          "sourceUrls": [
+            "https://agenceurope.eu/en/bulletin/article/14004/28/meps-on-european-parliaments-committee-on-international-trade-welcome-diversifyeu-package-but-seek-details-on-its-implementation"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "European Commission adopts economic security package",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/09/belgium-European-Commission-adopts-economic-security-package/5031796849351/",
+          "publishedAt": "2026-12-09T21:02:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "MEPs on European Parliament's Committee on International Trade welcome 'DiversifyEU' package, but seek details on its implementation",
+          "publisher": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/14004/28/meps-on-european-parliaments-committee-on-international-trade-welcome-diversifyeu-package-but-seek-details-on-its-implementation",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Mark_Carney_meets_Ursula_von_der_Leyen_2026-09_%283%29.jpg/1920px-Mark_Carney_meets_Ursula_von_der_Leyen_2026-09_%283%29.jpg",
+        "credit": "Foto: European Commission Audiovisual Service / Christophe Licoppe (CC BY 4.0)",
+        "alt": "Ursula von der Leyen, formand for Europa-Kommissionen (arkivfoto fra møde i september 2026)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mark_Carney_meets_Ursula_von_der_Leyen_2026-09_(3).jpg"
+      }
+    },
+    {
+      "id": "story-emdrup-bestillingsdrab-2026-12",
+      "eventKey": "emdrup-bestillingsdrab-forsoeg-2026-12",
+      "materialFacts": [
+        "16-årig varetægtsfængslet til 12. januar, sigtet for drabsforsøg",
+        "Politiet mener drengen forsøgte at skyde mod vindue i Emdrup Banke",
+        "Beboere fravristede ham en pistol; sagen formodes at være 'crime as a service'"
+      ],
+      "section": "Indland",
+      "headline": "16-årig varetægtsfængslet i sag om muligt bestillingsdrab",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/16-aarig-varetaegtsfaengslet-i-sag-om-muligt-bestillingsdrab",
+      "subheadline": "En 16-årig dreng er varetægtsfængslet, efter at han ifølge politiet forsøgte at skyde mod en lejlighed i den københavnske boligbebyggelse Emdrup Banke.",
+      "body": [
+        "En 16-årig dreng er varetægtsfængslet frem til 12. januar, sigtet for drabsforsøg i en sag om muligt bestillingsdrab. Københavns Politi mener, han forsøgte at affyre skud mod et vindue i boligbebyggelsen Emdrup Banke.",
+        "Forsøget mislykkedes, da beboere på adressen kom ud og fravristede ham en pistol, han havde medbragt. Drengen nægter sig skyldig i drabsforsøg, men har erkendt besiddelse af skydevåben."
+      ],
+      "whyItMatters": "Sagen føjer sig til danske straffesager, hvor meget unge angiveligt hyres af bagmænd til grov, personfarlig kriminalitet – en udvikling politiet har advaret om i flere år.",
+      "analysis": "At en 16-årig er den eneste sigtede, mens 'bestillingen' bag endnu ikke er opklaret, er typisk: Det er let at pege på udføreren og langt sværere at finde den, der betalte.",
+      "topics": [
+        "kriminalitet",
+        "retssager"
+      ],
+      "entities": [
+        "Københavns Politi"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 20,
+        "novelty": 60,
+        "sourceQuality": 80,
+        "personalRelevance": 10,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "16-årig varetægtsfængslet til 12. januar for drabsforsøg",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/16-aarig-varetaegtsfaengslet-i-sag-om-muligt-bestillingsdrab"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "16-årig varetægtsfængslet i sag om muligt bestillingsdrab",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/16-aarig-varetaegtsfaengslet-i-sag-om-muligt-bestillingsdrab",
+          "publishedAt": "2026-12-20T13:01:52Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/4xjd5rxh/20251201-165152-7.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Arkivfoto: Indgang til en dansk retsbygning",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/16-aarig-varetaegtsfaengslet-i-sag-om-muligt-bestillingsdrab"
+      }
+    },
+    {
+      "id": "story-finanstilsynet-kvantesikker-2026-12",
+      "eventKey": "finanstilsynet-kvantesikker-kryptografi-2026-12",
+      "materialFacts": [
+        "Finanstilsynets undersøgelse finder manglende sårbarhedsvurderinger og overgangsplaner",
+        "Direktør Louise Mogensen advarer om midlertidige afbrydelser af digitale banktjenester",
+        "Regulator presser kvante-sikker overgang til bestyrelsesniveau"
+      ],
+      "section": "Erhverv",
+      "headline": "Skærpet cybertrussel: Danskerne skal være forberedt på afbrydelser af finansielle tjenester",
+      "primarySourceUrl": "https://www.finanstilsynet.dk/nyheder-og-presse/nyheder-og-pressemeddelelser/2026/dec/danskerne-skal-vaere-forberedt-paa-afbrydelser-af-finansielle-tjenester",
+      "subheadline": "Finanstilsynet kræver, at bestyrelserne i danske finansielle virksomheder selv tager ansvar for overgangen til kvante-sikker kryptografi.",
+      "body": [
+        "Finanstilsynet har undersøgt, hvor forberedte danske finansielle virksomheder er på kvantecomputeres fremtidige trussel mod nutidens kryptering. Konklusionen: Mange selskaber mangler klare sårbarhedsvurderinger og overgangsplaner.",
+        "Direktør Louise Mogensen siger, danskerne skal være forberedt på, at finansielle virksomheder midlertidigt kan lukke netbank og kortbetaling af sikkerhedshensyn. Tilsynet presser nu kravet op på bestyrelsesniveau og efterlyser koordinering på tværs af sektoren."
+      ],
+      "whyItMatters": "'Vi ved ikke, hvornår det bliver muligt at bryde de krypteringsmetoder, vi bruger i dag,' siger Mogensen – en usikkerhed, der tvinger bankerne til at investere mod en trussel, hvis tidspunkt ingen kender.",
+      "analysis": "At en dansk myndighed taler åbent om risikoen for nedlukninger af netbank, er en skærpelse af tonen – ikke længere kun et teknisk krav, men en forberedelse på konkrete driftsforstyrrelser for kunderne.",
+      "topics": [
+        "finansiel-regulering",
+        "cybersikkerhed"
+      ],
+      "entities": [
+        "Finanstilsynet",
+        "Louise Mogensen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 65,
+        "novelty": 65,
+        "sourceQuality": 85,
+        "personalRelevance": 55,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Finanstilsynets undersøgelse finder manglende sårbarhedsvurderinger og overgangsplaner til kvante-sikker kryptografi",
+          "sourceUrls": [
+            "https://www.finanstilsynet.dk/nyheder-og-presse/nyheder-og-pressemeddelelser/2026/dec/danskerne-skal-vaere-forberedt-paa-afbrydelser-af-finansielle-tjenester"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Skærpet cybertrussel: Danskerne skal være forberedt på afbrydelser af finansielle tjenester",
+          "publisher": "Finanstilsynet",
+          "url": "https://www.finanstilsynet.dk/nyheder-og-presse/nyheder-og-pressemeddelelser/2026/dec/danskerne-skal-vaere-forberedt-paa-afbrydelser-af-finansielle-tjenester",
+          "publishedAt": "2026-12-17T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Finanstilsynet.jpg/1920px-Finanstilsynet.jpg",
+        "credit": "Foto: Leif Jørgensen / Wikimedia Commons (CC BY-SA 4.0)",
+        "alt": "Finanstilsynets kontorbygning i København",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Finanstilsynet.jpg"
+      }
+    },
+    {
+      "id": "story-japan-forsvarsbudget-2026-12",
+      "eventKey": "japan-samfund-rustes-krig-2026-12",
+      "materialFacts": [
+        "Japan afsætter 66.300 mia. yen (ca. 287,1 mia. kr.) til forsvar over fem år, en stigning på 54 pct.",
+        "Civile fabrikker skal kunne omstilles til militær produktion",
+        "Undersøgelse af atomdrevne ubåde igangsat, beslutning senest marts 2028"
+      ],
+      "section": "Udland",
+      "headline": "Japan tager ved lære af krigen i Ukraine: Nu skal hele samfundet rustes til krig",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/japan-tager-ved-laere-af-krigen-i-ukraine-nu-skal-hele-samfundet-rustes-til-krig",
+      "subheadline": "Japan hæver forsvarsbudgettet 54 procent over fem år og vil kunne omstille civile fabrikker til våbenproduktion – direkte inspireret af krigen i Ukraine.",
+      "body": [
+        "Japan afsætter 66.300 milliarder yen, omkring 287,1 milliarder kroner, til forsvar over de næste fem år – en stigning på 54 procent i forhold til den tidligere plan. Civile fabrikker skal kunne omstilles til militær produktion, og landets beskyttelsesrumskapacitet øges.",
+        "Samtidig igangsættes en undersøgelse af atomdrevne ubåde med en beslutning senest i marts 2028, og fokus flyttes mod ubemandet dronetek, hvor bilindustriens ekspertise kan komme i spil."
+      ],
+      "whyItMatters": "Japans begrundelse er direkte: Ruslands krig mod Ukraine har vist, hvor hurtigt et militær kan tømme sine ammunitionslagre, og hvor svært det er for våbenfabrikker at følge med efterspørgslen under en langvarig konflikt.",
+      "analysis": "At Japan omtaler 'hele samfundet' og ikke kun hæren, markerer et skifte fra et rent forsvarsbudget til en industripolitisk mobilisering – et mønster, flere europæiske lande også er begyndt at overveje.",
+      "topics": [
+        "japan",
+        "forsvar",
+        "geopolitik"
+      ],
+      "entities": [
+        "Japan"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 40,
+        "novelty": 60,
+        "sourceQuality": 80,
+        "personalRelevance": 15,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Japan afsætter 66.300 mia. yen til forsvar over fem år, en stigning på 54 pct.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/japan-tager-ved-laere-af-krigen-i-ukraine-nu-skal-hele-samfundet-rustes-til-krig"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Japan tager ved lære af krigen i Ukraine: Nu skal hele samfundet rustes til krig",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/japan-tager-ved-laere-af-krigen-i-ukraine-nu-skal-hele-samfundet-rustes-til-krig",
+          "publishedAt": "2026-12-21T03:30:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/b52ju5c5/20240115-132606-l.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Arkivfoto: Civile øver sig i at søge dækning under en beredskabsøvelse i Japan",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/japan-tager-ved-laere-af-krigen-i-ukraine-nu-skal-hele-samfundet-rustes-til-krig"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "TV 2 på vej til at købe sig ind i Ritzau",
+      "headline": "TV 2 på vej til at købe sig ind i Ritzau",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15353366/tv-2-pa-vej-til-at-kobe-sig-ind-i-ritzau?publisherId=10&lang=da",
+      "publisher": "Ritzau (pressemeddelelse)",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-17T08:00:00Z",
+      "summary": "TV 2 har accepteret et tilbud om at erhverve 15 pct. af Ritzaus Bureau og får en bestyrelsespost i nyhedsbureauet."
+    },
+    {
+      "text": "Ullegård er tilbage som toplobbyist: \"DI har den største muskel\"",
+      "headline": "Ullegård er tilbage som toplobbyist: \"DI har den største muskel\"",
+      "url": "https://www.altinget.dk/artikel/ullegaard-er-tilbage-som-toplobbyist-di-har-den-stoerste-muskel",
+      "publisher": "Altinget",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-18T01:00:00Z",
+      "summary": "Jakob Ullegård, tidligere rådgiver for Troels Lund Poulsen, leder siden november DI's nye enhed 'Økonomi & Reformer'."
+    },
+    {
+      "text": "Betydelig produktivitetsvækst i dansk økonomi",
+      "headline": "Betydelig produktivitetsvækst i dansk økonomi",
+      "url": "https://www.dst.dk/da/Statistik/nyt/NytHtml?cid=55283",
+      "publisher": "Danmarks Statistik",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-15T06:00:00Z",
+      "summary": "Uden medicinalindustrien var den danske produktivitetsvækst kun 0,1 pct. om året i gennemsnit 2020-2025, mod 2,2 pct. samlet."
+    },
+    {
+      "text": "'Vi rykker ikke ned': Grum nedrykningsstatistik preller af på United",
+      "headline": "'Vi rykker ikke ned': Grum nedrykningsstatistik preller af på United",
+      "url": "https://www.dr.dk/sporten/fodbold/england/vi-rykker-ikke-ned-grum-nedrykningsstatistik-preller-af-paa-united",
+      "publisher": "DR",
+      "section": "Sport",
+      "publishedAt": "2026-12-20T20:43:00Z",
+      "summary": "Manchester United ligger sidst i Premier League juleaften for første gang i klubbens historie, med 11 point fra 16 kampe."
+    },
+    {
+      "text": "Danmark slutter EM med uskøn sejr",
+      "headline": "Danmark slutter EM med uskøn sejr",
+      "url": "https://sport.tv2.dk/live/haandbold/2026-12-18-danmark-slutter-em-med-uskoen-sejr",
+      "publisher": "TV 2",
+      "section": "Sport",
+      "publishedAt": "2026-12-18T11:24:00Z",
+      "summary": "Danmark vandt 29-28 over Holland og sluttede som nummer fem ved kvindernes håndbold-EM 2026."
+    },
+    {
+      "text": "Vild Pogacar vækker opsigt – politiet brød ind",
+      "headline": "Vild Pogacar vækker opsigt – politiet brød ind",
+      "url": "https://sport.tv2.dk/cykling/2026-12-20-vild-pogacar-vaekker-opsigt-politiet-broed-ind",
+      "publisher": "TV 2",
+      "section": "Sport",
+      "publishedAt": "2026-12-20T06:52:00Z",
+      "summary": "Tadej Pogačar satte rekord på den spanske stigning Coll de Rates, men holdet UAE Team Emirates fik bøde af spansk politi for fartovertrædelse."
+    },
+    {
+      "text": "Vingegaard i VM-dilemma – \"interesserer ham ikke\", siger ekspert",
+      "headline": "Vingegaard i VM-dilemma – \"interesserer ham ikke\", siger ekspert",
+      "url": "https://sport.tv2.dk/cykling/2026-12-19-vingegaard-i-vm-dilemma-interesserer-ham-ikke-siger-ekspert",
+      "publisher": "TV 2",
+      "section": "Sport",
+      "publishedAt": "2026-12-19T07:26:00Z",
+      "summary": "Jonas Vingegaard overvejer for første gang VM-landevejsløb i 2027, men en ekspert siger, at endagsløb grundlæggende ikke interesserer ham."
+    },
+    {
+      "text": "Dansk mand sigtes for at ville voldtage børn i Sverige",
+      "headline": "Dansk mand sigtes for at ville voldtage børn i Sverige",
+      "url": "https://www.dr.dk/nyheder/indland/dansk-mand-sigtes-ville-voldtage-boern-i-sverige",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-20T08:51:17Z",
+      "summary": "En 55-årig dansk mand er varetægtsfængslet, efter at svensk politi mener, han ville rejse til Malmø for at misbruge børn, der i virkeligheden var opdigtede figurer skabt af en antiovergrebsorganisation."
+    },
+    {
+      "text": "Myndigheder skyder og dræber to isbjørne i Island",
+      "headline": "Myndigheder skyder og dræber to isbjørne i Island",
+      "url": "https://www.dr.dk/nyheder/udland/politi-advarer-beboere-isbjoerne-er-blevet-set-naer-islandsk-landsby",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-21T00:32:08Z",
+      "summary": "To isbjørne blev observeret nær landsbyen Skagaströnd i Nordisland og efterfølgende skudt af myndighederne."
+    },
+    {
+      "text": "Tidligere DR-journalist Bent Stuckert er død",
+      "headline": "Tidligere DR-journalist Bent Stuckert er død",
+      "url": "https://www.dr.dk/nyheder/indland/tidligere-dr-journalist-bent-stuckert-er-doed",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-20T09:06:28Z",
+      "summary": "DR's mangeårige Christiansborg-korrespondent er død, 83 år gammel. Han dækkede dansk politik i 48 år fra 1965."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-businesseurope-eu-us-agenda",
+      "mode": "read",
+      "kind": "artikel",
+      "status": "available",
+      "title": "EU and US shared economic interests should translate into a shared agenda",
+      "creator": "Maciej Witucki",
+      "provider": "BusinessEurope",
+      "url": "https://www.businesseurope.eu/news/eu-and-us-shared-economic-interests-should-translate-into-a-shared-agenda/",
+      "availability": "Frit tilgængelig, ingen login, engelsk",
+      "commitment": "5 min",
+      "description": "Referat af en BusinessEurope-delegations besøg i USA og møder med amerikanske embedsmænd, herunder vicehandelsrepræsentant Jeff Goettman, om en fælles EU-US-dagsorden for forskning, kapital og markeder.",
+      "rationale": "Det er den samme transatlantiske kanal, han selv ledte i BusinessEuropes US Network i over fire år – nu et referat fra hans efterfølgere, med de samme amerikanske modparter.",
+      "topics": [
+        "eu-us-trade",
+        "businesseurope"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://www.businesseurope.eu/wp-content/uploads/2026/11/2026-11-12-USA-mission_for-news.gif",
+        "credit": "Kilde: BusinessEurope",
+        "alt": "BusinessEurope-delegation under møder i Washington",
+        "sourceUrl": "https://www.businesseurope.eu/news/eu-and-us-shared-economic-interests-should-translate-into-a-shared-agenda/"
+      }
+    },
+    {
+      "id": "rec-constructive-institute-habit",
+      "mode": "read",
+      "kind": "forskningsartikel",
+      "status": "new",
+      "title": "A Constructive Habit",
+      "creator": "Kristina Lund Jørgensen og Jakob Risbro",
+      "provider": "Constructive Institute",
+      "url": "https://constructiveinstitute.org/how/contributions/a-constructive-habit/",
+      "availability": "Frit tilgængelig, ingen login, engelsk",
+      "commitment": "13 min",
+      "description": "Forskning i konstruktiv journalistik hos TV 2 Fyn, NRK og Fyens Stiftstidende: andelen af konstruktive historier hos TV 2 Fyn steg fra 19,4 til 28,1 pct. over tre år, men faldt til 8,1 pct., da ledelsesprioriteter skiftede.",
+      "rationale": "Han sad i bestyrelsen for en organisation bygget på netop den præmis. Her er instituttets egen evidens for, hvorfor konstruktiv journalistik forvitrer uden vedvarende ledelsesopbakning.",
+      "topics": [
+        "konstruktiv-journalistik",
+        "medier"
+      ],
+      "isFeatured": false,
+      "image": {
+        "url": "https://constructiveinstitute.org/app/uploads/2026/10/image00106-e1793021005177.jpeg",
+        "credit": "Kilde: Constructive Institute",
+        "alt": "Illustration til Constructive Institutes forskning i konstruktiv journalistik",
+        "sourceUrl": "https://constructiveinstitute.org/how/contributions/a-constructive-habit/"
+      }
+    },
+    {
+      "id": "rec-louisiana-tracey-emin",
+      "mode": "experience",
+      "kind": "udstilling",
+      "status": "available",
+      "title": "Tracey Emin: A Second Life",
+      "creator": "Tracey Emin",
+      "provider": "Louisiana Museum of Modern Art",
+      "url": "https://louisiana.dk/en/exhibition/tracey-emin/",
+      "availability": "Louisiana, Humlebæk; ti-fr 11-22, lø-sø 11-18, lukket mandag; til 18. april 2027",
+      "commitment": "90 min",
+      "description": "Næsten 40 års retrospektiv af Tracey Emin i samarbejde med Tate Modern – maleri, tegning, skulptur, tekstil, film og installation, herunder tidligere usete værker fra hendes Young British Artists-år.",
+      "rationale": "Årets serendipitet-anbefaling: rå, selvbiografisk britisk kunst, en reel pause fra handel og makro, 25 minutter fra centrum af København.",
+      "topics": [
+        "kunst",
+        "udstilling"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-tooze-carbon-book",
+      "mode": "read",
+      "kind": "bog",
+      "status": "upcoming",
+      "title": "Carbon: Climate Crisis and the Eclipse of the West",
+      "creator": "Adam Tooze",
+      "provider": "Viking / Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/647187/carbon-by-adam-tooze/",
+      "availability": "Hardback, udgives 23. februar 2027, forudbestilling åben",
+      "commitment": "flere dage (672 sider)",
+      "description": "Tooze sporer klimapolitikken fra Den Kolde Krigs afslutning til i dag og argumenterer for, at tyngdepunktet i den grønne omstilling er flyttet til Kina, der nu kontrollerer forsyningskæderne for sol, batterier og elbiler.",
+      "rationale": "Forbinder tre ting, han følger tæt – den grønne omstilling som industri, Kina som marked han selv byggede DI's tilstedeværelse i, og grænserne for vestlig konkurrenceevne.",
+      "topics": [
+        "kina",
+        "groen-omstilling",
+        "geopolitik"
+      ],
+      "isFeatured": false,
+      "image": {
+        "url": "https://images1.penguinrandomhouse.com/cover/9781984882127",
+        "credit": "Kilde: Penguin Random House",
+        "alt": "Bogomslag til Adam Tooze: Carbon: Climate Crisis and the Eclipse of the West",
+        "sourceUrl": "https://www.penguinrandomhouse.com/books/647187/carbon-by-adam-tooze/"
+      }
+    }
+  ],
+  "quality": {
+    "importance": 70,
+    "decisionValue": 60,
+    "novelty": 60,
+    "sourceQuality": 75,
+    "personalRelevance": 65,
+    "contrast": 55
+  }
+}
