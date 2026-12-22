@@ -1,0 +1,757 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-22-full",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T12:04:25Z",
+  "readingMinutes": 12,
+  "title": "Thomas' Nyheder",
+  "dek": "En amerikansk chiplov rammer ASML, EU's stål-frist nærmer sig uden fremskridt, og Grønlands ledere løfter for første gang sløret for en bortførelsesfrygt fra krisens første uger.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-matchact-20261222",
+      "eventKey": "match-act-chip-export-controls",
+      "materialFacts": [
+        "US House passed the Export Controls Modernization Act (incl. MATCH Act) 331-0 on 21 Dec 2026, after Senate approval last week; it now goes to Trump for signature.",
+        "The law directs the US government to first use diplomatic channels to press the Netherlands to tighten export controls on chip-equipment to China; if that fails, it signals US intent to impose restrictions directly by law — relevant to ASML, which earns ~20% of revenue from China."
+      ],
+      "section": "Handelspolitik",
+      "headline": "U.S. Congress passes MATCH Act microchip regulations that will impact ASML",
+      "primarySourceUrl": "https://nltimes.nl/2026/12/22/us-congress-passes-match-act-microchip-regulations-will-impact-asml",
+      "subheadline": "Repræsentanternes Hus har vedtaget en lov, der presser Holland til at stramme eksportkontrollen af chipudstyr til Kina – ellers truer USA med selv at gribe ind, med konsekvenser for ASML.",
+      "body": [
+        "Repræsentanternes Hus vedtog mandag aften enstemmigt – 331 mod nul – en ændret udgave af MATCH Act, efter at Senatet godkendte loven i sidste uge. Den afventer nu kun Trumps underskrift. Loven pålægger den amerikanske regering først at bruge diplomatiske kanaler til at presse Holland og andre allierede til at stramme deres eksportkontrol af chipfremstillingsudstyr til Kina.",
+        "Lykkes det ikke ad diplomatisk vej, signalerer loven, at USA er parat til selv at indføre restriktionerne ved lov. Rammes ASML ikke direkte i dag, er det hollandske techselskab den klareste adressat: knap 20 procent af omsætningen kommer fra salg og service af litografimaskiner i Kina."
+      ],
+      "whyItMatters": "USA skifter metode fra forhandling til lovfæstet trussel om selv at gribe ind i en allieret regerings eksportpolitik – uden en konkret frist, men med en klar retning, hvis diplomatiet ikke virker.",
+      "analysis": "Kommissionen kalder loven 'ekstraterritorial' og beklager vedtagelsen. Reaktionen er politisk: loven sætter ingen deadline, men gør det for første gang til amerikansk lov at true med ensidige restriktioner, hvis Holland ikke selv handler.",
+      "topics": [
+        "eu-us-handelspolitik",
+        "eksportkontrol",
+        "halvledere",
+        "teknologi"
+      ],
+      "entities": [
+        "ASML",
+        "Europa-Kommissionen",
+        "USA's Kongres",
+        "Holland",
+        "Kina"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 70,
+        "novelty": 90,
+        "sourceQuality": 80,
+        "personalRelevance": 80,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "US House passed the Export Controls Modernization Act (incl. MATCH Act) 331-0 on 21 Dec 2026, after Senate approval 20 Dec; it now goes to Trump for signature.",
+          "sourceUrls": [
+            "https://nltimes.nl/2026/12/22/us-congress-passes-match-act-microchip-regulations-will-impact-asml"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "The law directs the US government to use diplomatic channels urging the Netherlands to tighten export controls on chip-equipment to China; if that fails, it signals US intent to impose restrictions directly by law. ASML earns ~20% of revenue from sales/service in China.",
+          "sourceUrls": [
+            "https://nltimes.nl/2026/12/22/us-congress-passes-match-act-microchip-regulations-will-impact-asml"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. Congress passes MATCH Act microchip regulations that will impact ASML",
+          "publisher": "NL Times",
+          "url": "https://nltimes.nl/2026/12/22/us-congress-passes-match-act-microchip-regulations-will-impact-asml",
+          "publishedAt": "2026-12-22T07:26:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-steelalu-20261222",
+      "eventKey": "eu-us-steel-aluminium-ceiling-deadline",
+      "materialFacts": [
+        "31 December 2026 is the deadline for the US to bring steel/aluminium derivative tariffs down to the agreed 15% ceiling under the Turnberry framework; a quarter of covered products still face up to 50%.",
+        "If the US has not complied by 31 Dec, the Commission is legally empowered to suspend EU tariff concessions on US goods."
+      ],
+      "section": "Handelspolitik",
+      "headline": "EU-US trade deal under pressure as steel tariffs hit 50%. What's at stake for European industry?",
+      "primarySourceUrl": "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust",
+      "subheadline": "Ni dage før fristen udløber, er amerikansk told på europæisk stål og aluminium stadig op til 50 procent – langt over det aftalte loft på 15 procent.",
+      "body": [
+        "Ni dage før årsskiftet nærmer EU og USA sig deadlinen i Turnberry-aftalen: senest 31. december skal Washington sænke tolden på stål- og aluminiumsderivater til det aftalte loft på 15 procent. Det er endnu ikke sket – næsten en fjerdedel af produkterne rammes fortsat af told op til 50 procent.",
+        "EU-ordfører Bernd Lange konstaterer, at der stort set ikke er sket fremskridt siden juni. Eurofer melder, at EU's ståleksport til USA allerede er faldet 34 procent, siden de højere satser trådte i kraft."
+      ],
+      "whyItMatters": "Overholder USA ikke fristen, kan Kommissionen juridisk suspendere EU's egne toldindrømmelser til amerikanske varer – en håndhævelse, der for første gang reelt kan aktiveres, ikke blot true med.",
+      "analysis": "Sagen tester, om 2025-aftalens løfter kan tvinges igennem uden ny forhandling. Et udeblevet svar fra Washington lægger beslutningen i Kommissionens hænder i årets første uge.",
+      "topics": [
+        "eu-us-handelsaftale",
+        "told",
+        "staal-og-aluminium",
+        "turnberry-aftalen"
+      ],
+      "entities": [
+        "Europa-Kommissionen",
+        "USA",
+        "Eurofer",
+        "Bernd Lange"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 90,
+        "novelty": 50,
+        "sourceQuality": 80,
+        "personalRelevance": 90,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "31 Dec 2026 is the deadline for the US to bring steel/aluminium derivative tariffs to 15%; almost a quarter of covered products still face tariffs above the ceiling. Bernd Lange: virtually no progress since June.",
+          "sourceUrls": [
+            "https://www.socialistsanddemocrats.eu/newsroom/deadline-approaches-us-tariffs-steel-and-aluminium-derivatives-remain-too-high"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Some derivative products face US tariffs up to 50%; Eurofer reports EU steel exports to the US down 34% since the higher tariffs were introduced.",
+          "sourceUrls": [
+            "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "EU-US trade deal under pressure as steel tariffs hit 50%. What's at stake for European industry?",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/eu-us-trade-deal-under-pressure-as-steel-tariffs-hit-50-whats-at-stake-for-european-indust",
+          "publishedAt": "2026-12-01T17:35:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Deadline approaches: US tariffs on steel and aluminium derivatives remain too high",
+          "publisher": "S&D Group, European Parliament",
+          "url": "https://www.socialistsanddemocrats.eu/newsroom/deadline-approaches-us-tariffs-steel-and-aluminium-derivatives-remain-too-high",
+          "publishedAt": "2026-12-02T10:00:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-dkvaekst-20261222",
+      "eventKey": "dansk-vaekst-medicinal-afhaengighed",
+      "materialFacts": [
+        "Danmarks Statistik revised Q3 2026 GDP growth up to 0.9% q/q (published 22 Dec 2026); ex-pharma value-added grew only 0.7% vs 1.0% overall.",
+        "DI expects 4.2% GDP growth in 2026, slowing to 2.5% in 2027, as pharma-driven growth decelerates.",
+        "AE finds tariff-sensitive Danish exports to the US have fallen to 2.9% of total exports, down from 47.3% of US exports in 2019."
+      ],
+      "section": "Økonomi",
+      "headline": "BNP-vækst på 0,9 pct. i tredje kvartal",
+      "primarySourceUrl": "https://www.dst.dk/nyt/53770",
+      "subheadline": "Danmarks Statistik opjusterer tredje kvartals BNP-vækst, men tallene viser igen, at det er medicinalindustrien, der bærer det danske opsving.",
+      "body": [
+        "Danmarks Statistik opjusterede i dag BNP-væksten for 3. kvartal til 0,9 pct. – igen drevet af medicinalindustrien. Uden den steg bruttoværditilvæksten kun 0,7 pct. mod 1,0 samlet. DI venter 4,2 pct. vækst i 2026, faldende til 2,5 i 2027.",
+        "Bruttoværditilvæksten i medicinalindustrien steg 24 pct. i faste priser, men kun 7 pct. mindre i løbende priser. Minister Lars Aagaard: Vores rigtig store virksomheder trækker et enormt læs – især Novo skiller sig ud."
+      ],
+      "whyItMatters": "Når industriens egne prisforhandlinger flytter væksttallet, hviler konjunkturhistorien på få virksomheders prissætning, ikke bredden i dansk erhvervsliv.",
+      "analysis": "AE har vist, at toldfølsom eksport til USA er faldet til 2,9 pct. af dansk eksport, mod 47,3 pct. af eksporten til USA i 2019.",
+      "counterpoint": "Tallene måler ikke det samme, men peger samstemmende på markant skrumpet amerikansk toldeksponering – længe før ugens tarif-nyheder.",
+      "image": {
+        "url": "https://www.dst.dk/site/dst/udgivelser/nyt/getimage.aspx?cid=53770",
+        "credit": "Kilde: Danmarks Statistik",
+        "alt": "Graf: Dansk BNP- og bruttoværditilvækst med og uden medicinalindustri, sæsonkorrigeret, 2019-2026",
+        "sourceUrl": "https://www.dst.dk/nyt/53770"
+      },
+      "topics": [
+        "dansk-eksport",
+        "bnp",
+        "medicinalindustri",
+        "koncentrationsrisiko"
+      ],
+      "entities": [
+        "Danmarks Statistik",
+        "Dansk Industri",
+        "Novo Nordisk",
+        "Lars Aagaard",
+        "Arbejderbevægelsens Erhvervsråd"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 70,
+        "novelty": 70,
+        "sourceQuality": 90,
+        "personalRelevance": 90,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "DST revised Q3 2026 GDP growth to 0.9%; ex-pharma value-added grew only 0.7% vs 1.0% overall.",
+          "sourceUrls": [
+            "https://www.dst.dk/nyt/53770"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "DI expects 4.2% growth in 2026, slowing to 2.5% in 2027; pharma volume output +24% vs value +7% less in current prices.",
+          "sourceUrls": [
+            "https://www.danskindustri.dk/arkiv/analyser/2026/12/di-prognose-vaksten-i-dansk-okonomi-gar-et-gear-ned/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Minister Lars Aagaard quoted: 'our really big companies are pulling an enormous load when it comes to GDP growth — Novo stands out in particular.'",
+          "sourceUrls": [
+            "https://svmn.dk/aktuelt/presse-nyheder/pressemeddelelser/okonomisk-redegoerelse-hoej-vaekst-i-2026-men-udsigt-til-lavere-gear-for-dansk-oekonomi-fremover"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "AE: tariff-sensitive Danish exports to the US fell to 2.9% of total exports (Aug-Dec 2025), down from 47.3% of US exports in 2019.",
+          "sourceUrls": [
+            "https://www.ae.dk/analyse/2026-02-danmarks-eksport-er-mindre-foelsom-over-for-trumps-told-end-tidligere"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BNP-vækst på 0,9 pct. i tredje kvartal",
+          "publisher": "Danmarks Statistik",
+          "url": "https://www.dst.dk/nyt/53770",
+          "publishedAt": "2026-12-22T07:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "DI-prognose: Væksten i dansk økonomi går et gear ned",
+          "publisher": "Dansk Industri",
+          "url": "https://www.danskindustri.dk/arkiv/analyser/2026/12/di-prognose-vaksten-i-dansk-okonomi-gar-et-gear-ned/",
+          "publishedAt": "2026-12-15T08:00:00Z",
+          "kind": "analysis"
+        },
+        {
+          "title": "Økonomisk Redegørelse: Høj vækst i 2026, men udsigt til lavere gear for dansk økonomi fremover",
+          "publisher": "Erhvervsministeriet",
+          "url": "https://svmn.dk/aktuelt/presse-nyheder/pressemeddelelser/okonomisk-redegoerelse-hoej-vaekst-i-2026-men-udsigt-til-lavere-gear-for-dansk-oekonomi-fremover",
+          "publishedAt": "2026-12-15T09:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Danmarks eksport er mindre følsom over for Trumps told end tidligere",
+          "publisher": "Arbejderbevægelsens Erhvervsråd",
+          "url": "https://www.ae.dk/analyse/2026-02-danmarks-eksport-er-mindre-foelsom-over-for-trumps-told-end-tidligere",
+          "publishedAt": "2026-02-24T08:00:00Z",
+          "kind": "analysis"
+        }
+      ]
+    },
+    {
+      "id": "story-groenlandusa-20261222",
+      "eventKey": "groenland-usa-kidnapningsfrygt-2026",
+      "materialFacts": [
+        "Greenland's PM Jens-Frederik Nielsen and FM Múte B. Egede say they had a contingency plan ready in case the US tried to seize or abduct Nielsen during the crisis with Washington.",
+        "The fear was triggered by a US military operation against Venezuela's capital on 3 Jan 2026."
+      ],
+      "section": "Sikkerhedspolitik",
+      "headline": "Grønlands ledere havde en plan klar, hvis USA bortførte Jens-Frederik Nielsen",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/groenland/groenlands-ledere-havde-en-plan-klar-hvis-usa-bortfoerte-jens-frederik-nielsen",
+      "subheadline": "Grønlands regeringsleder og udenrigsminister fortæller for første gang om en beredskabsplan, de havde klar under krisen med Washington i januar 2026.",
+      "body": [
+        "Et år efter at krisen mellem Grønland og USA for alvor tog fart, fortæller Jens-Frederik Nielsen og Múte B. Egede i et DR-interview, at de havde en beredskabsplan klar, hvis USA forsøgte at bortføre Nielsen. 'Det har været fuldstændig makabert, de samtaler…' siger Nielsen om perioden, hvor Trumps tale om køb gled over i tale om kontrol.",
+        "Frygten opstod efter en amerikansk militæroperation mod Venezuelas hovedstad i januar 2026, som lederne så som bevis på Trumps vilje til at handle uden varsel. Planen omfattede, at de to aldrig skulle opholde sig samme sted samtidig."
+      ],
+      "whyItMatters": "At to siddende nordiske regeringsmedlemmer offentligt beskriver en bortførelsesfrygt rettet mod en NATO-allieret, siger noget om alvoren i Grønlands egen vurdering af krisen.",
+      "analysis": "Interviewet kommer et år inde i forløbet. Det er lederne selv, der nu vælger at sætte ord på detaljer, de hidtil har holdt for sig selv.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/nilnbwb5/20260121-033950-6-1920x1279web.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Foto: Mads Claus Rasmussen/Ritzau Scanpix",
+        "alt": "Jens-Frederik Nielsen og Múte B. Egede",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/groenland/groenlands-ledere-havde-en-plan-klar-hvis-usa-bortfoerte-jens-frederik-nielsen"
+      },
+      "topics": [
+        "groenland",
+        "us-denmark-relations",
+        "sikkerhed"
+      ],
+      "entities": [
+        "Jens-Frederik Nielsen",
+        "Múte B. Egede",
+        "Grønland",
+        "USA"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 40,
+        "novelty": 80,
+        "sourceQuality": 90,
+        "personalRelevance": 10,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Greenland's PM and FM say they had a contingency plan ready in case the US tried to seize or abduct Nielsen, including never being in the same place at once.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/groenland/groenlands-ledere-havde-en-plan-klar-hvis-usa-bortfoerte-jens-frederik-nielsen"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Grønlands ledere havde en plan klar, hvis USA bortførte Jens-Frederik Nielsen",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/groenland/groenlands-ledere-havde-en-plan-klar-hvis-usa-bortfoerte-jens-frederik-nielsen",
+          "publishedAt": "2026-12-21T06:12:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-italienskost-20261222",
+      "eventKey": "us-farmbill-eu-geographical-indications",
+      "materialFacts": [
+        "A new US Farm Bill provision lets American producers use protected Italian cheese names without being bound by EU geographical-indication rules.",
+        "Italy's agriculture minister has reached out to the EU's agriculture commissioner; the Parmigiano Reggiano consortium calls it an attack on EU sovereignty over geographical indications."
+      ],
+      "section": "Handelspolitik",
+      "headline": "Italiensk oste-oprør over Trump-dekret, der kan koste milliarder, siger korrespondent",
+      "primarySourceUrl": "https://nyheder.tv2.dk/udland/2026-12-21-italiensk-oste-oproer-over-trump-dekret-der-kan-koste-milliarder-siger-korrespondent",
+      "subheadline": "En ny amerikansk lov lader USA-producenter bruge beskyttede italienske ostenavne – og udfordrer et princip, EU har brugt årtier på at forhandle ind i handelsaftaler.",
+      "body": [
+        "En ny bestemmelse i den amerikanske Farm Bill lader amerikanske producenter sælge ost under navne som parmigiano, gorgonzola og burrata uden EU's regler om beskyttede geografiske betegnelser. Italien eksporterede for knap 5 milliarder kroner ægte ostevarer til USA i 2025 – indtægter nu udsat for amerikanske efterligninger af samme navne.",
+        "Italiens landbrugsminister Francesco Lollobrigida har rettet henvendelse til EU's landbrugskommissær Christophe Hansen. Nicola Bertinelli fra Parmigiano Reggiano-konsortiet kalder det et angreb på 'Den Europæiske Unions suverænitet'."
+      ],
+      "whyItMatters": "Sagen rammer et princip, EU har fået anerkendt bredt internationalt: at et stednavn kan være en beskyttet handelsrettighed, ikke en fælles betegnelse.",
+      "analysis": "Kan USA omgå geografiske betegnelser via indenlandsk lovgivning uden konsekvens, svækker det et forhandlingskort, EU bruger i stort set enhver handelsaftale.",
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/b/d/3/bd3f4657-3de9-47af-a90d-54eb60d9087a?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCwyMTUsNDEzOSwyMzI4&s=ff383eb38f9da8d6d2f05b53205daad1",
+        "credit": "Foto: Claudia Greco/Ritzau Scanpix",
+        "alt": "Riccardo Deserti, direktør i Parmigiano Reggiano-konsortiet, inspicerer lagrede oste",
+        "sourceUrl": "https://nyheder.tv2.dk/udland/2026-12-21-italiensk-oste-oproer-over-trump-dekret-der-kan-koste-milliarder-siger-korrespondent"
+      },
+      "topics": [
+        "geografiske-betegnelser",
+        "landbrug",
+        "eu-us-handelspolitik"
+      ],
+      "entities": [
+        "Italien",
+        "USA",
+        "Christophe Hansen",
+        "Francesco Lollobrigida",
+        "Nicola Bertinelli"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 50,
+        "novelty": 80,
+        "sourceQuality": 70,
+        "personalRelevance": 50,
+        "contrast": 80
+      },
+      "claims": [
+        {
+          "text": "A new US Farm Bill provision lets US producers use protected Italian cheese names free of EU PDO rules; Italy exported ~DKK 5bn of genuine cheese to the US in 2025.",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/udland/2026-12-21-italiensk-oste-oproer-over-trump-dekret-der-kan-koste-milliarder-siger-korrespondent"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Italiensk oste-oprør over Trump-dekret, der kan koste milliarder, siger korrespondent",
+          "publisher": "TV 2",
+          "url": "https://nyheder.tv2.dk/udland/2026-12-21-italiensk-oste-oproer-over-trump-dekret-der-kan-koste-milliarder-siger-korrespondent",
+          "publishedAt": "2026-12-21T15:46:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-energinet-20261222",
+      "eventKey": "energinet-grid-expansion-94bn-2026-12",
+      "materialFacts": [
+        "Energinet has presented a DKK 94bn plan covering 14 major 400kV transmission projects to break a stalled grid build-out.",
+        "Dansk Erhverv warns insufficient grid capacity is already blocking business investment in parts of the country."
+      ],
+      "section": "Energi",
+      "headline": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
+      "primarySourceUrl": "https://ing.dk/artikel/kaempe-plan-til-94-mia-kroner-skal-udbygge-elnettet-her-er-projekterne-i-fokus",
+      "subheadline": "Energinet lægger 94 milliarder kroner og 14 projekter på bordet for at løse den kø af virksomheder og datacentre, der venter på plads i det danske elnet.",
+      "body": [
+        "Energinet har fremlagt en plan på 94 milliarder kroner til 14 store 400 kV-transmissionsprojekter, der skal bryde en kø af virksomheder, datacentre og Power-to-X-anlæg, som venter på nettilslutning. Udbygningen er gået i stå, mens efterspørgslen er vokset hurtigere end kapaciteten.",
+        "Dansk Erhvervs Ulrich Bang kalder elkapacitet en 'afgørende konkurrenceparameter' og advarer om, at mangel allerede forhindrer virksomhedsinvesteringer flere steder i landet. Projekterne vil ifølge Energinet tage årevis at opføre."
+      ],
+      "whyItMatters": "Det er ikke mangel på grøn strøm, der bremser omstillingen lige nu, men mangel på ledningskapacitet til at flytte den – en flaskehals, der direkte styrer, hvor virksomheder kan investere.",
+      "analysis": "94 milliarder kroner og flere års anlægstid betyder, at dagens investeringer skal træffes på en kapacitet, der endnu ikke findes – en konkret pris på års forsinket udbygning.",
+      "image": {
+        "url": "https://ing.dk/sites/mi/files/styles/open_graph_image_16_9/public/2026-12/46bb0f55-3f81-4d87-97bf-0cdf2c8e025d-w_960.jpg?itok=_cJ_9YlH",
+        "credit": "Illustration: Energinet/Ricky John Molloy",
+        "alt": "Illustration af Energinets planlagte 400 kV-elnetprojekter",
+        "sourceUrl": "https://ing.dk/artikel/kaempe-plan-til-94-mia-kroner-skal-udbygge-elnettet-her-er-projekterne-i-fokus"
+      },
+      "topics": [
+        "grid-infrastructure",
+        "offshore-wind",
+        "power-to-x",
+        "energy-financing"
+      ],
+      "entities": [
+        "Energinet",
+        "Dansk Erhverv",
+        "Ulrich Bang"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 70,
+        "novelty": 60,
+        "sourceQuality": 80,
+        "personalRelevance": 70,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Energinet's DKK 94bn plan covers 14 major 400kV transmission projects running through 2041.",
+          "sourceUrls": [
+            "https://ing.dk/artikel/kaempe-plan-til-94-mia-kroner-skal-udbygge-elnettet-her-er-projekterne-i-fokus"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Dansk Erhverv's Ulrich Bang: grid access is a decisive competitive parameter; insufficient capacity already blocks investment in parts of the country.",
+          "sourceUrls": [
+            "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/udbygning-af-elnettets-motorveje-er-afgorende-for-fremtidens-arbejdspladser/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kæmpe plan til 94 mia. kroner skal udbygge elnettet: Her er projekterne i fokus",
+          "publisher": "Ingeniøren",
+          "url": "https://ing.dk/artikel/kaempe-plan-til-94-mia-kroner-skal-udbygge-elnettet-her-er-projekterne-i-fokus",
+          "publishedAt": "2026-12-17T13:01:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Udbygning af elnettets motorveje er afgørende for fremtidens arbejdspladser",
+          "publisher": "Dansk Erhverv",
+          "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/udbygning-af-elnettets-motorveje-er-afgorende-for-fremtidens-arbejdspladser/",
+          "publishedAt": "2026-12-18T09:00:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-euiaa-20261222",
+      "eventKey": "eu-industrial-accelerator-act-content-rules-dec2026",
+      "materialFacts": [
+        "Three EP committees adopted a negotiating position on the Industrial Accelerator Act (106-54-15) on 14 Dec 2026.",
+        "From 2029, steel, cement and aluminium must contain at least 25% EU-made low-carbon content to qualify for public procurement and support; for steel and cement that threshold rises to 40% by 2036 (aluminium stays at 25%)."
+      ],
+      "section": "EU-konkurrenceevne",
+      "headline": "European Parliament Committees Back Stronger European Manufacturing Preferences Under Industrial Accelerator Act",
+      "primarySourceUrl": "https://news.europawire.eu/european-parliament-committees-back-stronger-european-manufacturing-preferences-under-industrial-accelerator-act/2026/12/17/01/59/04/195204/",
+      "subheadline": "Europa-Parlamentets udvalg vil kræve stigende andele af EU-fremstillet stål, cement og aluminium for at få adgang til offentlig støtte og udbud.",
+      "body": [
+        "Tre EU-parlamentsudvalg vedtog i sidste uge deres forhandlingsposition til Industrial Accelerator Act (106-54). Fra 2029 skal stål, cement og aluminium indeholde mindst 25 procent EU-fremstillet lavkulstof-indhold for offentlige udbud og støtte – for stål og cement stigende til 40 procent i 2036.",
+        "Tærsklen for screening af udenlandske investeringer sænkes til 70 millioner euro. Virksomheder, der modtager støtte, skal fastholde EU-produktion i fem år – tre for SMV'er – eller betale støtten tilbage ved flytning til tredjelande."
+      ],
+      "whyItMatters": "Det er kernen i den Draghi-inspirerede dagsorden, BusinessEurope og DI har presset på: at offentlig støtte og indkøb binder sig til EU-produktion, ikke kun til EU-registrerede selskaber.",
+      "analysis": "Positionen er ikke lov endnu – trilogforhandlinger med Rådet starter nu, og både indholdskrav og tærskel kan ændre sig før ikrafttræden.",
+      "image": {
+        "url": "https://news.europawire.eu/wp-content/uploads/2026/12/european-parliament-committees-back-stronger-european-manufacturing-preferences-under-industrial-accelerator-act.jpg",
+        "credit": "Foto: EuropaWire/Europa-Parlamentet",
+        "alt": "Europa-Parlamentet under forhandlinger om Industrial Accelerator Act",
+        "sourceUrl": "https://news.europawire.eu/european-parliament-committees-back-stronger-european-manufacturing-preferences-under-industrial-accelerator-act/2026/12/17/01/59/04/195204/"
+      },
+      "topics": [
+        "eu-konkurrenceevne",
+        "made-in-europe",
+        "industripolitik",
+        "draghi-dagsorden"
+      ],
+      "entities": [
+        "Europa-Parlamentet",
+        "IMCO",
+        "ITRE",
+        "INTA"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 60,
+        "novelty": 80,
+        "sourceQuality": 60,
+        "personalRelevance": 70,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Three EP committees adopted a negotiating position on the IAA (106-54-15) on 14 Dec 2026, requiring rising EU-made content for public support and lowering the investment-screening threshold to €70m.",
+          "sourceUrls": [
+            "https://news.europawire.eu/european-parliament-committees-back-stronger-european-manufacturing-preferences-under-industrial-accelerator-act/2026/12/17/01/59/04/195204/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "European Parliament Committees Back Stronger European Manufacturing Preferences Under Industrial Accelerator Act",
+          "publisher": "EuropaWire",
+          "url": "https://news.europawire.eu/european-parliament-committees-back-stronger-european-manufacturing-preferences-under-industrial-accelerator-act/2026/12/17/01/59/04/195204/",
+          "publishedAt": "2026-12-17T01:59:00Z",
+          "kind": "reporting"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "U.S. Weighs Section 301 Probe Targeting Digital Regulations in Korea, EU and Australia",
+      "headline": "U.S. Weighs Section 301 Probe Targeting Digital Regulations in Korea, EU and Australia",
+      "summary": "USTR overvejer en Section 301-undersøgelse af digital regulering i EU (DMA), Australien og Sydkorea – endnu en handelsfront ud over de igangværende sager om tvangsarbejde og overkapacitet.",
+      "publisher": "FNN",
+      "section": "Handelspolitik",
+      "publishedAt": "2026-12-19T10:00:00Z",
+      "url": "https://en.fnnews.com/news/202611231828345766"
+    },
+    {
+      "text": "Ni ud af ti virksomheder er udfordrede af administrative byrder",
+      "headline": "Ni ud af ti virksomheder er udfordrede af administrative byrder",
+      "summary": "DI's egen rundspørge viser, at ni ud af ti virksomheder er udfordret af administrative byrder, og DI kræver 25 pct. reduktion allerede i 2030 – skarpere end regeringens eget mål om 2035.",
+      "publisher": "Dansk Industri",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "url": "https://www.danskindustri.dk/arkiv/analyser/2026/12/ni-ud-af-ti-virksomheder-er-udfordrede-af-administrative-byrder/"
+    },
+    {
+      "text": "Familie- og arbejdslivskommission skal holde tungen lige i munden",
+      "headline": "Familie- og arbejdslivskommission skal holde tungen lige i munden",
+      "summary": "Dansk Erhverv kræver mindst 5.000 flere fuldtidspersoner i arbejde fra regeringens nye kommission, men advarer samtidig mod politisk indgreb i overenskomster.",
+      "publisher": "Dansk Erhverv",
+      "section": "Arbejdsmarked",
+      "publishedAt": "2026-12-17T09:00:00Z",
+      "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/familie--og-arbejdslivskommission-skal-holde-tungen-lige-i-munden/"
+    },
+    {
+      "text": "Danish Agro-formand er ny næstformand i L&F",
+      "headline": "Danish Agro-formand er ny næstformand i L&F",
+      "summary": "Landbrug & Fødevarers erhvervsmedlemmer valgte 8. december Hans Damgaard, bestyrelsesformand for Danish Agro, som ny næstformand.",
+      "publisher": "Maskinbladet",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-08T10:00:00Z",
+      "url": "https://www.maskinbladet.dk/artikel/93877-danish-agro-formand-er-ny-nastformand-i-l-f"
+    },
+    {
+      "text": "Adjusting Imports of Anthracite Coal Into the United States",
+      "headline": "Adjusting Imports of Anthracite Coal Into the United States",
+      "summary": "Trump underskrev 21. december en Section 232-erklæring om 100 pct. told på antracitkul fra 11. januar; EU får samme 15 pct.-loft som i resten af Turnberry-rammen.",
+      "publisher": "Det Hvide Hus",
+      "section": "Handelspolitik",
+      "publishedAt": "2026-12-21T18:00:00Z",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/"
+    },
+    {
+      "text": "CEA skal forenkle producentansvaret med én digital indgang",
+      "headline": "CEA skal forenkle producentansvaret med én digital indgang",
+      "summary": "EU's nye Circular Economy Act giver virksomheder én fælles digital indgang til producentansvar og skønnes at spare EU-erhvervslivet ca. 28,4 mia. kr. årligt.",
+      "publisher": "Dansk Erhverv",
+      "section": "EU-regulering",
+      "publishedAt": "2026-12-16T09:00:00Z",
+      "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/cea-skal-forenkle-producentansvaret-med-en-digital-indgang"
+    },
+    {
+      "text": "23-årig får 14 års fængsel og udvises for terror mod jødisk kvinde",
+      "headline": "23-årig får 14 års fængsel og udvises for terror mod jødisk kvinde",
+      "summary": "Københavns Byret idømte en 23-årig 14 års fængsel for et terrorklassificeret brandattentat mod en jødisk kvindes lejlighed på Amager i maj 2024, og udviste ham til Iran.",
+      "publisher": "DR",
+      "section": "Krimi",
+      "publishedAt": "2026-12-22T07:00:00Z",
+      "url": "https://www.dr.dk/nyheder/indland/23-aarig-faar-14-aars-faengsel-og-udvises-terror-mod-joedisk-kvinde"
+    },
+    {
+      "text": "13 fiskefartøjer udsat for hærværk: Politiet har anholdt mistænkt",
+      "headline": "13 fiskefartøjer udsat for hærværk: Politiet har anholdt mistænkt",
+      "summary": "Ukendte gerningsmænd kappede fortøjninger på 13 fiskefartøjer i fem danske havne; en 37-årig mand er anholdt.",
+      "publisher": "DR",
+      "section": "Krimi",
+      "publishedAt": "2026-12-22T06:30:00Z",
+      "url": "https://www.dr.dk/nyheder/indland/13-fiskefartoejer-udsat-haervaerk-politiet-har-anholdt-mistaenkt"
+    },
+    {
+      "text": "Matematikkens mest berømte gåde er potentielt løst – med kunstig intelligens",
+      "headline": "Matematikkens mest berømte gåde er potentielt løst – med kunstig intelligens",
+      "summary": "En AI-assisteret, 17 millioner linjer lang Lean-bevisførelse for Riemann-hypotesen er offentliggjort; resultatet er endnu uverificeret og omstridt blandt matematikere.",
+      "publisher": "Videnskab.dk",
+      "section": "Videnskab",
+      "publishedAt": "2026-11-24T08:00:00Z",
+      "url": "https://videnskab.dk/naturvidenskab/matematikkens-mest-beroemte-gaade-er-potentielt-loest-med-kunstig-intelligens/"
+    },
+    {
+      "text": "Lydhalsbånd vækker håb om færre ulveangreb",
+      "headline": "Lydhalsbånd vækker håb om færre ulveangreb",
+      "summary": "Et billigt, solcelledrevet halsbånd gav nul ulveangreb på en italiensk gedeflok i et tre måneders forsøg; Aalborg Universitet mangler endnu finansiering til at teste det i Danmark.",
+      "publisher": "DR",
+      "section": "Natur",
+      "publishedAt": "2026-12-22T06:50:00Z",
+      "url": "https://www.dr.dk/nyheder/indland/lydhalsbaand-vaekker-haab-om-faerre-ulveangreb"
+    },
+    {
+      "text": "Pogacar-chef undrer sig over Vingegaards seneste påfund",
+      "headline": "Pogacar-chef undrer sig over Vingegaards seneste påfund",
+      "summary": "UAE's performancedirektør Jeroen Swart undrer sig over, at Jonas Vingegaard først nu er begyndt på seriøs styrketræning.",
+      "publisher": "DR Sporten",
+      "section": "Cykling",
+      "publishedAt": "2026-12-22T09:00:00Z",
+      "url": "https://www.dr.dk/sporten/cykling/pogacar-chef-undrer-sig-over-vingegaards-seneste-paafund"
+    },
+    {
+      "text": "Grønlands kvinder slår USA og kvalificerer sig til VM i håndbold",
+      "headline": "Grønlands kvinder slår USA og kvalificerer sig til VM i håndbold",
+      "summary": "Grønlands kvindelandshold slog USA 30-24 i IHF Nations Trophy og sikrede sig en plads ved VM i håndbold 2027 i Ungarn.",
+      "publisher": "DR",
+      "section": "Håndbold",
+      "publishedAt": "2026-12-21T20:00:00Z",
+      "url": "https://www.dr.dk/nyheder/indland/groenland/groenlands-kvinder-slaar-usa-og-kvalificerer-sig-til-vm-i-haandbold"
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "tillidens-asymmetri",
+    "title": "Tillid falder hurtigere, end den stiger",
+    "thesis": "Tillid til en institution nedbrydes ikke symmetrisk med måden, den opbygges på: ét synligt svigt sletter mere end mange gode handlinger genopbygger, og den gængse model — tillid som en opdateret sandsynlighed — fanger ikke den forskel.",
+    "body": [
+      "Den udbredte metafor for tillid er bogholderi: hver god handling lægges til en konto, hver dårlig trækkes fra, og saldoen er omdømmet. Modellen er bekvem, fordi tillid virker retfærdig — men den forudsiger forkert, hvor hurtigt en institution kan miste alt.",
+      "Et enkelt, offentligt svigt virker ikke som ét træk fra en stor saldo. Det ændrer, hvilken historie andre fortæller om institutionen: fra »gør som regel det rigtige« til »er den slags, der gør det forkerte, når det tæller«. Den historie farver, hvordan enhver senere handling læses — også de gode. Ét svigt koster derfor ikke én enheds tillid, men ændrer selve målestokken."
+    ],
+    "uncertainty": "Jeg tager fejl, hvis institutioner, der burde være knust af et stort, offentligt svigt, kan genoprette tilliden lige så hurtigt, som de mistede den, uden den varige mistænksomhed, denne tekst hævder er uundgåelig.",
+    "topics": [
+      "erkendelsesteori",
+      "institutioner"
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-landevejens-konger",
+      "mode": "watch",
+      "kind": "Dokumentarserie",
+      "status": "available",
+      "title": "Landevejens konger",
+      "creator": "DR Dokumentar",
+      "provider": "DR / DRTV",
+      "url": "https://www.dr.dk/drtv/saeson/landevejens-konger_582490",
+      "availability": "Gratis på DRTV med dansk DR-login; sandsynligvis geoblokeret uden for Danmark",
+      "commitment": "ca. 85 min (3 afsnit)",
+      "description": "DR's dokumentarserie i tre afsnit om DSV's rødder i en grusgrav på Midtsjælland og vejen fra 1970'ernes vognmandsmiljø til en af verdens største transport- og logistikkoncerner.",
+      "rationale": "29 år i Dansk Industri gør ham til en af de få, der kan vurdere, om DR's portræt af DSV's rå startfase holder — en dansk eksporthistorie fra grusgrav til global logistikgigant, fortalt gennem arkivmateriale de færreste kender.",
+      "topics": [
+        "dansk-erhvervsliv",
+        "eksport",
+        "logistik"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://shain-api.drtv-platform.dr.dk/v1/dataservice/ResizeImage/$value?ResizeAction='fill'&HorizontalAlignment='center'&VerticalAlignment='top'&Source=0&ImageId='01M4Y6VCNNTXQDBRTK3F8BRZQ7'&entityId='243fcc0d-f01e-4124-8fd2-48585e5b6761'&entityType='Item'&Width=480&Height=270",
+        "credit": "Foto: DR",
+        "alt": "Still fra DR-dokumentaren 'Landevejens konger'",
+        "sourceUrl": "https://www.dr.dk/drtv/saeson/landevejens-konger_582490"
+      }
+    },
+    {
+      "id": "rec-sefcovic-record",
+      "mode": "watch",
+      "kind": "Interview",
+      "status": "new",
+      "title": "'If somebody hits us, we're prepared': EU trade chief Šefčovič sharpens elbows in new episode of On The Record",
+      "creator": "Maria Tadeo",
+      "provider": "Euronews",
+      "url": "https://www.euronews.com/2026/12/15/if-somebody-hits-us-were-prepared-eu-trade-chief-sefcovic-sharpens-elbows-in-new-episode-o",
+      "availability": "Frit tilgængeligt på euronews.com; artiklen bringer uddrag, fuld udsendelse sendt på Euronews TV",
+      "description": "EU's handelskommissær Maroš Šefčovič diskuterer EU-Kinas handelsubalance, Canadas associerede medlemskab og en mulig britisk tilbagevenden til EU i Euronews' ugentlige interviewprogram On the Record.",
+      "rationale": "Han ledede BusinessEuropes transatlantiske netværk og kender handelskommissærens portefølje bedre end de fleste — her er kommissæren selv, uredigeret, om præcis de linjer han brugte et årti på at forhandle om.",
+      "topics": [
+        "eu-handelspolitik",
+        "kina",
+        "handelskommissaer"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-henrot-paperplanes",
+      "mode": "experience",
+      "kind": "Udstilling",
+      "status": "available",
+      "title": "Paper Planes",
+      "creator": "Camille Henrot",
+      "provider": "Copenhagen Contemporary",
+      "url": "https://copenhagencontemporary.org/en/camille-henrot",
+      "availability": "Refshalevej 173A, København; åben til og med 31. december 2026",
+      "commitment": "60-90 min",
+      "description": "Henrots hidtil største soloudstilling i Skandinavien: skandinavisk premiere på filmen 'In the Veins' om vildtbestandes tilbagegang, monumentale bronzeskulpturer og nye tegninger om ikke-lineær tænkning.",
+      "rationale": "Et fritstående pusterum uden for hans erhvervsfelt — skulptur, film og tegning om ikke-lineær tænkning, og chancen for at nå den, før den lukker ved årsskiftet.",
+      "topics": [
+        "billedkunst",
+        "udstilling",
+        "serendipitet"
+      ],
+      "isFeatured": false,
+      "image": {
+        "url": "https://pub-9197c3231b124e16ba861d7731d9ca6c.r2.dev/Paper-Planes_Camille-Henrot_CC_001_Photo-by-David-Stjernholm-1400x937.webp",
+        "credit": "Foto: David Stjernholm",
+        "alt": "Værk fra Camille Henrots udstilling 'Paper Planes'",
+        "sourceUrl": "https://copenhagencontemporary.org/en/camille-henrot"
+      }
+    },
+    {
+      "id": "rec-chinaglobalsouth",
+      "mode": "listen",
+      "kind": "Podcast",
+      "status": "new",
+      "title": "Our Biggest China-Global South Stories of 2026: Perspectives and Insights",
+      "creator": "Eric Olander, Cobus van Staden, Géraud Neema Byamungu",
+      "provider": "China Global South Project",
+      "url": "https://chinaglobalsouth.com/podcasts/our-biggest-china-global-south-stories-of-2026/",
+      "availability": "Frit tilgængelig på Apple Podcasts, Spotify og YouTube",
+      "description": "Årlig gennemgang, hvor tre værter uafhængigt udvælger årets vigtigste Kina-globale syd-historier, fra litium i Zimbabwe til kinesiske droner i Afrika, med bud på 2027.",
+      "rationale": "China+1 og de-risking er kernen i hans markedserfaring fra Brasilien, Indien og Afrika — den mest kyndige uafhængige kilde til, hvor Kinas engagement i vækstmarkederne reelt bevæger sig hen.",
+      "topics": [
+        "kina",
+        "afrika",
+        "vaekstmarkeder"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 100,
+    "novelty": 78,
+    "render": 100
+  }
+}
