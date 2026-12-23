@@ -1,0 +1,706 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-23-ci",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T05:13:21Z",
+  "readingMinutes": 10,
+  "title": "Thomas' Nyheder – 23. december 2026",
+  "dek": "Nye bestyrelsesposter i Eifo og Aerbio, EU advarer om amerikansk chip-eksportstop, dansk fodboldsejr i Rom, og Clint Eastwood er død.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-nana-bule-eifo-20261223",
+      "eventKey": "nana-bule-eifo-bestyrelsesformand-2026-12",
+      "materialFacts": [
+        "Nana Bule udpeget som ny bestyrelsesformand for Eifo af erhvervsminister Martin Lidegaard",
+        "Hun er formand for Danish Center for AI Innovation og bestyrelsesmedlem i Novo Nordisk Fonden"
+      ],
+      "section": "Erhverv",
+      "headline": "Tidligere Microsoft Danmark-topchef får ny post",
+      "primarySourceUrl": "https://www.computerworld.dk/art/298245",
+      "subheadline": "Erhvervsminister Martin Lidegaard udpeger Nana Bule som ny bestyrelsesformand for Eifo.",
+      "body": [
+        "Erhvervsminister Martin Lidegaard (R) har udpeget Nana Bule som ny bestyrelsesformand for Danmarks Eksport- og Investeringsfond, Eifo. Bule var topchef for Microsoft Danmark og -Island, et job hun forlod i 2023, og hun får ansvar for Eifos strategi for dansk eksport, grøn omstilling og kapitaladgang.",
+        "Bule er i forvejen formand for Danish Center for AI Innovation og sidder i bestyrelsen for Novo Nordisk Fonden. »At skabe de bedste forudsætninger for, at danske virksomheder kan vokse og gøre sig gældende internationalt, er en dagsorden, der ligger mig meget på sinde,« siger hun om den nye post."
+      ],
+      "whyItMatters": "Eifo er statens centrale værktøj til at finansiere dansk eksport og grøn omstilling. Hvem der sætter retningen for fonden, har betydning for, hvilke danske virksomheder der får adgang til statsstøttet kapital og eksportgarantier.",
+      "analysis": "Udpegningen er endnu et eksempel på, at et forholdsvis snævert kredsløb af topledere besætter de centrale bestyrelsesposter i statens erhvervsfremmende institutioner – en koncentration, der gør fondens retning afhængig af få personers prioriteringer.",
+      "image": {
+        "url": "https://www.computerworld.dk/fil/202609?width=1200&height=630&focus=1",
+        "credit": "Kilde: Computerworld",
+        "alt": "Tidligere Microsoft Danmark-topchef får ny post",
+        "sourceUrl": "https://www.computerworld.dk/art/298245"
+      },
+      "topics": [
+        "erhverv",
+        "eksport",
+        "ledelse",
+        "eifo"
+      ],
+      "entities": [
+        "Nana Bule",
+        "Martin Lidegaard",
+        "Danmarks Eksport- og Investeringsfond (Eifo)",
+        "Danish Center for AI Innovation",
+        "Novo Nordisk Fonden"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 70,
+        "novelty": 75,
+        "sourceQuality": 70,
+        "personalRelevance": 90,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Erhvervsminister Martin Lidegaard har udpeget Nana Bule som ny bestyrelsesformand for Eifo",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/298245"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Bule er formand for Danish Center for AI Innovation og bestyrelsesmedlem i Novo Nordisk Fonden",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/298245"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tidligere Microsoft Danmark-topchef får ny post",
+          "publisher": "Computerworld",
+          "url": "https://www.computerworld.dk/art/298245",
+          "publishedAt": "2026-12-21T14:00:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-vestager-aerbio-20261223",
+      "eventKey": "vestager-aerbio-bestyrelse-2026-12",
+      "materialFacts": [
+        "Vestager indtræder i bestyrelsen for dansk biotekselskab, der omdanner CO2 og brint til protein",
+        "Produktet Proton skal erstatte soja og fiskemel i foder"
+      ],
+      "section": "Erhverv",
+      "headline": "Margrethe Vestager indtræder i bestyrelsen for biotekselskabet Aerbio",
+      "primarySourceUrl": "https://ugebrev.dk/flashneby/margrethe-vestager-indtraeder-i-bestyrelsen-for-biotekselskabet-aerbio/",
+      "subheadline": "Den tidligere EU-kommissær bliver en del af bestyrelsen i selskabet, der omdanner CO2 og brint til protein.",
+      "body": [
+        "Margrethe Vestager indtræder i bestyrelsen for det danske bioteknologiselskab Aerbio, der omdanner CO2 og brint til protein via fermentering – uden landbrugsjord. Produktet, Proton, skal erstatte soja og fiskemel i fiske-, husdyr- og kæledyrsfoder.",
+        "»Vi står over for en enorm udfordring med at skaffe mad og protein til en voksende verdensbefolkning uden samtidig at belaste klimaet og naturen yderligere,« siger Vestager. Adm. direktør Kaspar Kristiansen kalder hendes internationale erfaring og strategiske indsigt en stor styrke for selskabet."
+      ],
+      "whyItMatters": "Vestager var EU's konkurrencekommissær i ti år og er i dag formand for DTU's bestyrelse. Hendes indtræden kan lette adgangen til kapital for en spirende dansk branche.",
+      "analysis": "Et navn som Vestagers er værd noget i internationale relationer og finansiering, snarere end i den daglige drift – et mønster der går igen, når EU-topfolk løfter nicheselskaber.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Margrethe_Vestager_%28cropped%29.jpg/960px-Margrethe_Vestager_%28cropped%29.jpg",
+        "credit": "Foto: European Commission/Wikimedia Commons (CC BY 4.0)",
+        "alt": "Arkivfoto af Margrethe Vestager, der er indtrådt i bestyrelsen for bioteknologiselskabet Aerbio.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Margrethe_Vestager_(cropped).jpg"
+      },
+      "topics": [
+        "erhverv",
+        "biotek",
+        "ledelse"
+      ],
+      "entities": [
+        "Margrethe Vestager",
+        "Aerbio",
+        "Kaspar Kristiansen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 55,
+        "novelty": 78,
+        "sourceQuality": 75,
+        "personalRelevance": 85,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Margrethe Vestager indtræder i bestyrelsen for det danske biotekselskab Aerbio",
+          "sourceUrls": [
+            "https://ugebrev.dk/flashneby/margrethe-vestager-indtraeder-i-bestyrelsen-for-biotekselskabet-aerbio/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Aerbio omdanner CO2 og brint til proteinet Proton via fermentering",
+          "sourceUrls": [
+            "https://ugebrev.dk/flashneby/margrethe-vestager-indtraeder-i-bestyrelsen-for-biotekselskabet-aerbio/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Margrethe Vestager indtræder i bestyrelsen for biotekselskabet Aerbio",
+          "publisher": "Økonomisk Ugebrev",
+          "url": "https://ugebrev.dk/flashneby/margrethe-vestager-indtraeder-i-bestyrelsen-for-biotekselskabet-aerbio/",
+          "publishedAt": "2026-12-22T15:40:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-eu-chip-export-20261223",
+      "eventKey": "eu-us-chip-export-restriktion-congress-2026-12",
+      "materialFacts": [
+        "Repræsentanternes Hus har enstemmigt vedtaget lov om mikrochip-eksportbegrænsninger, sendt til Trump",
+        "EU-Kommissionen advarer om skade på europæiske virksomheder; ASML kan miste op til 10 pct. af omsætningen ifølge JPMorgan"
+      ],
+      "section": "EU og USA",
+      "headline": "EU advarer mod amerikansk eksportstop for mikrochips: Vil gøre skade på europæiske virksomheder",
+      "primarySourceUrl": "https://www.computerworld.dk/art/298263",
+      "subheadline": "Repræsentanternes Hus har vedtaget en lov, der kan ramme ASML hårdt, mens det er uvist, om Trump vil underskrive den.",
+      "body": [
+        "Repræsentanternes Hus har enstemmigt vedtaget en lov, der skal begrænse eksport af avancerede mikrochips til Kina og Iran. Loven forhindrer kinesiske selskaber i at købe komponenter og udstyr via tredjeparter, herunder europæiske firmaer. Den er sendt til Trump, der ikke har sagt, om han underskriver.",
+        "EU-Kommissionen advarer om, at loven kan skade europæiske virksomheder og peger på multilateralt samarbejde som bedre løsning. JPMorgan vurderer, at ASML vil miste omkring 10 pct. af omsætningen, da Kina var selskabets største marked i 2025."
+      ],
+      "whyItMatters": "Sagen tester EU's indflydelse på amerikansk eksportkontrol, når reglerne rammer europæiske salg til Kina. Et tab på 10 pct. hos ASML ville mærkes i forsyningskæden.",
+      "analysis": "Konflikten viser, hvordan amerikansk Kina-politik skrives med ekstraterritorial rækkevidde, der tvinger europæiske firmaer til at vælge side i en krig, de ikke er part i.",
+      "image": {
+        "url": "https://www.computerworld.dk/fil/244236?width=1200&height=630&focus=1",
+        "credit": "Kilde: Computerworld",
+        "alt": "EU advarer mod amerikansk eksportstop for mikrochips: Vil gøre skade på europæiske virksomheder",
+        "sourceUrl": "https://www.computerworld.dk/art/298263"
+      },
+      "topics": [
+        "eu-us-handel",
+        "teknologi",
+        "eksportkontrol"
+      ],
+      "entities": [
+        "EU-Kommissionen",
+        "ASML",
+        "USA's Repræsentanternes Hus",
+        "Donald Trump"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 72,
+        "novelty": 65,
+        "sourceQuality": 68,
+        "personalRelevance": 88,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Repræsentanternes Hus har enstemmigt vedtaget loven og sendt den til Trump, som endnu ikke har underskrevet",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/298260"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "EU-Kommissionen advarer om skade på europæiske virksomheder og peger på multilateralt samarbejde som bedre løsning",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/298263"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "JPMorgan vurderer at ASML kan miste op til 10 pct. af omsætningen",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/298263"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "EU advarer mod amerikansk eksportstop for mikrochips: Vil gøre skade på europæiske virksomheder",
+          "publisher": "Computerworld",
+          "url": "https://www.computerworld.dk/art/298263",
+          "publishedAt": "2026-12-22T12:15:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Amerikansk eksportstop godkendt i Kongressen: Uvist, om Trump vil skrive under",
+          "publisher": "Computerworld",
+          "url": "https://www.computerworld.dk/art/298260",
+          "publishedAt": "2026-12-22T08:30:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-isaksen-supercup-20261223",
+      "eventKey": "isaksen-lazio-super-cup-2026-12",
+      "materialFacts": [
+        "Gustav Isaksen scorede to gange da Lazio vandt den italienske Super Cup 2-1 over Inter",
+        "Kåret til banens bedste spiller, første trofæ for klubben"
+      ],
+      "section": "Sport",
+      "headline": "Isaksen afgør finale med to scoringer",
+      "primarySourceUrl": "https://sport.tv2.dk/live/fodbold/2026-12-22-isaksen-afgoer-finale-med-to-scoringer",
+      "subheadline": "Den danske angriber blev kåret til banens bedste, da Lazio vandt den italienske Super Cup over Inter.",
+      "body": [
+        "Gustav Isaksen scorede to gange, da Lazio besejrede Inter 2-1 i finalen om den italienske Super Cup på San Siro. Danskeren bragte Lazio foran med en lob i første halvleg og fordoblede føringen efter pausen, inden Inter reducerede ved Djed Spence sent i kampen.",
+        "Isaksen blev kåret til banens bedste og vandt sin første titel med klubben. »Jeg er uden ord. Det er en af de største aftener i mit liv. … Det er mit første trofæ her, og jeg er meget følelsesladet,« sagde han. Landsmanden Oliver Provstgaard spillede hele kampen for Lazio."
+      ],
+      "whyItMatters": "Trofæet og topscorerindsatsen cementerer Isaksens position som fast mand og nu også matchvinder for en af Serie A's traditionsrige klubber.",
+      "analysis": "To mål i en finale er sjældent tilfældigt, og præstationen understreger, at Isaksen har taget et niveauspring, siden han forlod Danmark.",
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/b/8/b/b8b0be93-df31-40ed-a735-39b7f67df171?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MzA4LDExNTgsMjcwMywxNTIw&s=0c0b576260fea7d40ac6184ecd8342de",
+        "credit": "Kilde: TV 2",
+        "alt": "Gustav Isaksen jubler efter en af sine to scoringer i Super Cup-finalen mellem Lazio og Inter.",
+        "sourceUrl": "https://sport.tv2.dk/live/fodbold/2026-12-22-isaksen-afgoer-finale-med-to-scoringer"
+      },
+      "topics": [
+        "fodbold",
+        "sport",
+        "danske-sportsfolk"
+      ],
+      "entities": [
+        "Gustav Isaksen",
+        "Lazio",
+        "Inter",
+        "Oliver Provstgaard"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 38,
+        "decisionValue": 18,
+        "novelty": 60,
+        "sourceQuality": 65,
+        "personalRelevance": 65,
+        "contrast": 25
+      },
+      "claims": [
+        {
+          "text": "Isaksen scorede to gange (29. og 56. minut) i Lazios 2-1-sejr over Inter i den italienske Super Cup-finale",
+          "sourceUrls": [
+            "https://sport.tv2.dk/live/fodbold/2026-12-22-isaksen-afgoer-finale-med-to-scoringer"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Isaksen afgør finale med to scoringer",
+          "publisher": "TV 2",
+          "url": "https://sport.tv2.dk/live/fodbold/2026-12-22-isaksen-afgoer-finale-med-to-scoringer",
+          "publishedAt": "2026-12-22T22:33:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-vingegaard-comeback-20261223",
+      "eventKey": "vingegaard-comeback-tirreno-2027",
+      "materialFacts": [
+        "Vingegaards comebackløb efter Tour-exit bliver Tirreno-Adriatico, 8. marts 2027",
+        "Analytiker peger på tre bjergetaper som fordel, grusetapen som svaghed"
+      ],
+      "section": "Sport",
+      "headline": "Vingegaard kender nu sit comeback: - Kan kun være tilfreds",
+      "primarySourceUrl": "https://sport.tv2.dk/cykling/2026-12-22-vingegaard-kender-nu-sit-comeback-kan-kun-vaere-tilfreds",
+      "subheadline": "Danskerens tilbagevenden efter exit fra Touren bliver på det syv-etapers løb Tirreno-Adriatico i marts.",
+      "body": [
+        "Jonas Vingegaard kender nu sit comebackløb, efter han måtte udgå af årets Tour de France. Tilbagevenden sker ved Tirreno-Adriatico, der løber af stablen fra 8. marts 2027 over syv etaper.",
+        "Cykelanalytiker Emil Axelgaard peger på, at løbets tre bjergetaper spiller Vingegaard i hænderne, mens rivaler som Isaac del Toro og Paul Seixas typisk er stærkere på grusetapen. »Han kan kun være tilfreds, selvom jeg er ret sikker på, at han gerne havde været foruden grusetapen,« lyder vurderingen."
+      ],
+      "whyItMatters": "Valget af comebackløb er det første konkrete pejlemærke for, hvor langt Vingegaard er i sin genopbygning efter en sæson præget af exit fra Touren.",
+      "analysis": "Tirreno-Adriatico fungerer traditionelt som optakt til foråret snarere end som et mål i sig selv, så løbet siger mest om formopbygning – den egentlige prøve kommer senere på sæsonen.",
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/1/a/3/1a3b95c3-d01f-4062-9ba7-a1ccb9b616fb?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MTA2LDAsNDQwNywyNDc3&s=2e1c8a74dbefcd569bdad6b18fed85d7",
+        "credit": "Kilde: TV 2",
+        "alt": "Jonas Vingegaard under træning op til sæsonen, hvor han vender tilbage ved Tirreno-Adriatico.",
+        "sourceUrl": "https://sport.tv2.dk/cykling/2026-12-22-vingegaard-kender-nu-sit-comeback-kan-kun-vaere-tilfreds"
+      },
+      "topics": [
+        "cykling",
+        "sport"
+      ],
+      "entities": [
+        "Jonas Vingegaard",
+        "Emil Axelgaard",
+        "Tirreno-Adriatico"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 35,
+        "decisionValue": 20,
+        "novelty": 55,
+        "sourceQuality": 65,
+        "personalRelevance": 70,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Vingegaards comebackløb bliver Tirreno-Adriatico, som starter 8. marts 2027",
+          "sourceUrls": [
+            "https://sport.tv2.dk/cykling/2026-12-22-vingegaard-kender-nu-sit-comeback-kan-kun-vaere-tilfreds"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vingegaard kender nu sit comeback: - Kan kun være tilfreds",
+          "publisher": "TV 2",
+          "url": "https://sport.tv2.dk/cykling/2026-12-22-vingegaard-kender-nu-sit-comeback-kan-kun-vaere-tilfreds",
+          "publishedAt": "2026-12-22T18:35:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-clint-eastwood-20261223",
+      "eventKey": "clint-eastwood-doed-2026-12",
+      "materialFacts": [
+        "Clint Eastwood død 96 år gammel af naturlige årsager i sit hjem i Carmel, Californien",
+        "Fire Oscars, medvirkede i omkring 60 film og instruerede omkring 40"
+      ],
+      "section": "Kultur",
+      "headline": "Clint Eastwood er død",
+      "primarySourceUrl": "https://nyheder.tv2.dk/live/udland/2026-12-23-clint-eastwood-er-doed",
+      "subheadline": "Den amerikanske skuespiller og instruktør, der vandt fire Oscars, er død 96 år gammel i sit hjem i Californien.",
+      "body": [
+        "Den amerikanske skuespiller og instruktør Clint Eastwood er død, 96 år gammel, af naturlige årsager i sit hjem i Carmel, Californien. Det bekræfter familiens talsperson, Susie Arons, over for The New York Times og CNN.",
+        "Eastwood medvirkede i omkring 60 film og instruerede omkring 40, heriblandt »Dirty Harry«-serien og »Den gode, den onde og den grusomme«. Han vandt fire Oscars – for bedste film og instruktør for både »Unforgiven« (1992) og »Million Dollar Baby« (2004)."
+      ],
+      "whyItMatters": "Eastwood var en af Hollywoods mest indflydelsesrige og længstlevende karrierer, der formede både westernfilmen og den moderne instruktørdrevne dramafilm over et halvt århundrede.",
+      "analysis": "At han nåede at instruere og medvirke helt op i sin høje alder, gjorde ham til en sjælden skikkelse i Hollywood – en kontinuitet i amerikansk filmhistorie, der nu er brudt.",
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/3/3/d/33d0e3f7-482e-4834-bb90-55a48ef80fbd?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCwyMDEsMzc4MywyMTI4&s=fda12249e278d29631fc5c3fcbb6e28c",
+        "credit": "Kilde: TV 2",
+        "alt": "Clint Eastwood, som er død 96 år gammel.",
+        "sourceUrl": "https://nyheder.tv2.dk/live/udland/2026-12-23-clint-eastwood-er-doed"
+      },
+      "topics": [
+        "kultur",
+        "udland",
+        "nekrolog"
+      ],
+      "entities": [
+        "Clint Eastwood",
+        "Susie Arons"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 10,
+        "novelty": 85,
+        "sourceQuality": 70,
+        "personalRelevance": 30,
+        "contrast": 70
+      },
+      "claims": [
+        {
+          "text": "Clint Eastwood er død, 96 år gammel, af naturlige årsager i sit hjem i Carmel, Californien",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/live/udland/2026-12-23-clint-eastwood-er-doed"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Han vandt fire Oscars, herunder bedste film og instruktør for Unforgiven og Million Dollar Baby",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/live/udland/2026-12-23-clint-eastwood-er-doed"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Clint Eastwood er død",
+          "publisher": "TV 2",
+          "url": "https://nyheder.tv2.dk/live/udland/2026-12-23-clint-eastwood-er-doed",
+          "publishedAt": "2026-12-23T01:48:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-ikea-databreach-20261223",
+      "eventKey": "ikea-datalaek-yotpo-2026-12",
+      "materialFacts": [
+        "Brud hos leverandøren Yotpo har eksponeret navne, e-mails og anmeldelser fra danske Ikea Family-kunder",
+        "Betalingsoplysninger ikke berørt, sagen anmeldt til Datatilsynet"
+      ],
+      "section": "Danmark",
+      "headline": "Ikea beklager datalæk i mail til danske kunder",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/ikea-beklager-datalaek-i-mail-til-danske-kunder",
+      "subheadline": "Et databrud hos en ekstern leverandør har eksponeret navne, e-mails og anmeldelser fra danske Ikea Family-kunder.",
+      "body": [
+        "Ikea beklager over for danske kunder, at et databrud hos leverandøren Yotpo, som driver Ikeas anmeldelsesplatform, har eksponeret personlige oplysninger. Bruddet rammer Ikea Family-medlemmer, der anmeldte produkter i 2024 eller tidligere, og omfatter navne, e-mails og anmeldelsesindhold.",
+        "Betalings- og kortoplysninger er ifølge Ikea ikke berørt. Sagen er anmeldt til Datatilsynet. Ikea skriver til kunderne: »Først og fremmest beklager vi meget, at dette databrud har fundet sted.«"
+      ],
+      "whyItMatters": "Sagen er endnu et eksempel på, at danske virksomheders datasikkerhed i praksis afhænger af tredjepartsleverandørers systemer, som kunderne hverken kender til eller har indflydelse på.",
+      "analysis": "At bruddet først meldes ud måneder efter, det skete hos Yotpo, er typisk: ansvaret for at informere ligger hos det synlige brand, mens fejlen ligger hos en underleverandør uden kunderelation.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/ia0ms5io/20261217-130015-1.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Indkøbsvogne i et Ikea-varehus. Ikea har sendt besked til danske kunder om en datalæk hos en ekstern leverandør.",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/ikea-beklager-datalaek-i-mail-til-danske-kunder"
+      },
+      "topics": [
+        "forbruger",
+        "it-sikkerhed",
+        "danmark"
+      ],
+      "entities": [
+        "Ikea",
+        "Yotpo",
+        "Datatilsynet"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 40,
+        "decisionValue": 35,
+        "novelty": 55,
+        "sourceQuality": 70,
+        "personalRelevance": 45,
+        "contrast": 25
+      },
+      "claims": [
+        {
+          "text": "Et brud hos leverandøren Yotpo har eksponeret navne, e-mails og anmeldelsesindhold fra danske Ikea Family-kunder",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/ikea-beklager-datalaek-i-mail-til-danske-kunder"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Betalings- og kortoplysninger er ikke berørt; sagen er anmeldt til Datatilsynet",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/ikea-beklager-datalaek-i-mail-til-danske-kunder"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ikea beklager datalæk i mail til danske kunder",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/ikea-beklager-datalaek-i-mail-til-danske-kunder",
+          "publishedAt": "2026-12-23T04:16:19Z",
+          "kind": "reporting"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "Grønland får adgang til europæisk finansiering",
+      "headline": "Grønland får adgang til europæisk finansiering",
+      "url": "https://www.dr.dk/nyheder/seneste/groenland-faar-adgang-til-europaeisk-finansiering",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-22T14:23:40Z",
+      "summary": "Grønland, Danmark og Den Europæiske Investeringsbank har indgået en rammeaftale, der åbner for finansiering af projekter inden for grøn omstilling og jobskabelse."
+    },
+    {
+      "text": "Professor om Danfoss-afsløring: Myndigheder må på banen, hvis de ikke allerede er det",
+      "headline": "Professor om Danfoss-afsløring: Myndigheder må på banen, hvis de ikke allerede er det",
+      "url": "https://www.dr.dk/nyheder/penge/professor-om-danfoss-afsloering-myndigheder-maa-paa-banen-hvis-de-ikke-allerede-er-det",
+      "publisher": "DR",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-18T19:03:00Z",
+      "summary": "Sanktionerede Danfoss-produkter nåede angiveligt Rusland via det opkøbte italienske selskab Alfagomma. Erhvervsstyrelsen har lukket cirka 330 sanktionssager siden 2022."
+    },
+    {
+      "text": "Vestas afviser, at designfejl var skyld i vingeknæk",
+      "headline": "Vestas afviser, at designfejl var skyld i vingeknæk",
+      "url": "https://www.dr.dk/nyheder/penge/vestas-afviser-designfejl-var-skyld-i-vingeknaek",
+      "publisher": "DR",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-16T08:49:13Z",
+      "summary": "Anden V236-vingefraktur siden juli fik aktien til at falde 18,5 pct. Vestas afviser en designfejl og peger i stedet på en produktions- eller håndteringsfejl."
+    },
+    {
+      "text": "- Det er hårdt, siger Bjerg om nyt Tour-fravalg",
+      "headline": "- Det er hårdt, siger Bjerg om nyt Tour-fravalg",
+      "url": "https://sport.tv2.dk/cykling/2026-12-21-det-er-haardt-siger-bjerg-om-nyt-tour-fravalg",
+      "publisher": "TV 2",
+      "section": "Sport",
+      "publishedAt": "2026-12-22T13:50:29Z",
+      "summary": "Mikkel Bjerg er udeladt af UAE Team Emirates' Tour-hold for fjerde år i træk. Danskeren kører Vuelta i stedet og er i kontraktår."
+    },
+    {
+      "text": "Transferdommen: Vild oprustning hos Mads P. og Skjelmose",
+      "headline": "Transferdommen: Vild oprustning hos Mads P. og Skjelmose",
+      "url": "https://sport.tv2.dk/cykling/2026-12-17-transferdommen-vild-oprustning-hos-mads-p-og-skjelmose",
+      "publisher": "TV 2",
+      "section": "Sport",
+      "publishedAt": "2026-12-18T12:41:00Z",
+      "summary": "Lidl-Trek henter Filippo Ganna fra Ineos og flere klatredomestikker. Mattias Skjelmose forbliver i holdets ledelseskerne omkring Mads Pedersen."
+    },
+    {
+      "text": "Højlund scorede i danskeropgør",
+      "headline": "Højlund scorede i danskeropgør",
+      "url": "https://sport.tv2.dk/live/fodbold/2026-12-20-hoejlund-scorede-i-danskeropgoer",
+      "publisher": "TV 2",
+      "section": "Sport",
+      "publishedAt": "2026-12-20T19:23:00Z",
+      "summary": "Rasmus Højlund scorede for Napoli i et 2-2-opgør mod Atalanta, hans første ligamål i to måneder. Landsmanden Thomas Kristensen spillede 90 minutter for Atalanta."
+    },
+    {
+      "text": "Det siger jo noget om, hvem han er – panel storroser Rune",
+      "headline": "Det siger jo noget om, hvem han er – panel storroser Rune",
+      "url": "https://sport.tv2.dk/tennis/2026-12-22-det-siger-jo-noget-om-hvem-han-er-panel-storroser-rune",
+      "publisher": "TV 2",
+      "section": "Sport",
+      "publishedAt": "2026-12-22T15:48:00Z",
+      "summary": "Et ekspertpanel roser Holger Runes selvtillid efter en podcastoptræden, hvor han satte mål om en Grand Slam-titel i 2027."
+    },
+    {
+      "text": "Omkring 16.000 Volkswagen-biler tilbagekaldes",
+      "headline": "Omkring 16.000 Volkswagen-biler tilbagekaldes",
+      "url": "https://www.dr.dk/nyheder/indland/omkring-16-000-volkswagen-biler-tilbagekaldes",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-22T19:00:23Z",
+      "summary": "Cirka 16.000 Passat-, Up- og Transporter-biler tilbagekaldes på grund af airbags, der kan sende metalfragmenter ud. Samme type har forårsaget dødsfald i USA."
+    },
+    {
+      "text": "Kongehuset har ændret planer for juleturen",
+      "headline": "Kongehuset har ændret planer for juleturen",
+      "url": "https://www.dr.dk/nyheder/indland/kongehuset-har-aendret-planer-juleturen",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-22T15:46:27Z",
+      "summary": "Kongefamiliens flytning til Marselisborg Slot er rykket frem fra 23. til 22. december."
+    },
+    {
+      "text": "To mænd tiltalt for seks drabsforsøg efter skud med panserværnsraket",
+      "headline": "To mænd tiltalt for seks drabsforsøg efter skud med panserværnsraket",
+      "url": "https://www.dr.dk/nyheder/seneste/maend-tiltalt-seks-drabsforsoeg-efter-skud-med-panservaernsraket",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-22T08:48:48Z",
+      "summary": "To 29-årige mænd er tiltalt for seks drabsforsøg efter skud med en panserværnsraket mod et beboet hus i Glostrup. Sagen kobles til bandekonflikt."
+    },
+    {
+      "text": "Preben Elkjær stopper på Viaplay efter 29 år",
+      "headline": "Preben Elkjær stopper på Viaplay efter 29 år",
+      "url": "https://www.dr.dk/nyheder/seneste/preben-elkjaer-stopper-paa-viaplay-efter-29-aar",
+      "publisher": "DR",
+      "section": "Sport",
+      "publishedAt": "2026-12-21T13:23:40Z",
+      "summary": "Den tidligere landsholdsangriber, 69, stopper som Champions League-ekspert hos Viaplay efter 29 år. Han siger, han har fulgt sin mavefornemmelse."
+    },
+    {
+      "text": "Mette-Marit er fraværende på den norske kongefamilies julefoto",
+      "headline": "Mette-Marit er fraværende på den norske kongefamilies julefoto",
+      "url": "https://www.dr.dk/nyheder/seneste/mette-marit-er-fravaerende-paa-den-norske-kongefamilies-julefoto",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-22T09:40:42Z",
+      "summary": "Den norske kronprinsesse er ikke med på årets julefoto. Hun lider af lungefibrose og gennemgik en lungetransplantation i juni, og er stadig i rehabilitering."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-maersk-cnbc-20261223",
+      "mode": "watch",
+      "kind": "interview",
+      "status": "classic",
+      "title": "Talk of 'death of globalization' premature: Maersk CEO",
+      "creator": "Vincent Clerc",
+      "provider": "CNBC International",
+      "url": "https://www.youtube.com/watch?v=XT2CTOrBz9A",
+      "availability": "Gratis på YouTube, global adgang",
+      "commitment": "~10 min",
+      "description": "Maersk-topchef Vincent Clerc i samtale med CNBC International (november 2025) om handelsrobusthed, Kinas eksportdominans og flaskehalse i landtransport.",
+      "rationale": "Et dansk flagskibsselskabs indefra-syn på globale handelsstrømme. Mere end et år gammelt, men argumentet om handelsrobusthed er om noget blevet mere relevant efter dagens EU-US-chiphistorie.",
+      "topics": [
+        "handel",
+        "shipping",
+        "makroøkonomi"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://i.ytimg.com/vi/XT2CTOrBz9A/hqdefault.jpg",
+        "credit": "Kilde: CNBC International",
+        "alt": "Maersk-topchef Vincent Clerc i interview med CNBC International.",
+        "sourceUrl": "https://www.youtube.com/watch?v=XT2CTOrBz9A"
+      }
+    },
+    {
+      "id": "rec-di-euhandel-20261223",
+      "mode": "read",
+      "kind": "analyse",
+      "status": "new",
+      "title": "EU-handelsaftaler kan løfte dansk økonomi markant",
+      "provider": "Dansk Industri",
+      "url": "https://www.danskindustri.dk/arkiv/analyser/2026/12/eu-handelsaftaler-kan-lofte-dansk-okonomi-markant",
+      "availability": "Gratis, dansk, offentligt tilgængelig",
+      "commitment": "~8 min",
+      "description": "DI's egen kvantificering af otte kommende EU-handelsaftaler (bl.a. Indien, Mercosur, Indonesien): omkring 13 mia. kr. i BNP, 24 mia. kr. i eksport og over 10.000 nye job.",
+      "rationale": "Direkte efterprøvning af tal fra hans tidligere fagområde – værd at holde op mod egne erfaringer med, hvilke af de otte aftaler der rent faktisk flytter noget.",
+      "topics": [
+        "eu-handel",
+        "erhverv",
+        "eksport"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-montaigne-draghi-20261223",
+      "mode": "read",
+      "kind": "rapport",
+      "status": "timely",
+      "title": "Implementing the Draghi Report: The Moment of Truth",
+      "creator": "François Chimits, Jeanne Lebaudy, Enora Morin, Eve Talkowski",
+      "provider": "Institut Montaigne",
+      "url": "https://www.institutmontaigne.org/en/publications/implementing-draghi-report-moment-truth",
+      "availability": "Gratis, engelsk, fuld rapport som PDF",
+      "commitment": "~25 min",
+      "description": "Scorecard der sporer implementeringen af Draghi-rapportens 567 anbefalinger på tværs af 20 EU-politikområder. Kun 30 pct. er gennemført siden september 2024.",
+      "rationale": "Det mest stringente regnskab for, om EU's konkurrenceevne-retorik rent faktisk bliver til politik – centralt for alt, der byggede på rapporten i hans tidligere Bruxelles-arbejde.",
+      "topics": [
+        "eu-konkurrenceevne",
+        "eu-politik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-vikingvolve-20261223",
+      "mode": "experience",
+      "kind": "udstilling",
+      "status": "available",
+      "title": "Vølvens varsel",
+      "creator": "Nationalmuseet",
+      "provider": "Nationalmuseet",
+      "url": "https://nationalmuseet.dk/en/exhibitions/the-viking-sorceress",
+      "availability": "150 kr. (135 kr. online), København, løbende",
+      "commitment": "~1 time",
+      "description": "Iscenesat oplevelse om vikingetidens volver og nordisk mytologi – lyd, lys og genstande fortæller historien om seersken, der kunne se, hvad andre ikke kunne.",
+      "rationale": "Ægte serendipitet langt fra handel og erhverv: dansk-nordisk historie fortalt som teatral oplevelse frem for en traditionel museumsudstilling.",
+      "topics": [
+        "kultur",
+        "historie"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceDiversity": 75,
+    "freshness": 80,
+    "overallConfidence": 82
+  }
+}
