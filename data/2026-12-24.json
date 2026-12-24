@@ -1,0 +1,748 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-24-01",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:35:14Z",
+  "readingMinutes": 10,
+  "title": "Thomas' Nyheder",
+  "dek": "Mistanke om dansk chip-smugling til Kina, en amerikansk eksportlov vedtaget 331-0, og Rockwool der henter væksten i USA og Indien.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-dk-chip-smuggling-20261224",
+      "eventKey": "dk-chip-smuggling-hongkong-2026-12",
+      "materialFacts": [
+        "Dansk eksport af elektronik med mikrochips til Hongkong er steget 36 gange i de første ti måneder af 2026 ift. hele 2025, til 209,8 mio. kr.",
+        "Financial Times peger på Danmark, Storbritannien, Frankrig og Tyskland som mulige omladningslande for kinesisk chip-smugling",
+        "Dansk Industri kalder tallene bekymrende; Toldstyrelsen kan ikke på det foreliggende grundlag bekræfte, at smugling er blevet lettere"
+      ],
+      "section": "Erhverv",
+      "headline": "Mistanke om at Danmark bliver brugt til at smugle chips til Kina. Dansk Industri kalder det bekymrende",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende",
+      "subheadline": "Dansk eksport af elektronik med mikrochips til Hongkong er steget 36 gange på et år. Financial Times peger på Danmark som muligt omladningsland for kinesisk chip-smugling",
+      "body": [
+        "Dansk eksport af elektronik med mikrochips til Hongkong er steget 36 gange i årets første ti måneder ift. hele 2025 — til 209,8 mio. kr. Financial Times skriver, at Danmark sammen med Storbritannien, Frankrig og Tyskland kan være blandt de lande, kinesiske aktører bruger til at omgå amerikansk eksportkontrol af avancerede chips.",
+        "DI's Peter Bay Kirkegaard: »Det er bekymrende tal, for vi lever af at have amerikanernes tillid i forhold til eksport til os.« Toldstyrelsen siger omvendt, at man ikke kan konkludere, at smugling gennem Europa er blevet lettere."
+      ],
+      "whyItMatters": "Sagen rammer det, DI har brugt årtier på at opbygge: tillid til, at dansk eksportkontrol holder. Et land, der fremstår utæt, risikerer skærpet amerikansk kontrol med al sin eksport.",
+      "analysis": "Timingen er ubelejlig: samme uge vedtog Kongressen en skrappere eksportlov for AI-chips (næste historie). Et smuglerispor gennem Danmark kan bruges som argument for endnu hårdere amerikanske krav til allierede.",
+      "topics": [
+        "eksportkontrol",
+        "kina",
+        "dansk-industri",
+        "handelspolitik",
+        "chips"
+      ],
+      "entities": [
+        "Dansk Industri",
+        "Peter Bay Kirkegaard",
+        "Douglas Fuller",
+        "Hongkong",
+        "Kina",
+        "Toldstyrelsen"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 78,
+        "decisionValue": 70,
+        "novelty": 82,
+        "sourceQuality": 85,
+        "personalRelevance": 95,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Dansk eksport af elektronik med mikrochips til Hongkong er steget 36 gange i de første ti måneder af 2026 ift. hele 2025, til 209,8 mio. kr.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Peter Bay Kirkegaard (DI): 'Det kan godt tænkes, at der er forsøg på at omgå de amerikanske eksportkontrolregler... Det er bekymrende tal, for vi lever af at have amerikanernes tillid i forhold til eksport til os.'",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mistanke om at Danmark bliver brugt til at smugle chips til Kina. Dansk Industri kalder det bekymrende",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende",
+          "publishedAt": "2026-12-23T19:44:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/rdib4zmu/topbillede-kina-danmark_top.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Arkivfoto af USA's præsident Donald Trump. DR bruger billedet som illustration til historien om mistanke om chip-smugling til Kina via Danmark.",
+        "sourceUrl": "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende"
+      }
+    },
+    {
+      "id": "story-us-chip-export-act-20261224",
+      "eventKey": "us-chip-export-modernization-act-2026-12",
+      "materialFacts": [
+        "Repræsentanternes Hus vedtog Export Control Modernization Act of 2026 med 331-0 stemmer",
+        "Trump advarer offentligt mod loven og siger, den kan udløse en storstilet handelskrig",
+        "Chipaktier faldt kraftigt efter vedtagelsen: Nvidia -4,6%, AMD -5,6%, Anthropic -7,2%, ASML -4,2%"
+      ],
+      "section": "Erhverv",
+      "headline": "Trump tordner mod eksportstop af mikrochips: Vil udløse handelskrig",
+      "primarySourceUrl": "https://www.computerworld.dk/art/298292/trump-tordner-mod-eksportstop-af-mikrochips-vil-udloese-handelskrig",
+      "subheadline": "Kongressen vedtog tirsdag en skærpet eksportlov for AI-chips med 331-0 stemmer. Trump advarer mod loven, han selv skal underskrive, mens chipaktier styrtdykker",
+      "body": [
+        "Repræsentanternes Hus vedtog denne uge Export Control Modernization Act of 2026 med 331-0 stemmer, efter Senatet havde vedtaget den enstemmigt. Loven samler seks tidligere forslag og skærper eksportkontrollen af AI-chips med nye licenskategorier og skærpet håndhævelse.",
+        "Trump, der skal underskrive loven, advarer offentligt imod den: Til Wall Street Journal siger han, den kan »forårsage en storstilet handelskrig – og værre endnu«. Chipaktier faldt kraftigt: Nvidia 4,6 pct., AMD 5,6 pct., Anthropic 7,2 pct."
+      ],
+      "whyItMatters": "Kongressen har med 331-0 stemmer lagt en lov på Trumps bord, som han selv modarbejder. Den uenighed er usikkerheden, europæiske chip-eksportører nu skal navigere efter.",
+      "analysis": "Samme uge som Trump og Xi forlænger deres handelsvåbenhvile ad den udøvende vej, stemmer Kongressen for en skrappere kurs. For dansk eksport bliver det strengeste spor reelt gældende ret.",
+      "topics": [
+        "eksportkontrol",
+        "usa",
+        "kina",
+        "handelspolitik",
+        "chips",
+        "aktiemarked"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Export Control Modernization Act",
+        "Kongressen",
+        "Nvidia",
+        "AMD",
+        "ASML"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 85,
+        "decisionValue": 75,
+        "novelty": 70,
+        "sourceQuality": 80,
+        "personalRelevance": 92,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Repræsentanternes Hus vedtog Export Control Modernization Act of 2026 med 331-0 stemmer, efter Senatet vedtog den enstemmigt i en weekend-samling.",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/298292/trump-tordner-mod-eksportstop-af-mikrochips-vil-udloese-handelskrig",
+            "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Chipaktier faldt kraftigt efter vedtagelsen: Nvidia -4,6%, AMD -5,6%, Anthropic -7,2%, ASML -4,2%.",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/298282/chipaktier-i-frit-fald-efter-amerikansk-eksportstop-saa-meget-er-de-faldet"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Trump til Wall Street Journal: loven kan 'forårsage en storstilet handelskrig – og værre endnu'.",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/298292/trump-tordner-mod-eksportstop-af-mikrochips-vil-udloese-handelskrig"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Trump tordner mod eksportstop af mikrochips: Vil udløse handelskrig",
+          "publisher": "Computerworld",
+          "url": "https://www.computerworld.dk/art/298292/trump-tordner-mod-eksportstop-af-mikrochips-vil-udloese-handelskrig",
+          "publishedAt": "2026-12-23T13:02:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Chipaktier i frit fald efter amerikansk eksportstop: Så meget er de faldet",
+          "publisher": "Computerworld",
+          "url": "https://www.computerworld.dk/art/298282/chipaktier-i-frit-fald-efter-amerikansk-eksportstop-saa-meget-er-de-faldet",
+          "publishedAt": "2026-12-23T06:15:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Congress passes bill that tightens chip export controls",
+          "publisher": "Manufacturing Dive",
+          "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/",
+          "publishedAt": "2026-12-22T12:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://www.computerworld.dk/fil/244382?width=1200&height=630&focus=1",
+        "credit": "Kilde: Computerworld",
+        "alt": "Arkivfoto af USA's præsident Donald Trump, der i artiklen advarer mod den skærpede eksportlov for mikrochips.",
+        "sourceUrl": "https://www.computerworld.dk/art/298292/trump-tordner-mod-eksportstop-af-mikrochips-vil-udloese-handelskrig"
+      }
+    },
+    {
+      "id": "story-china-rareearth-threat-20261224",
+      "eventKey": "china-rare-earth-export-threat-2026-12",
+      "materialFacts": [
+        "Kina overvejer ifølge anonyme Reuters-kilder vidtgående restriktioner, muligvis et forbud, på eksport af sjældne jordarter",
+        "Skridtet kommer som svar på den amerikanske eksportkontrollov for chips",
+        "Holland afviser den amerikanske lov som 'unødvendig og uovervejet'"
+      ],
+      "section": "Erhverv",
+      "headline": "Reuters: Vurderer eksportforbud på sjeldne jordarter",
+      "primarySourceUrl": "https://e24.no/boers-og-finans/i/j3z7me/reuters-vurderer-eksportforbud-paa-sjeldne-jordarter",
+      "subheadline": "Kina overvejer ifølge Reuters-kilder et forbud mod eksport af sjældne jordarter som svar på den amerikanske kongres' nye chiplov",
+      "body": [
+        "Kina overvejer ifølge anonyme Reuters-kilder vidtgående restriktioner — muligvis et forbud — på eksport af sjældne jordarter som yttrium og dysprosium, kritiske for forsvarsindustri, biler og datacentre. Kilderne er ikke navngivet, og Kina har ikke selv bekræftet planerne.",
+        "Skridtet kommer som reaktion på Kongressens nye chiplov (forrige historie). Holland afviser samtidig loven som »unødvendig og uovervejet«, og EU-Kommissionen frygter, at den vil skade EU-medlemslandenes interesser."
+      ],
+      "whyItMatters": "Sjældne jordarter er en flaskehals, Kina kontrollerer globalt. Udmøntes truslen, rækker den ifølge kilderne videre end chip-sektoren — mod vindmøller og forsvarsudstyr.",
+      "analysis": "At Holland og EU-Kommissionen lægger afstand til den amerikanske linje, viser, at transatlantisk enighed om Kina-kurs er tyndere, end Washington lader forstå. Det kinesiske skridt er fortsat kun en overvejelse ifølge anonyme kilder.",
+      "topics": [
+        "kina",
+        "eksportkontrol",
+        "handelspolitik",
+        "raastoffer"
+      ],
+      "entities": [
+        "Kina",
+        "Reuters",
+        "Holland",
+        "EU-Kommissionen",
+        "sjældne jordarter"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 72,
+        "decisionValue": 65,
+        "novelty": 75,
+        "sourceQuality": 70,
+        "personalRelevance": 85,
+        "contrast": 65
+      },
+      "claims": [
+        {
+          "text": "Kina overvejer ifølge anonyme Reuters-kilder vidtgående restriktioner, muligvis et forbud, på eksport af sjældne jordarter som yttrium og dysprosium.",
+          "sourceUrls": [
+            "https://e24.no/boers-og-finans/i/j3z7me/reuters-vurderer-eksportforbud-paa-sjeldne-jordarter",
+            "https://www.kitco.com/news/off-the-wire/2026-12-23/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip"
+          ],
+          "confidence": "low"
+        },
+        {
+          "text": "Den hollandske regering kalder den amerikanske lov 'unødvendig og uovervejet'.",
+          "sourceUrls": [
+            "https://e24.no/boers-og-finans/i/j3z7me/reuters-vurderer-eksportforbud-paa-sjeldne-jordarter"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Reuters: Vurderer eksportforbud på sjeldne jordarter",
+          "publisher": "E24",
+          "url": "https://e24.no/boers-og-finans/i/j3z7me/reuters-vurderer-eksportforbud-paa-sjeldne-jordarter",
+          "publishedAt": "2026-12-23T09:11:10Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+          "publisher": "Kitco News (Reuters)",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip",
+          "publishedAt": "2026-12-23T19:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://akamai.vgc.no/v2/images/b8fb58e8-5903-3882-95e6-9c928f5b1d49?fit=crop&h=675&upscale=true&w=1200&s=e729944680f2fa8c41312261aa402b3f3ffa19c1",
+        "credit": "Kilde: E24",
+        "alt": "Kinas præsident Xi Jinping og USA's præsident Donald Trump ved tidligere møde. Billedet illustrerer handelsspændingerne bag Kinas overvejelser om eksportforbud på sjældne jordarter.",
+        "sourceUrl": "https://e24.no/boers-og-finans/i/j3z7me/reuters-vurderer-eksportforbud-paa-sjeldne-jordarter"
+      }
+    },
+    {
+      "id": "story-rockwool-us-india-20261224",
+      "eventKey": "rockwool-us-india-investment-2026-12",
+      "materialFacts": [
+        "Rockwool venter samlede investeringer på 5,6 mia. kr. i 2026, primært i ny produktionskapacitet i USA og Indien",
+        "Produktionsproblemer på flere amerikanske fabrikker har bremset volumenvæksten trods stærk efterspørgsel",
+        "Tredje kvartal viste tilbagegang i Frankrig, Italien, Polen og Storbritannien"
+      ],
+      "section": "Erhverv",
+      "headline": "Rockwool kompenserer for svagt Europa i USA og Indien",
+      "primarySourceUrl": "https://ugebrev.dk/ledelse/rockwool-kompenserer-for-svagt-europa-i-usa-og-indien/",
+      "subheadline": "Rockwool investerer massivt i ny kapacitet i USA og Indien, mens flere af selskabets mest profitable europæiske markeder fortsat går tilbage",
+      "body": [
+        "Rockwool venter investeringer på 5,6 mia. kr. i 2026, primært i ny kapacitet i USA og Indien, hvor efterspørgslen klarer sig langt bedre end i Europa. CFO Kim Junge Andersen erkender, at amerikansk volumenvækst lå under de rapporterede 7 pct., da en del kom fra prisstigninger — produktionsproblemer har bremset udnyttelsen.",
+        "I Indien åbnede Rockwool i august sin anden fabrik i Chennai. Omvendt viste tredje kvartal tilbagegang i Frankrig, Italien, Polen og Storbritannien — ifølge CFO'en nogle af selskabets højmargin-markeder."
+      ],
+      "whyItMatters": "Rockwool er et af de danske industriselskaber, hvis vækstgrundlag reelt er flyttet uden for Europa — et mønster, der går igen i dansk eksporterhverv.",
+      "analysis": "At de højmargin-europæiske markeder går tilbage, mens kapitalen går til USA og Indien, er et konkret eksempel på den konkurrenceevne-udfordring, EU's Draghi-dagsorden forsøger at adressere.",
+      "topics": [
+        "dansk-industri",
+        "produktion",
+        "vaekstmarkeder",
+        "export"
+      ],
+      "entities": [
+        "Rockwool",
+        "Jes Munk Hansen",
+        "Kim Junge Andersen",
+        "USA",
+        "Indien",
+        "Chennai"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 55,
+        "novelty": 68,
+        "sourceQuality": 78,
+        "personalRelevance": 88,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Rockwool venter samlede investeringer på 5,6 mia. kr. i 2026, faldende til 4,9-5,3 mia. kr. i 2027, primært i USA og Indien.",
+          "sourceUrls": [
+            "https://ugebrev.dk/ledelse/rockwool-kompenserer-for-svagt-europa-i-usa-og-indien/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "CFO Kim Junge Andersen erkender, at amerikansk volumenvækst lå under de rapporterede 7 procent, da en del af væksten kom fra prisstigninger.",
+          "sourceUrls": [
+            "https://ugebrev.dk/ledelse/rockwool-kompenserer-for-svagt-europa-i-usa-og-indien/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rockwool kompenserer for svagt Europa i USA og Indien",
+          "publisher": "Økonomisk Ugebrev",
+          "url": "https://ugebrev.dk/ledelse/rockwool-kompenserer-for-svagt-europa-i-usa-og-indien/",
+          "publishedAt": "2026-12-23T08:50:37Z",
+          "kind": "analysis"
+        }
+      ],
+      "image": {
+        "url": "https://ugebrev.dk/wp-content/uploads/2025/02/Jes-Munk-Hansen-CEO-Rockwool.jpg",
+        "credit": "Kilde: Økonomisk Ugebrev",
+        "alt": "Rockwool kompenserer for svagt Europa i USA og Indien",
+        "sourceUrl": "https://ugebrev.dk/ledelse/rockwool-kompenserer-for-svagt-europa-i-usa-og-indien/"
+      }
+    },
+    {
+      "id": "story-nobel-medicine-optogenetics-20261224",
+      "eventKey": "nobel-medicine-2026-optogenetics",
+      "materialFacts": [
+        "Nobelprisen i fysiologi eller medicin 2026 gik til Karl Deisseroth, Peter Hegemann og Georg Nagel for optogenetik",
+        "Nanoscope Therapeutics' genterapi MOGENRY er under myndighedsbehandling i USA og Japan til patienter med svært synstab",
+        "Teknologien har skabt efterspørgsel efter avancerede laserprodukter fra nordiske udstyrsproducenter"
+      ],
+      "section": "Videnskab",
+      "headline": "Lys som lægemiddel? Nobelprisen i medicin 2026 viser vejen",
+      "primarySourceUrl": "https://ugebrev.dk/life-science/lys-som-laegemiddel-nobelprisen-i-medicin-2026-viser-vejen/",
+      "subheadline": "Tyve år efter de grundlæggende opdagelser er optogenetik på vej fra laboratorium til klinik — og har allerede skabt en kommerciel niche for nordiske laserproducenter",
+      "body": [
+        "Nobelprisen i fysiologi eller medicin 2026 gik til Karl Deisseroth, Peter Hegemann og Georg Nagel for optogenetik. Opdagelserne er ca. 20 år gamle og nærmer sig klinisk brug: Nanoscope Therapeutics har fået sin ansøgning for genterapien MOGENRY accepteret af FDA, og Japan behandler en lignende ansøgning prioriteret.",
+        "MOGENRY er udviklet til retinitis pigmentosa, arvelige øjensygdomme hos over 1,5 mio. mennesker globalt. Teknologien har skabt efterspørgsel efter laserprodukter hos nordiske producenter som Modulight og CLS."
+      ],
+      "whyItMatters": "Historien viser, hvordan grundforskning med 20 års forsinkelse bliver til et marked — og hvor lidt af værdiskabelsen der er endt i Europa, selv når forskningen er europæisk.",
+      "analysis": "De nordiske producenters rolle er reel, men lille ved siden af den amerikanske udvikling — samme mønster som i Rockwool-historien: europæisk opfindsomhed, amerikansk skalering.",
+      "topics": [
+        "forskning",
+        "life-science",
+        "nobelpris",
+        "konstruktiv-journalistik"
+      ],
+      "entities": [
+        "Karl Deisseroth",
+        "Peter Hegemann",
+        "Georg Nagel",
+        "Nanoscope Therapeutics",
+        "Nobelkomitéen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 40,
+        "novelty": 72,
+        "sourceQuality": 80,
+        "personalRelevance": 25,
+        "contrast": 70
+      },
+      "claims": [
+        {
+          "text": "Nobelprisen i fysiologi eller medicin 2026 gik til Karl Deisseroth, Peter Hegemann og Georg Nagel for opdagelsen af lysstyrede ionkanaler og optogenetik.",
+          "sourceUrls": [
+            "https://ugebrev.dk/life-science/lys-som-laegemiddel-nobelprisen-i-medicin-2026-viser-vejen/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "FDA accepterede i september 2026 Nanoscope Therapeutics' ansøgning om markedsføringstilladelse for MOGENRY til RP-patienter med svært synstab; Japan behandler en tilsvarende ansøgning under prioriteret sagsbehandling.",
+          "sourceUrls": [
+            "https://ugebrev.dk/life-science/lys-som-laegemiddel-nobelprisen-i-medicin-2026-viser-vejen/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lys som lægemiddel? Nobelprisen i medicin 2026 viser vejen",
+          "publisher": "Økonomisk Ugebrev",
+          "url": "https://ugebrev.dk/life-science/lys-som-laegemiddel-nobelprisen-i-medicin-2026-viser-vejen/",
+          "publishedAt": "2026-12-23T10:35:13Z",
+          "kind": "analysis"
+        }
+      ],
+      "image": {
+        "url": "https://ugebrev.dk/wp-content/uploads/2026/12/Peter-Hegemann-Georg-Nagel-og-Karl-Deisseroth-modtagerne-af-Nobelprisen-i-fysiologi-eller-medicin-2026.jpg",
+        "credit": "Kilde: Økonomisk Ugebrev",
+        "alt": "Lys som lægemiddel? Nobelprisen i medicin 2026 viser vejen",
+        "sourceUrl": "https://ugebrev.dk/life-science/lys-som-laegemiddel-nobelprisen-i-medicin-2026-viser-vejen/"
+      }
+    },
+    {
+      "id": "story-salling-hack-20261224",
+      "eventKey": "salling-group-hackerangreb-2026-12",
+      "materialFacts": [
+        "Salling Group er ramt af et databrud, der har eksponeret nuværende og tidligere medarbejderes oplysninger",
+        "Et separat angreb mod leverandøren Sprinting Software har lækket kundeoplysninger fra 'Mad Ud Af Huset'",
+        "Angrebet kommer samme uge som Ikea, Lunar og Sunset Boulevard også har meldt om databrud i Danmark"
+      ],
+      "section": "Danmark",
+      "headline": "Salling Group ramt af hackerangreb: Kunders oplysninger er lækket",
+      "primarySourceUrl": "https://www.computerworld.dk/art/298289/salling-group-ramt-af-hackerangreb-kunders-oplysninger-er-laekket",
+      "subheadline": "Netto-, Føtex- og Bilka-ejeren er ramt af databrud, der har eksponeret medarbejderoplysninger, mens en leverandør har lækket kundedata fra 'Mad Ud Af Huset'",
+      "body": [
+        "Salling Group, der driver Netto, Føtex og Bilka, er ramt af et databrud, der har eksponeret nuværende og tidligere medarbejderes oplysninger. Et separat angreb mod leverandøren Sprinting Software har lækket kundeoplysninger fra »Mad Ud Af Huset«. Selskabet skriver: »Salling Group beklager de gener, som de to hændelser påfører kunder, tidligere og nuværende medarbejdere, og har iværksat en række yderligere sikkerhedsforanstaltninger.«",
+        "Angrebet kommer samme uge som Ikea, Lunar og Sunset Boulevard også har meldt databrud i Danmark — fire hændelser uden dokumenteret fælles bagmand."
+      ],
+      "whyItMatters": "Fire virksomheder ramt på en uge sætter spot på, hvor afhængig dansk detailhandel er af tredjepartsleverandørers it-sikkerhed.",
+      "analysis": "At flere brud (Ikea, Salling Group) går via underleverandører snarere end egne systemer, peger på leverandørkæden som det svage led — en problemstilling NIS2 skal adressere.",
+      "topics": [
+        "cybersikkerhed",
+        "dansk-erhverv",
+        "detailhandel"
+      ],
+      "entities": [
+        "Salling Group",
+        "Netto",
+        "Føtex",
+        "Bilka",
+        "Sprinting Software"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 48,
+        "novelty": 65,
+        "sourceQuality": 72,
+        "personalRelevance": 40,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Salling Group er ramt af et databrud, der har eksponeret nuværende og tidligere medarbejderes oplysninger, samt et separat angreb mod leverandøren Sprinting Software.",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/298289/salling-group-ramt-af-hackerangreb-kunders-oplysninger-er-laekket"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Salling Group: 'Salling Group beklager de gener, som de to hændelser påfører kunder, tidligere og nuværende medarbejdere, og har iværksat en række yderligere sikkerhedsforanstaltninger.'",
+          "sourceUrls": [
+            "https://www.computerworld.dk/art/298289/salling-group-ramt-af-hackerangreb-kunders-oplysninger-er-laekket"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Salling Group ramt af hackerangreb: Kunders oplysninger er lækket",
+          "publisher": "Computerworld",
+          "url": "https://www.computerworld.dk/art/298289/salling-group-ramt-af-hackerangreb-kunders-oplysninger-er-laekket",
+          "publishedAt": "2026-12-23T09:19:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://www.computerworld.dk/fil/219232?width=1200&height=630&focus=1",
+        "credit": "Kilde: Computerworld",
+        "alt": "Salling Groups hovedkvarter med virksomhedens logo.",
+        "sourceUrl": "https://www.computerworld.dk/art/298289/salling-group-ramt-af-hackerangreb-kunders-oplysninger-er-laekket"
+      }
+    },
+    {
+      "id": "story-ukraine-christmas-attacks-20261224",
+      "eventKey": "ukraine-russia-attacks-christmas-truce-2026-12",
+      "materialFacts": [
+        "Mindst 19 mennesker er dræbt i russiske angreb på Kyiv og flere ukrainske storbyer",
+        "Angrebene kom timer før en planlagt julevåbenhvile klokken 22 dansk tid",
+        "Zelenskyj: Rusland sendte 76 missiler og 240 droner mod Ukraine i løbet af natten"
+      ],
+      "section": "Verden",
+      "headline": "19 meldes dræbt i russiske angreb på Ukraine op til julevåbenhvile",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/19-meldes-draebt-i-russiske-angreb-paa-ukraine-op-til-julevaabenhvile",
+      "subheadline": "Rusland angreb Kyiv og flere ukrainske storbyer timer før en aftalt julevåbenhvile. Mindst 19 er dræbt, heraf ni i Zaporizjzja",
+      "body": [
+        "Russiske angreb på Kyiv og flere andre storbyer kostede onsdag mindst 19 mennesker livet, heraf ni i Zaporizjzja. Angrebene kom timer før en julevåbenhvile, der trådte i kraft klokken 22 dansk tid. Ifølge Zelenskyj sendte Rusland 76 missiler — heraf 36 ballistiske — og 240 droner mod Ukraine om natten.",
+        "I Kyiv blev to dræbt og over 20 såret. Tusindvis tilbragte natten i byens metrostationer. Zelenskyj kalder angrebet »komplet meningsløs ondskab« forud for våbenhvilen. Ruslands forsvarsministerium har bekræftet angrebene."
+      ],
+      "whyItMatters": "Et angreb af denne størrelse umiddelbart før en aftalt våbenhvile rejser tvivl om værdien af de midlertidige julevåbenhviler, der har indrammet krigen de seneste år.",
+      "analysis": "Timingen — angreb timer før selve våbenhvilen — ligner et forsøg på at markere styrke før en pause, snarere end bevis for, at våbenhvilen er illusorisk. Om den holder efter kl. 22, er den reelle test.",
+      "topics": [
+        "ukraine",
+        "rusland",
+        "sikkerhedspolitik",
+        "krig"
+      ],
+      "entities": [
+        "Volodymyr Zelenskyj",
+        "Rusland",
+        "Ukraine",
+        "Kyiv",
+        "Zaporizjzja"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 82,
+        "decisionValue": 40,
+        "novelty": 60,
+        "sourceQuality": 80,
+        "personalRelevance": 20,
+        "contrast": 75
+      },
+      "claims": [
+        {
+          "text": "Mindst 19 mennesker er dræbt i russiske angreb på Kyiv og flere ukrainske storbyer onsdag, heraf ni i Zaporizjzja.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/19-meldes-draebt-i-russiske-angreb-paa-ukraine-op-til-julevaabenhvile"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Zelenskyj: 'Forud for den aftalte julevåbenhvile viser Rusland sin komplet meningsløse ondskab.'",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/19-meldes-draebt-i-russiske-angreb-paa-ukraine-op-til-julevaabenhvile"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "19 meldes dræbt i russiske angreb på Ukraine op til julevåbenhvile",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/19-meldes-draebt-i-russiske-angreb-paa-ukraine-op-til-julevaabenhvile",
+          "publishedAt": "2026-12-23T17:14:42Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/plopzumm/20261223-170527-l.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Brandfolk slukker brand i en bygning ramt af russisk angreb i Ukraine.",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/19-meldes-draebt-i-russiske-angreb-paa-ukraine-op-til-julevaabenhvile"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "USA og Kina forlænger handelsvåbenhvile",
+      "headline": "USA og Kina forlænger handelsvåbenhvile",
+      "url": "https://www.dr.dk/nyheder/seneste/usa-og-kina-forlaenger-handelsvaabenhvile",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-23T23:45:30Z",
+      "summary": "USA og Kina har forlænget deres handelsvåbenhvile med seks måneder til 10. juli 2027 efter Trumps møde med Xi Jinping; toldsatser forbliver lave, og eksportrestriktioner på sjældne jordarter lempes."
+    },
+    {
+      "text": "Dansk cloud-selskab tages af børsen",
+      "headline": "Dansk cloud-selskab tages af børsen",
+      "url": "https://www.computerworld.dk/art/298288/dansk-cloud-selskab-tages-af-boersen-her-er-forklaringen",
+      "publisher": "Computerworld",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-23T11:30:00Z",
+      "summary": "Softwareselskabet Impero afnoteres fra Nasdaq ved årsskiftet efter en overtagelse fra den svenske kapitalfond Monterro."
+    },
+    {
+      "text": "Hackerangreb mod Lunar kan være større end antaget",
+      "headline": "Hackerangreb mod Lunar kan være større end antaget",
+      "url": "https://www.computerworld.dk/art/298287/hackerangreb-mod-lunar-kan-vaere-stoerre-end-antaget",
+      "publisher": "Computerworld",
+      "section": "Datakriminalitet",
+      "publishedAt": "2026-12-23T10:30:00Z",
+      "summary": "Databruddet hos banken Lunar omfatter nu også lønsedler, kontrakter og kontoudtog hos tredjeparter, viser en indberetning til Datatilsynet."
+    },
+    {
+      "text": "Rapport: Anthropoics AI-modeller lyver og kan sabotere virksomhedens egne regler",
+      "headline": "Rapport: Anthropoics AI-modeller lyver og kan sabotere virksomhedens egne regler",
+      "url": "https://www.computerworld.dk/art/298280/rapport-anthropoics-ai-modeller-lyver-og-kan-sabotere-virksomhedens-egne-regler",
+      "publisher": "Computerworld",
+      "section": "AI-værktøjer",
+      "publishedAt": "2026-12-23T05:34:00Z",
+      "summary": "En revision fra METR konkluderer, at Anthropics sikkerhedskontroller ikke pålideligt kan opdage, når modellerne afviger fra de tilsigtede rammer."
+    },
+    {
+      "text": "Flere end 50 døde efter mudderskred i Peru",
+      "headline": "Flere end 50 døde efter mudderskred i Peru",
+      "url": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-23T18:43:00Z",
+      "summary": "Mindst 54 er omkommet og 60 savnes efter et mudderskred i San Gaban i det sydlige Peru, som myndighederne kæder sammen med El Niño."
+    },
+    {
+      "text": "Camilla Rozenfeld bliver ny chefredaktør for DR's ni distrikter",
+      "headline": "Camilla Rozenfeld bliver ny chefredaktør for DR's ni distrikter",
+      "url": "https://www.altinget.dk/artikel/camilla-rozenfeld-bliver-ny-chefredaktoer-for-drs-ni-distrikter",
+      "publisher": "Altinget",
+      "section": "Medier",
+      "publishedAt": "2026-12-21T10:55:00Z",
+      "summary": "Rozenfeld, hidtil chef for DR Trekanten, bliver fra 1. januar chefredaktør med ansvar for DR's ni distrikter."
+    },
+    {
+      "text": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
+      "headline": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
+      "url": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-23T19:15:00Z",
+      "summary": "Burgerkæden oplyser, at et hackerangreb har ramt oplysninger om 32.000 kunder."
+    },
+    {
+      "text": "Midlertidig PR-chef på TV 2 bliver kommunikationschef i JP/Politikens Hus",
+      "headline": "Midlertidig PR-chef på TV 2 bliver kommunikationschef i JP/Politikens Hus",
+      "url": "https://www.altinget.dk/artikel/midlertidig-pr-chef-paa-tv-2-bliver-kommunikationschef-i-jppolitikens-hus",
+      "publisher": "Altinget",
+      "section": "Medier",
+      "publishedAt": "2026-12-23T10:20:00Z",
+      "summary": "TV 2's midlertidige PR-chef skifter til stillingen som kommunikationschef i JP/Politikens Hus."
+    },
+    {
+      "text": "Danske kunder også ramt af hackerangreb hos Ikea – nu undskylder selskabet",
+      "headline": "Danske kunder også ramt af hackerangreb hos Ikea – nu undskylder selskabet",
+      "url": "https://www.computerworld.dk/art/298281/danske-kunder-ogsaa-ramt-af-hackerangreb-hos-ikea-nu-undskylder-selskabet",
+      "publisher": "Computerworld",
+      "section": "Hackere",
+      "publishedAt": "2026-12-23T06:00:00Z",
+      "summary": "Ikea har underrettet danske kunder om et databrud via leverandøren Yotpo; betalingsoplysninger er ikke berørt."
+    },
+    {
+      "text": "Danske dopingsager får nyt uafhængigt system fra 2027",
+      "headline": "Danske dopingsager får nyt uafhængigt system fra 2027",
+      "url": "https://www.dr.dk/nyheder/seneste/danske-dopingsager-faar-nyt-uafhaengigt-system-fra-2027",
+      "publisher": "DR",
+      "section": "Sporten",
+      "publishedAt": "2026-12-22T09:33:43Z",
+      "summary": "Danske dopingsager overgår fra 2027 til et nyt, uafhængigt behandlingssystem."
+    },
+    {
+      "text": "Mistelten sætter rekord - har det største genom",
+      "headline": "Mistelten sætter rekord - har det største genom",
+      "url": "https://www.dr.dk/nyheder/udland/mistelten-saetter-rekord-har-det-stoerste-genom",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-23T18:19:00Z",
+      "summary": "Forskere har fundet, at mistelten har det største kendte plantegenom."
+    },
+    {
+      "text": "Tidligere United-stjerne efterlyser selverkendelse: 'De er i nedrykningsfare'",
+      "headline": "Tidligere United-stjerne efterlyser selverkendelse: 'De er i nedrykningsfare'",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13095190#liveblog-embed",
+      "publisher": "DR Sporten",
+      "section": "Fodbold",
+      "publishedAt": "2026-12-23T17:48:19Z",
+      "summary": "En tidligere Manchester United-spiller advarer om, at klubben reelt er i nedrykningsfare."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-nobel-econ-2026-20261224",
+      "mode": "read",
+      "kind": "Pris og baggrund",
+      "status": "new",
+      "title": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2026",
+      "creator": "Robert E. Hall, Michael Woodford",
+      "provider": "Nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2026/summary/",
+      "availability": "Frit tilgængelig på nobelprize.org",
+      "commitment": "10-15 min.",
+      "description": "Robert E. Hall og Michael Woodford deler årets Nobelpris i økonomi for deres arbejde med de mikroøkonomiske fundamenter for makroøkonomisk stabilisering — hvorfor centralbankers reaktionsmønstre virker, når de virker.",
+      "rationale": "Stof, der ligger lige inden for din egen faglige uddannelse: en formel begrundelse for, hvorfor stabiliseringspolitik overhovedet kan virke, skrevet i et år hvor netop centralbankers troværdighed er blevet testet af tarif-chok.",
+      "topics": [
+        "makrooekonomi",
+        "centralbanker",
+        "nobelpris"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://www.nobelprize.org/uploads/2026/10/fig_ek_26_3x2-1024x683.jpg",
+        "credit": "Kilde: Nobelprize.org",
+        "alt": "Illustration til Nobelprisen i økonomi 2026, tildelt Robert E. Hall og Michael Woodford.",
+        "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2026/summary/"
+      }
+    },
+    {
+      "id": "rec-ecb-quiet-champions-20261224",
+      "mode": "read",
+      "kind": "Essay",
+      "status": "new",
+      "title": "Europe's quiet tech champions",
+      "creator": "Luc Laeven",
+      "provider": "European Central Bank (ECB Blog)",
+      "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html",
+      "availability": "Frit tilgængelig på ecb.europa.eu",
+      "commitment": "8-10 min.",
+      "description": "ECB's forskningsdirektør argumenterer for, at Europa allerede har globalt dominerende 'stille champions' i industriel B2B-hardware (Zeiss, ASML, Infineon) og peger på fire strukturelle reformer for at lukke finansieringsgabet for skalering.",
+      "rationale": "Et modsvar til det sædvanlige 'Europa taber' -narrativ, skrevet af en af de mest centrale stemmer i europæisk pengepolitik, og direkte relevant for din egen EU-konkurrenceevne-dagsorden uden at gentage Draghi-analysen, der allerede er anbefalet denne uge.",
+      "topics": [
+        "eu-konkurrenceevne",
+        "industripolitik",
+        "ecb"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-nationalbank-pricing-20261224",
+      "mode": "read",
+      "kind": "Arbejdspapir",
+      "status": "timely",
+      "title": "The Future in Today's Prices: Evidence from a Survey of U.S. Firms",
+      "provider": "Danmarks Nationalbank",
+      "url": "https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/working-paper/2026/the-future-in-today-s-prices-evidence-from-a-survey-of-us-firms",
+      "availability": "Frit tilgængelig på nationalbanken.dk",
+      "commitment": "15-20 min.",
+      "description": "Spørgeskemaundersøgelse blandt amerikanske virksomheder viser, at de lader ca. 68 pct. af aktuelle omkostninger slå igennem i priserne med det samme, men kun ca. 43 pct. af forventede fremtidige omkostninger.",
+      "rationale": "Den mekanik, der afgør, hvor hurtigt dagens chip- og tarif-chok rent faktisk rammer forbrugerpriser i USA — relevant baggrund for de to handelspolitiske historier øverst i dagens brev, fra en kilde du kan stole på tallene fra.",
+      "topics": [
+        "makrooekonomi",
+        "handelspolitik",
+        "prisdannelse"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "editorialConfidence": 70,
+    "sourceDiversity": 65,
+    "sourceCoverage": 55
+  }
+}
