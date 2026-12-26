@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-26",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:41:32.597Z",
+  "readingMinutes": 11,
+  "title": "Thomas' Nyheder",
+  "dek": "Mistanke om dansk chip-smugleri til Kina, et nordisk opråb mod handelsbarrierer, og hvad medicinalindustrien betyder for dansk eksport — plus Næstved, Manchester United og Clara Tauson.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-chip-reexport-hk-20261226",
+      "eventKey": "dk-chip-reeksport-hongkong-mistanke-2026-12",
+      "materialFacts": [
+        "Dansk elektronikeksport til Hongkong op ca. 36 gange i 2026 ift. hele 2025, til 209,8 mio. kr.",
+        "DI's seniorchefkonsulent kalder tallene bekymrende og peger på risiko for omgåelse af amerikansk eksportkontrol",
+        "Udenrigsministeriet, Erhvervsministeriet og Toldstyrelsen har ikke svaret substantielt"
+      ],
+      "section": "Erhverv",
+      "headline": "Mistanke om at Danmark bliver brugt til at smugle chips til Kina. Dansk Industri kalder det bekymrende",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende",
+      "subheadline": "Dansk elektronikeksport til Hongkong er mangedoblet i år, og Dansk Industri frygter, at Danmark bruges som mellemstation til at omgå amerikansk chipkontrol.",
+      "body": [
+        "Danmarks eksport af elektronik til Hongkong er ifølge Danmarks Statistik vokset omkring 36 gange i år sammenlignet med hele 2025 og nåede 209,8 mio. kr. i de første ti måneder. Det kommer, efter Financial Times i december har udpeget Danmark som en mulig omvej for amerikanske AI-chips på vej mod Kina, hvor Washingtons eksportkontrol forbyder direkte salg.",
+        "Dansk Industris seniorchefkonsulent for international handel, Peter Bay Kirkegaard, siger til DR, at det kan tænkes, nogen forsøger at omgå de amerikanske regler via et tredjeland, og at tallene er bekymrende, fordi dansk erhvervsliv lever af amerikanernes tillid. Udenrigsministeriet, Erhvervsministeriet og Toldstyrelsen har ikke svaret substantielt på, om sagen undersøges."
+      ],
+      "whyItMatters": "Adgangen til det amerikanske marked for dansk erhvervsliv hviler på, at Washington stoler på danske eksportregler. Et par useriøse aktører kan koste langt mere end deres egen eksport.",
+      "analysis": "Kirkegaard understreger selv, at tallene kun rejser en mistanke — ingen myndighed har bekræftet et brud, og stigningen kan også skyldes prisstigninger eller chips, der ikke er omfattet af kontrollen. Timingen falder dog sammen med USA's nye, strammere chipkontrol over for Kina.",
+      "topics": [
+        "eu-us-handel",
+        "eksportkontrol",
+        "dansk-industri",
+        "kina"
+      ],
+      "entities": [
+        "Dansk Industri",
+        "Peter Bay Kirkegaard",
+        "Danmarks Statistik",
+        "Hongkong",
+        "Kina",
+        "USA"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 78,
+        "decisionValue": 74,
+        "novelty": 70,
+        "sourceQuality": 78,
+        "personalRelevance": 95,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Dansk elektronikeksport til Hongkong steg ca. 36 gange i de første ti måneder af 2026 ift. hele 2025, til 209,8 mio. kr.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "DI's Peter Bay Kirkegaard kalder tallene bekymrende og peger på risiko for omgåelse af amerikansk eksportkontrol via et tredjeland",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mistanke om at Danmark bliver brugt til at smugle chips til Kina. Dansk Industri kalder det bekymrende",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende",
+          "publishedAt": "2026-12-23T19:44:00.000Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/rdib4zmu/topbillede-kina-danmark_top.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Illustration: elektronik sendt fra Danmark videre mod Kina, mens USA skærper sin chipkontrol.",
+        "sourceUrl": "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende"
+      }
+    },
+    {
+      "id": "story-eksport-pharma-20261226",
+      "eventKey": "dansk-eksport-oktober-medicinal-2026-12",
+      "materialFacts": [
+        "Dansk eksport steg 0,4 pct. i oktober; vareeksport -2,7 pct., tjenesteeksport +4,8 pct.; +7,8 pct. over 10 måneder",
+        "3. kvartals BNP-vækst på 0,9 pct. var primært drevet af medicinalindustrien; ex-medicinal BVT-vækst kun 0,7 pct. mod 1,0 pct. samlet"
+      ],
+      "section": "Økonomi",
+      "headline": "Dansk eksport i oktober 2026",
+      "primarySourceUrl": "https://um.dk/trade-council/nyheder/eksporttal/dansk-eksport-i-oktober-2026/",
+      "subheadline": "Eksporten steg i oktober, men væksten i dansk økonomi hviler tungt på medicinalindustrien — uden den var tredje kvartals BNP-vækst næsten halveret.",
+      "body": [
+        "Danmarks samlede eksport af varer og tjenester steg 0,4 pct. i oktober i forhold til september, viser tal fra Udenrigsministeriets Trade Council. Vareeksporten faldt 2,7 pct., tjenesteeksporten steg 4,8 pct. Over de første ti måneder af 2026 er eksporten steget 7,8 pct.",
+        "Samtidig har Økonomisk Ugebrev opgjort 3. kvartals BNP-vækst til 0,9 pct. — men uden medicinalindustrien var værditilvæksten kun steget 0,7 pct. mod 1,0 pct. samlet. Medicinalindustrien var hoveddrivkraften bag industriens fremgang."
+      ],
+      "whyItMatters": "Når én sektor — i praksis Novo Nordisk — driver en stor del af eksport og vækst, bliver dansk økonomi mere følsom over for selskabets udsving end over for den brede konjunktur.",
+      "analysis": "Eksporten til EU27 er også vokset bredt, trukket af Tyskland, Sverige og Nederlandene. Men når væksten uden medicinal næsten halveres, hører det tal med i enhver vurdering af eksportens robusthed.",
+      "topics": [
+        "dansk-oekonomi",
+        "eksport",
+        "medicinalindustri"
+      ],
+      "entities": [
+        "Udenrigsministeriet",
+        "Danmarks Statistik",
+        "Novo Nordisk",
+        "Økonomisk Ugebrev"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 65,
+        "novelty": 50,
+        "sourceQuality": 82,
+        "personalRelevance": 92,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Dansk eksport steg 0,4 pct. i oktober ift. september; vareeksport -2,7 pct., tjenesteeksport +4,8 pct.; +7,8 pct. over de første ti måneder af 2026",
+          "sourceUrls": [
+            "https://um.dk/trade-council/nyheder/eksporttal/dansk-eksport-i-oktober-2026/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "3. kvartals BNP-vækst på 0,9 pct. var primært drevet af medicinalindustrien; uden den var BVT-væksten 0,7 pct. mod 1,0 pct. samlet",
+          "sourceUrls": [
+            "https://ugebrev.dk/flashnews/bnp-vaekst-paa-09-pct-i-tredje-kvartal/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dansk eksport i oktober 2026",
+          "publisher": "Udenrigsministeriet (Trade Council)",
+          "url": "https://um.dk/trade-council/nyheder/eksporttal/dansk-eksport-i-oktober-2026/",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "kind": "primary"
+        },
+        {
+          "title": "BNP-vækst på 0,9 pct. i tredje kvartal",
+          "publisher": "Økonomisk Ugebrev",
+          "url": "https://ugebrev.dk/flashnews/bnp-vaekst-paa-09-pct-i-tredje-kvartal/",
+          "publishedAt": "2026-12-22T07:49:39.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://um.dk/media/1yffdoxy/um_eksport-roed-1.png?width=1200&height=630&v=1dd3ae986d04510",
+        "credit": "Kilde: Udenrigsministeriet (Trade Council)",
+        "alt": "Dansk eksport i oktober 2026",
+        "sourceUrl": "https://um.dk/trade-council/nyheder/eksporttal/dansk-eksport-i-oktober-2026/"
+      }
+    },
+    {
+      "id": "story-nordiske-barrierer-20261226",
+      "eventKey": "nordiske-erhvervsorg-barrierer-opraab-2026-12",
+      "materialFacts": [
+        "Syv nordiske erhvervsorganisationer (130.000 medlemsvirksomheder) opfordrer til fjernelse af nordiske grænsehindringer",
+        "Ca. en tredjedel af medlemmerne oplever vanskeligheder ved ekspansion til nabolande",
+        "Harmoniseret EU-implementering i Norden vurderes at kunne løfte BNP 1-2 pct."
+      ],
+      "section": "EU & Erhverv",
+      "headline": "Fælles opråb: \"Fjern de nordiske barrierer\"",
+      "primarySourceUrl": "https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/12/fjern-de-nordiske-barrierer",
+      "subheadline": "Syv nordiske erhvervsorganisationer med 130.000 medlemsvirksomheder opfordrer i fællesskab regeringerne til at fjerne barrierer for handel og arbejdskraft på tværs af Norden.",
+      "body": [
+        "Syv nordiske erhvervsorganisationer med 130.000 medlemsvirksomheder — bl.a. Dansk Industri, Dansk Arbejdsgiverforening, NHO og Svenskt Näringsliv — har sendt et fælles opråb til de nordiske regeringer om at fjerne grænsehindringer.",
+        "Omkring en tredjedel af virksomhederne oplever vanskeligheder ved ekspansion til nabolande — uens produktkrav, administrative procedurer og digitale systemer går igen. Organisationerne vurderer, at harmoniseret EU-implementering i Norden kan løfte BNP 1-2 pct."
+      ],
+      "whyItMatters": "For en læser med et karriereliv i at fjerne handelsbarrierer i EU og USA er pointen skarp: barriererne sidder stadig internt i Norden, mellem lande der ellers regnes for hinandens nemmeste markeder.",
+      "analysis": "Opråbet har ingen selvstændig retsvirkning. Men med 130.000 virksomheder bag og et 1-2 pct.-skøn er det mere end symbolik — det lægger pres på et regeringsinitiativ, organisationerne selv henviser til.",
+      "topics": [
+        "eu-konkurrenceevne",
+        "det-indre-marked",
+        "dansk-industri",
+        "norden"
+      ],
+      "entities": [
+        "Dansk Industri",
+        "NHO",
+        "Svenskt Näringsliv",
+        "Dansk Arbejdsgiverforening",
+        "Lars Sandahl Sørensen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 58,
+        "novelty": 55,
+        "sourceQuality": 75,
+        "personalRelevance": 90,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Syv nordiske erhvervsorganisationer med 130.000 medlemsvirksomheder opfordrer i fællesskab til fjernelse af grænsehindringer",
+          "sourceUrls": [
+            "https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/12/fjern-de-nordiske-barrierer"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fælles opråb: \"Fjern de nordiske barrierer\"",
+          "publisher": "Dansk Industri",
+          "url": "https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/12/fjern-de-nordiske-barrierer",
+          "publishedAt": "2026-12-18T06:20:25.000Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://www.danskindustri.dk/globalassets/di-business/eubruxelles/nordiske-erhvervsledere-16-9-collage-belle-djerberg.png",
+        "credit": "Foto: Belle Djerberg / Dansk Industri",
+        "alt": "Collage af direktørerne for de syv nordiske erhvervsorganisationer bag det fælles opråb, bl.a. Dansk Industris Lars Sandahl Sørensen.",
+        "sourceUrl": "https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/12/fjern-de-nordiske-barrierer"
+      }
+    },
+    {
+      "id": "story-tuekaer-energipark-20261226",
+      "eventKey": "nrgi-sampension-tuekaer-energipark-2026-12",
+      "materialFacts": [
+        "NRGi og Sampension har truffet endelig investeringsbeslutning for Energipark Tuekær ved Aalborg",
+        "Anlægget får 15 Vestas-vindmøller og 77 hektar solceller og bliver Danmarks største hybridpark",
+        "Der er søgt om et 60 MW batterianlæg på samme areal"
+      ],
+      "section": "Energi",
+      "headline": "NRGi og Sampension investerer milliardbeløb i nordjysk energipark",
+      "primarySourceUrl": "https://www.doi.dk/vindkraft/artikel/nrgi-og-sampension-investerer-milliardbeloeb-i-nordjysk-energipark",
+      "subheadline": "NRGi og pensionsselskabet Sampension har truffet endelig investeringsbeslutning om, hvad der bliver Danmarks største hybride energianlæg ved Aalborg.",
+      "body": [
+        "NRGi Renewables og pensionsselskabet Sampension har truffet endelig investeringsbeslutning om Energipark Tuekær ved Aalborg — en investering, parterne kun betegner som 'i milliardklassen'.",
+        "Parken bliver efter planen Danmarks største hybrid-energianlæg: 15 vindmøller fra Vestas kombineret med 77 hektar solceller. Der er desuden søgt om tilladelse til et 60 MW batterianlæg på samme areal."
+      ],
+      "whyItMatters": "Det er et pensionsselskab og en lokal energikoncern, der reelt finansierer den grønne omstilling her — ikke staten. Det billede er mere sigende end endnu en politisk hensigtserklæring.",
+      "analysis": "Det nøjagtige milliardbeløb er ikke oplyst af nogen af parterne, kun størrelsesordenen. Det konkrete er omfanget: 15 møller, 77 hektar sol og et batterianlæg til lagring, samlet ét sted.",
+      "topics": [
+        "energi",
+        "groen-omstilling",
+        "investering"
+      ],
+      "entities": [
+        "NRGi",
+        "Sampension",
+        "Vestas",
+        "Aalborg",
+        "Tuekær"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 60,
+        "novelty": 58,
+        "sourceQuality": 70,
+        "personalRelevance": 70,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "NRGi og Sampension har truffet endelig investeringsbeslutning om Energipark Tuekær; 15 Vestas-møller plus 77 hektar solceller",
+          "sourceUrls": [
+            "https://www.doi.dk/vindkraft/artikel/nrgi-og-sampension-investerer-milliardbeloeb-i-nordjysk-energipark"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NRGi og Sampension investerer milliardbeløb i nordjysk energipark",
+          "publisher": "DOI (Danish Offshore Industry)",
+          "url": "https://www.doi.dk/vindkraft/artikel/nrgi-og-sampension-investerer-milliardbeloeb-i-nordjysk-energipark",
+          "publishedAt": "2026-12-15T08:31:00.000Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://www.doi.dk/images/social/mejlgade.jpg",
+        "credit": "Kilde: DOI (Danish Offshore Industry)",
+        "alt": "NRGi og Sampension investerer milliardbeløb i nordjysk energipark",
+        "sourceUrl": "https://www.doi.dk/vindkraft/artikel/nrgi-og-sampension-investerer-milliardbeloeb-i-nordjysk-energipark"
+      }
+    },
+    {
+      "id": "story-naestved-uheld-20261226",
+      "eventKey": "naestved-tesla-husuheld-2026-12",
+      "materialFacts": [
+        "Syv 16-17-årige kørte natten til lørdag ind i et hus i Næstved",
+        "En er indlagt kritisk såret på Rigshospitalet",
+        "Den 17-årige fører er anholdt; vagtchefen oplyser, at politiet undersøger bl.a. om alkohol eller stoffer var involveret"
+      ],
+      "section": "Danmark",
+      "headline": "Syv teenagere kvæstet efter at have påkørt et hus i Næstved",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/syv-personer-kvaestet-efter-paakoersel-af-hus-i-naestved",
+      "subheadline": "En af de tilskadekomne er indlagt i kritisk tilstand, efter en bil med syv unge kørte ind i et hus natten til lørdag.",
+      "body": [
+        "En bil med syv unge mellem 16 og 17 år kørte natten til lørdag ind i et hus på Chr. Winthers Vej i Næstved. En af de tilskadekomne er indlagt i kritisk tilstand på Rigshospitalet, oplyser vagtchefen hos Sydsjællands og Lolland-Falsters Politi, Morten Nielsen, til DR.",
+        "Vagtchefen fortæller, at politiet modtog anmeldelsen klokken 01.13, og at man ved ankomsten hurtigt konstaterede risiko for nedstyrtningsfare i huset, hvorfor beboerne blev evakueret. Familien i huset kom ikke til skade. Den 17-årige fører er anholdt."
+      ],
+      "whyItMatters": "Politiet undersøger blandt andet, om alkohol eller stoffer var involveret — sagen rejser igen spørgsmålet om, hvor kraftige biler helt unge, nye bilister bør have adgang til.",
+      "analysis": "Politiet efterlyser vidner, der har set en sort Tesla i området forud for ulykken. Ingen forbindelse er fundet mellem føreren og huset, bilen kørte ind i.",
+      "topics": [
+        "danmark",
+        "trafik",
+        "kriminalitet"
+      ],
+      "entities": [
+        "Næstved",
+        "Morten Nielsen",
+        "Sydsjællands og Lolland-Falsters Politi"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 20,
+        "novelty": 85,
+        "sourceQuality": 80,
+        "personalRelevance": 25,
+        "contrast": 70
+      },
+      "claims": [
+        {
+          "text": "Syv 16-17-årige kørte natten til lørdag ind i et hus på Chr. Winthers Vej i Næstved; en er kritisk såret",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/syv-personer-kvaestet-efter-paakoersel-af-hus-i-naestved"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Syv teenagere kvæstet efter at have påkørt et hus i Næstved",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/syv-personer-kvaestet-efter-paakoersel-af-hus-i-naestved",
+          "publishedAt": "2026-12-26T04:28:53.000Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/jsib5vfn/20261226-033831-l-4096x2731ma.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Bilen efter ulykken ses inde i husets overdækkede terrasse i Næstved.",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/syv-personer-kvaestet-efter-paakoersel-af-hus-i-naestved"
+      }
+    },
+    {
+      "id": "story-manutd-20261226",
+      "eventKey": "manutd-sidste-plads-jul-2026-12",
+      "materialFacts": [
+        "Manchester United ligger sidst i Premier League juleaften for første gang i 90 år",
+        "I 30 af 34 tidligere sæsoner er sidsteplads-holdet til jul efterfølgende rykket ned",
+        "Pochettino kalder en bundplacering ved sæsonslut en katastrofe; Fernandes afviser nedrykning"
+      ],
+      "section": "Sport",
+      "headline": "Trist statistik truer: - En katastrofe, siger United-træner",
+      "primarySourceUrl": "https://sport.tv2.dk/fodbold/2026-12-24-trist-statistik-truer-en-katastrofe-siger-united-traener",
+      "subheadline": "Manchester United ligger sidst i Premier League juleaften for første gang i 90 år — statistikken er ildevarslende.",
+      "body": [
+        "Manchester United ligger sidst i Premier League juleaften for første gang i 90 år. Statistikken er ildevarslende: i 30 af de seneste 34 sæsoner er sidsteplads-holdet til jul efterfølgende rykket ned.",
+        "'Når man ligger blandt de tre sidste hold, er det en katastrofe,' siger manager Mauricio Pochettino, mens anfører Bruno Fernandes afviser nedrykning: 'Jeg er sikker på, vi ikke havner under stregen.' Gary Neville peger på, at klubben har ligaens næstdårligste defensiv og har brug for to forsvarsspillere i januar."
+      ],
+      "whyItMatters": "Fire sæsoner er et sidsteplads-hold dog sluppet for nedrykning — Wolverhampton gjorde det for fire år siden — så statistikken er en advarsel, ikke en dom.",
+      "analysis": "United står foran afgørende kampe mod Nottingham Forest, Sunderland og Newcastle samt en udebanetur til Brighton. De kampe afgør, om Pochettinos advarsel bliver en selvopfyldende profeti.",
+      "topics": [
+        "sport",
+        "fodbold",
+        "manchester-united"
+      ],
+      "entities": [
+        "Manchester United",
+        "Mauricio Pochettino",
+        "Bruno Fernandes",
+        "Gary Neville"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 15,
+        "novelty": 75,
+        "sourceQuality": 75,
+        "personalRelevance": 80,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Manchester United ligger sidst i Premier League juleaften for første gang i 90 år; i 30 af 34 tidligere sæsoner blev sidsteplads-holdet rykket ned",
+          "sourceUrls": [
+            "https://sport.tv2.dk/fodbold/2026-12-24-trist-statistik-truer-en-katastrofe-siger-united-traener"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Trist statistik truer: - En katastrofe, siger United-træner",
+          "publisher": "TV 2 Sport",
+          "url": "https://sport.tv2.dk/fodbold/2026-12-24-trist-statistik-truer-en-katastrofe-siger-united-traener",
+          "publishedAt": "2026-12-24T07:33:32.271Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/9/0/9/9099bba7-9df9-4534-8e6d-dc25d230362a?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MTg3LDE5OCwxMzMxLDc0OQ&s=66eb7d030be707af7a83ed11b16b115c",
+        "credit": "Kilde: TV 2",
+        "alt": "Manchester United-manager Mauricio Pochettino på sidelinjen.",
+        "sourceUrl": "https://sport.tv2.dk/fodbold/2026-12-24-trist-statistik-truer-en-katastrofe-siger-united-traener"
+      }
+    },
+    {
+      "id": "story-tauson-20261226",
+      "eventKey": "tauson-saesonopgoer-2026-reset",
+      "materialFacts": [
+        "Clara Tauson er faldet fra nr. 12 til nr. 56 på verdensranglisten i 2026",
+        "Hun fortæller, hun har lært at lytte mere til krop og team",
+        "Hun indleder 2027 ved United Cup sammen med Holger Rune den 2. januar"
+      ],
+      "section": "Sport",
+      "headline": "- Jeg skal lære at lytte, siger Tauson",
+      "primarySourceUrl": "https://sport.tv2.dk/tennis/2026-12-18-jeg-skal-laere-at-lytte-siger-tauson",
+      "subheadline": "Clara Tauson gør status efter et skade- og nederlagsplaget 2026 og ser frem mod en ny start ved United Cup med Holger Rune.",
+      "body": [
+        "Clara Tauson er faldet fra en 12.-plads til en 56.-plads på verdensranglisten efter et 2026 præget af nederlag og skader — et markant fald efter en stærk 2025-sæson, hvor hun slog flere af verdens bedste spillere.",
+        "'Jeg skal lære at lytte til folk, der siger, at det måske ikke er det rigtige for mig,' siger Tauson til TV 2 Sport. Hun fortæller, at hun for ofte pressede sig selv igennem turneringer, selvom kroppen ikke var klar, og at hun blandt andet har hentet inspiration hos Marta Kostyuk."
+      ],
+      "whyItMatters": "En 24-årig, der offentligt erkender at have presset for hårdt, er en anden historie end den sædvanlige sejrsfortælling — og mere brugbar, hvis den betyder et bedre 2027.",
+      "analysis": "Tauson indleder det nye år ved United Cup i Australien sammen med Holger Rune fra 2. januar. Om hendes nye tilgang til restitution holder i praksis, bliver første gang synligt dér, før de store turneringer for alvor begynder.",
+      "topics": [
+        "sport",
+        "tennis",
+        "danske-sportsfolk"
+      ],
+      "entities": [
+        "Clara Tauson",
+        "Holger Rune",
+        "Marta Kostyuk"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 40,
+        "decisionValue": 10,
+        "novelty": 65,
+        "sourceQuality": 75,
+        "personalRelevance": 75,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Clara Tauson er faldet fra en 12.-plads til en 56.-plads på verdensranglisten efter et 2026 præget af nederlag og skader",
+          "sourceUrls": [
+            "https://sport.tv2.dk/tennis/2026-12-18-jeg-skal-laere-at-lytte-siger-tauson"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "- Jeg skal lære at lytte, siger Tauson",
+          "publisher": "TV 2 Sport",
+          "url": "https://sport.tv2.dk/tennis/2026-12-18-jeg-skal-laere-at-lytte-siger-tauson",
+          "publishedAt": "2026-12-23T10:04:38.376Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/9/8/e/98e2c5f1-0070-4981-9c13-36d633296c52?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=Nzk5LDU0Niw3NTM4LDQyMzc&s=cb5bda520b90b15e6fc19f5a71dbb689",
+        "credit": "Kilde: TV 2",
+        "alt": "Clara Tauson til pressemøde.",
+        "sourceUrl": "https://sport.tv2.dk/tennis/2026-12-18-jeg-skal-laere-at-lytte-siger-tauson"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
+      "headline": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
+      "url": "https://www.dr.dk/nyheder/politik/kulturminister-om-ny-medieombudsmand-det-var-ikke-min-ide",
+      "publisher": "DR",
+      "section": "Politik",
+      "publishedAt": "2026-12-26T04:00:00.000Z",
+      "summary": "Kulturminister Zenia Stampe svarer på Facebook på hård kritik af den nye medieombudsmandslov, der fra 2027 pålægger influencere med over 15.000 følgere presselignende oplysningspligter. Justitia og Liberal Alliance kalder loven en overreaktion mod ytringsfriheden."
+    },
+    {
+      "text": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
+      "headline": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
+      "url": "https://www.dr.dk/nyheder/seneste/soestrene-grene-er-blevet-hacket",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-25T11:11:00.000Z",
+      "summary": "Et brud på webshoppens sikkerhed har eksponeret kunders mailadresser. Hverken kodeord, betalings- eller kreditkortoplysninger er berørt, oplyser kæden, der advarer om risiko for målrettet phishing."
+    },
+    {
+      "text": "Mand kørt ihjel ved Ranum - bilist er anholdt",
+      "headline": "Mand kørt ihjel ved Ranum - bilist er anholdt",
+      "url": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-25T08:58:42.000Z",
+      "summary": "En 31-årig mand blev fundet dræbt ved vejkanten på Ålevej nær Ranum juleaften. Bilisten blev anholdt cirka seks timer senere og er sigtet for uagtsomt manddrab, flugt fra et færdselsuheld og undladt hjælp."
+    },
+    {
+      "text": "Anklagemyndigheden anker dom mod to chauffører",
+      "headline": "Anklagemyndigheden anker dom mod to chauffører",
+      "url": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-anker-dom-mod-chauffoerer",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-25T14:13:47.000Z",
+      "summary": "Anklagemyndigheden anker to studenterkørsel-chaufførers frifindelse fra Glostrup Ret til Østre Landsret. Den ene sag involverer et kranieknust offer, den anden en passager ramt under en bro. Anklagemyndigheden ønsker fængselsstraf og konfiskation af køretøjerne."
+    },
+    {
+      "text": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
+      "headline": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
+      "url": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-25T17:33:37.000Z",
+      "summary": "EU har afvist 60,8 mio. kr. i dansk landbrugsstøtte pga. administrative fejl hos Styrelsen for Grøn Arealomlægning og Vandmiljø. Danmark dækker underskuddet ved at omdirigere midler fra vandløbs- og vådområdeprogrammer — del af et mønster, der har kostet 165 mio. kr. siden 2022."
+    },
+    {
+      "text": "Bakkens tidligere Pjerrot gennem 20 år er død",
+      "headline": "Bakkens tidligere Pjerrot gennem 20 år er død",
+      "url": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
+      "publisher": "DR",
+      "section": "Kultur",
+      "publishedAt": "2026-12-25T15:26:57.000Z",
+      "summary": "Kurt Flemming, der spillede Pjerrot på Dyrehavsbakken fra 1997 til 2019, er død efter længere tids sygdom, 74 år gammel."
+    },
+    {
+      "text": "Færre skyderier i Sverige",
+      "headline": "Færre skyderier i Sverige",
+      "url": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-25T10:17:57.000Z",
+      "summary": "Foreløbige tal viser ca. 71 skyderier i Sverige i 2026 mod ca. 140 i 2025 og næsten 400 ved toppen i 2022. 15 er dræbt og 22 såret i år, mod flere hundrede ofre tidligere år."
+    },
+    {
+      "text": "Teleselskab: Vi ringer mindre til jul, men bruger meget mere data",
+      "headline": "Teleselskab: Vi ringer mindre til jul, men bruger meget mere data",
+      "url": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-25T16:17:17.000Z",
+      "summary": "Telenor melder 50 pct. mere dataforbrug juleaften end for to år siden, mens antallet af opkald faldt 9 pct. — danskerne bruger ifølge selskabet telefonen til opskrifter, julemusik og video i stedet."
+    },
+    {
+      "text": "Ørsted sikrer sig retten til vindprojekt i Det Irske Hav",
+      "headline": "Ørsted sikrer sig retten til vindprojekt i Det Irske Hav",
+      "url": "https://www.doi.dk/vindkraft/artikel/oersted-sikrer-sig-retten-til-vindprojekt-i-det-irske-hav",
+      "publisher": "DOI",
+      "section": "Energi",
+      "publishedAt": "2026-12-17T13:41:00.000Z",
+      "summary": "Ørsted har vundet en ti-årig lejeaftale med Crown Estate for det op til 1,5 GW store vindområde Morgan i Det Irske Hav — en rettighed, ikke en endelig investeringsbeslutning."
+    },
+    {
+      "text": "Nordisk investeringsbank udlåner 261 mio. kr. til danske batteriprojekter",
+      "headline": "Nordisk investeringsbank udlåner 261 mio. kr. til danske batteriprojekter",
+      "url": "https://www.doi.dk/bess/artikel/nordisk-investeringsbank-udlaaner-261-mio-kr-til-danske-batteriprojekter",
+      "publisher": "DOI",
+      "section": "Energi",
+      "publishedAt": "2026-12-14T14:43:00.000Z",
+      "summary": "NIB låner 35 mio. euro (261 mio. kr.) til BMEDF ApS, der med EDF Power Solutions Denmark og BattMan Energy opfører fire batterilagringsanlæg med samlet 549 MWh kapacitet i Danmarks to elpriszoner."
+    },
+    {
+      "text": "Paris-Roubaix risikerer at blive rykket",
+      "headline": "Paris-Roubaix risikerer at blive rykket",
+      "url": "https://sport.tv2.dk/cykling/2026-12-24-paris-roubaix-risikerer-at-blive-rykket",
+      "publisher": "TV 2 Sport",
+      "section": "Sport",
+      "publishedAt": "2026-12-24T08:37:15.262Z",
+      "summary": "Klassikeren Paris-Roubaix 2027 kolliderer med det franske præsidentvalg, som kræver de samme veje og politistyrker. Amstel Gold Race-direktør Tom Dumoulin afviser at bytte dato, som det skete i 2022."
+    },
+    {
+      "text": "Pogacar-chef undrer sig over Vingegaards seneste påfund",
+      "headline": "Pogacar-chef undrer sig over Vingegaards seneste påfund",
+      "url": "https://www.dr.dk/sporten/cykling/pogacar-chef-undrer-sig-over-vingegaards-seneste-paafund",
+      "publisher": "DR Sporten",
+      "section": "Sport",
+      "publishedAt": "2026-12-21T13:42:00.000Z",
+      "summary": "Jonas Vingegaard fremhæver styrketræning som et nyt fokus for 2027, men UAE Team Emirates' chef påpeger, at Tadej Pogačar har gjort det samme i flere sæsoner allerede."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-louisiana-varo-20261226",
+      "mode": "experience",
+      "kind": "Museumsudstilling",
+      "status": "timely",
+      "title": "Remedios Varo",
+      "creator": "Remedios Varo",
+      "provider": "Louisiana Museum of Modern Art",
+      "url": "https://www.louisiana.dk/en/exhibition/remedios-varo/",
+      "availability": "Åben nu til 10. januar 2027 i Humlebæk. Billet via louisiana.dk.",
+      "commitment": "1-2 timer",
+      "description": "Louisianas første store europæiske retrospektiv af den spansk-mexicanske surrealist Remedios Varo (1908-1963): over 70 værker, der blander drømmebilleder med videnskabelig og alkymistisk præcision.",
+      "rationale": "Ren serendipitet uden for handels- og erhvervsstoffet: en kunstner, der byggede fantastiske maskiner og rejser på lærred, i en udstilling der lukker om to uger. Et solidt, veltilrettelagt formiddagsbesøg, og den slags oplevelse en travl kalender ellers sorterer fra.",
+      "topics": [
+        "kunst",
+        "serendipitet"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://louisiana.dk/wp-content/uploads/2026/05/untitled-1-of-2-huge_jpg-1.jpg",
+        "credit": "Foto: Louisiana Museum of Modern Art",
+        "alt": "Maleri af Remedios Varo: en skikkelse sejler i en fiskeformet båd gennem et drømmelandskab af pæle og vand.",
+        "sourceUrl": "https://www.louisiana.dk/en/exhibition/remedios-varo/"
+      }
+    },
+    {
+      "id": "rec-freakonomics-messias-20261226",
+      "mode": "listen",
+      "kind": "Podcast",
+      "status": "classic",
+      "title": "\"The Greatest Piece of Participatory Art Ever Created\"",
+      "creator": "Stephen Dubner",
+      "provider": "Freakonomics Radio",
+      "url": "https://freakonomics.com/podcast/the-greatest-piece-of-participatory-art-ever-created/",
+      "availability": "Frit tilgængelig podcast-episode, ca. 45 minutter.",
+      "commitment": "45 min",
+      "description": "Stephen Dubner rejser til Dublin og fortæller historien om Händels Messias — og om politologen Charles Kings påstand om, at det er \"det største stykke deltagende kunst, der nogensinde er skabt\".",
+      "rationale": "Et klassisk, grundigt fortalt stykke musikhistorie, der passer præcis til juledagene uden at handle om jul i sig selv — en pause fra handelspolitik, der stadig kræver noget af lytteren.",
+      "topics": [
+        "kultur",
+        "musikhistorie",
+        "serendipitet"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-di-admin-byrder-20261226",
+      "mode": "read",
+      "kind": "Analyse",
+      "status": "new",
+      "title": "Ni ud af ti virksomheder er udfordrede af administrative byrder",
+      "creator": "Asger Bjerg Pedersen",
+      "provider": "Dansk Industri",
+      "url": "https://www.danskindustri.dk/arkiv/analyser/2026/12/ni-ud-af-ti-virksomheder-er-udfordrede-af-administrative-byrder/",
+      "availability": "Frit tilgængelig på danskindustri.dk",
+      "commitment": "8 min",
+      "description": "DI's rundspørge blandt 453 virksomheder: 89 pct. oplever administrative byrder som en væsentlig udfordring, 80 pct. af de ramte melder om stigende omkostninger, og 74 pct. om øget arbejdspres.",
+      "rationale": "Det kvantitative modstykke til dagens Nordens-opråb: samme diagnose — administrative byrder — målt i egne tal frem for i en fælleserklæring. Relevant læsning for en, der har brugt en karriere på at argumentere præcis denne sag over for beslutningstagere.",
+      "topics": [
+        "eu-konkurrenceevne",
+        "dansk-industri",
+        "regulering"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-natbank-tale-20261226",
+      "mode": "read",
+      "kind": "Tale",
+      "status": "available",
+      "title": "Governor Christian Kettel Thomsen: Sound public finances and resilient banks give Denmark room to act in a crisis",
+      "creator": "Christian Kettel Thomsen",
+      "provider": "Danmarks Nationalbank",
+      "url": "https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/speeches/2026/governor-christian-kettel-thomsen-sound-public-finances-and-resilient-banks-give-denmark-room-to-act-in-a-crisis",
+      "availability": "Frit tilgængeligt talemanuskript på nationalbanken.dk",
+      "commitment": "7 min",
+      "description": "Nationalbankdirektørens tale fra Finans Danmarks årsmøde om, hvorfor Danmarks finanspolitiske styrke og bankrobusthed giver råderum til at handle i en krise — og hvorfor kapitalkrav skal holdes fast i gode tider.",
+      "rationale": "Den centralbank-vinkel på dansk økonomisk robusthed, der sjældent når forsiderne, fra manden der sidder med nøgletallene. Kort, præcist og uden pli for en læser, der kender materien.",
+      "topics": [
+        "makrooekonomi",
+        "dansk-oekonomi",
+        "finansiel-stabilitet"
+      ],
+      "isFeatured": false,
+      "image": {
+        "url": "https://www.nationalbanken.dk/media/1mkhjtr1/christian-kettel-thomsen-download2.jpg?rxy=0.580906148867314,0.5017448176032152&width=1200&height=630&v=1dd2e3d986a50d0&hmac=f9af6091858219f367ffeff0f2d0117d906c943179988fcb7a069939ded6bad1",
+        "credit": "Kilde: Danmarks Nationalbank",
+        "alt": "Nationalbankdirektør Christian Kettel Thomsen.",
+        "sourceUrl": "https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/speeches/2026/governor-christian-kettel-thomsen-sound-public-finances-and-resilient-banks-give-denmark-room-to-act-in-a-crisis"
+      }
+    }
+  ],
+  "quality": {
+    "importance": 58,
+    "decisionValue": 43,
+    "novelty": 65,
+    "sourceQuality": 76,
+    "personalRelevance": 75,
+    "contrast": 44
+  }
+}
