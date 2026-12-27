@@ -1,0 +1,721 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-27",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T05:46:47Z",
+  "readingMinutes": 10,
+  "title": "Thomas' Nyheder",
+  "dek": "Energinets 94 milliarder til elnettet, en ny kinesisk advarsel i chipkrigen, en forsinket datacenterstrategi - og en dansker øverst på verdensranglisten i badminton.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-energinet-elnetplan-2026-12-27",
+      "eventKey": "energinet-elnetplan-di-reaktion-2026-12",
+      "materialFacts": [
+        "Energinet fremlagde 17. december 2026 en plan for 14 projekter til i alt op mod 94 mia. kr. frem mod 2041.",
+        "DI's vicedirektør Troels Ranis opfordrer til én samlet politisk godkendelse af alle 14 projekter.",
+        "De første projekter er ifølge planen tidligst klar i 2036."
+      ],
+      "section": "Erhverv",
+      "headline": "DI: Ambitiøs elnetplan skal hurtigere i mål",
+      "primarySourceUrl": "https://via.ritzau.dk/pressemeddelelse/15356975/di-ambitios-elnetplan-skal-hurtigere-i-mal?lang=da",
+      "subheadline": "Energinet vil bruge op mod 94 milliarder kroner frem mod 2041 på at udbygge det danske elnet. Dansk Industri advarer om, at 14 enkeltgodkendelser kan forsinke hele planen.",
+      "body": [
+        "Energinet fremlagde 17. december en plan for 14 projekter til op mod 94 mia. kr. frem mod 2041, der skal styrke elnettet i hele Danmark. Planen følger en bred politisk aftale fra 9. december om at sikre et hurtigere elnet.",
+        "DI's vicedirektør Troels Ranis: »Energinet har gjort sit. Nu skal politikerne gøre deres. Det nytter ikke noget, at vi laver store og ambitiøse planer, hvis de bagefter sander til i godkendelser og bureaukrati.« Han vil have én samlet godkendelse af de 14 projekter frem for »14 forskellige politiske stopklodser«, og peger på, at de første først er klar i 2036."
+      ],
+      "whyItMatters": "Et utilstrækkeligt elnet bremser allerede investeringsbeslutninger og tilslutning af datacentre. Ti år fra plan til spadestik er, som Ranis selv siger, lang tid for en virksomhed, der skal vælge investeringssted.",
+      "analysis": "Sagen viser rollefordelingen, DI efterspørger: Det er ikke nok, at Energinet leverer en plan, hvis politik ikke leverer en beslutningsstruktur i samme tempo. Med datacenterstrategien samtidig udskudt til 2027 risikerer elnet-kapacitet at afgøre, hvor hurtigt Danmark tiltrækker ny industri.",
+      "image": {
+        "url": "https://via.ritzau.dk/data/images/public/5524343/15356975/935ae092-7186-4470-a9d5-6f2a49cf30d0-w_960.jpeg",
+        "credit": "Kilde: DI - Dansk Industri",
+        "alt": "Troels Ranis, vicedirektør i DI, opfordrer politikerne til hurtig og samlet godkendelse af Energinets elnetplan.",
+        "sourceUrl": "https://via.ritzau.dk/pressemeddelelse/15356975/di-ambitios-elnetplan-skal-hurtigere-i-mal?lang=da"
+      },
+      "topics": [
+        "erhverv",
+        "energi",
+        "di",
+        "regulering"
+      ],
+      "entities": [
+        "Energinet",
+        "Dansk Industri",
+        "Troels Ranis"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 78,
+        "decisionValue": 80,
+        "novelty": 65,
+        "sourceQuality": 80,
+        "personalRelevance": 92,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Energinet har fremlagt en plan for 14 nye 400 kV-projekter til i alt op mod 94 mia. kr. frem mod 2041.",
+          "sourceUrls": [
+            "https://via.ritzau.dk/pressemeddelelse/15356975/di-ambitios-elnetplan-skal-hurtigere-i-mal?lang=da",
+            "https://www.doi.dk/havenergi/artikel/energinet-vil-poste-94-milliarder-i-elnettet"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "DI's vicedirektør Troels Ranis opfordrer til én samlet politisk godkendelse af alle 14 projekter og siger, at de første projekter tidligst er klar i 2036.",
+          "sourceUrls": [
+            "https://via.ritzau.dk/pressemeddelelse/15356975/di-ambitios-elnetplan-skal-hurtigere-i-mal?lang=da"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "DI: Ambitiøs elnetplan skal hurtigere i mål",
+          "publisher": "DI - Dansk Industri (via Ritzau)",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15356975/di-ambitios-elnetplan-skal-hurtigere-i-mal?lang=da",
+          "publishedAt": "2026-12-17T11:09:13Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Energinet vil poste 94 milliarder i elnettet",
+          "publisher": "Danish Offshore Industry (doi.dk)",
+          "url": "https://www.doi.dk/havenergi/artikel/energinet-vil-poste-94-milliarder-i-elnettet",
+          "publishedAt": "2026-12-17T12:05:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-kina-brikkelov-2026-12-27",
+      "eventKey": "kina-varsler-mottiltak-brikkelov-2026-12",
+      "materialFacts": [
+        "Trump bekræftede 24. december 2026, at han vil underskrive en skærpet amerikansk eksportkontrollov for chips.",
+        "Kina advarer om 'kaos' i de globale forsyningskæder, men har endnu ikke meldt konkrete modtiltag ud.",
+        "EU's handelskammer i Kina advarer om, at europæiske selskaber kan blive fanget mellem amerikansk og kinesisk regulering."
+      ],
+      "section": "International handel",
+      "headline": "Kina varsler mottiltak mot USAs brikkelov",
+      "primarySourceUrl": "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov",
+      "subheadline": "Trump bekræfter, at han vil underskrive en skærpet amerikansk eksportlov for chips. Beijing advarer om 'kaos' i de globale forsyningskæder, mens EU's eget erhvervsliv frygter at blive fanget i midten.",
+      "body": [
+        "Torsdag sagde Donald Trump, at han vil underskrive en skærpet amerikansk eksportkontrollov for halvledere. Kinas handelsministerium advarer: Hvis loven træder i kraft, vil den uundgåeligt udløse massive forstyrrelser og kaos i forsyningskæderne - og USA må bære det fulde ansvar for det.",
+        "Advarslen kommer, efter USA og Kina forlængede handelsvåbenhvilen seks måneder. Nvidia kan miste 15-20 pct. af sit chipsalg; hollandske ASML kan tabe salg af mindre avancerede maskiner til Kina. EU's handelskammer der advarer generelt om, at medlemmer kan havne i klemme mellem amerikanske og kinesiske modtiltag."
+      ],
+      "whyItMatters": "Når Washington og Beijing skærper eksportregler, bliver europæiske teknologivirksomheder typisk de første, der må vælge side.",
+      "analysis": "Eskaleringen viser, hvor skrøbelig våbenhvilen er på et ladet område. For europæiske firmaer er risikoen ikke et direkte indgreb, men modstridende krav fra begge sider.",
+      "image": {
+        "url": "https://akamai.vgc.no/v2/images/0e0178b3-a90f-3419-95a2-97ae9b1658e4?fit=crop&h=675&upscale=true&w=1200&s=08a2cbd751a4a10104ab1e605017d640bb2c7981",
+        "credit": "Kilde: E24",
+        "alt": "Kinas præsident Xi Jinping og USA's præsident Donald Trump ved et møde i Kina tidligere i 2026.",
+        "sourceUrl": "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov"
+      },
+      "topics": [
+        "usa-kina",
+        "handel",
+        "tech",
+        "eu-handel"
+      ],
+      "entities": [
+        "Kina",
+        "USA",
+        "Donald Trump",
+        "Xi Jinping",
+        "Nvidia",
+        "ASML"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 65,
+        "novelty": 70,
+        "sourceQuality": 75,
+        "personalRelevance": 88,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Trump har bekræftet, at han vil underskrive en skærpet amerikansk eksportkontrollov for chips; Kina advarer om, at det vil udløse 'massive forstyrrelser og kaos' i forsyningskæderne.",
+          "sourceUrls": [
+            "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Nvidia kan i et værste fald miste 15-20 procent af sit chip-salg, og EU's handelskammer i Kina advarer om, at europæiske selskaber kan blive fanget mellem amerikansk og kinesisk regulering.",
+          "sourceUrls": [
+            "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kina varsler mottiltak mot USAs brikkelov",
+          "publisher": "E24",
+          "url": "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov",
+          "publishedAt": "2026-12-26T20:28:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-eu-staal-toldkvote-2026-12-27",
+      "eventKey": "eu-staal-toldkvote-opdatering-2026-12",
+      "materialFacts": [
+        "EU-Kommissionen offentliggjorde 18. december 2026 en permanent implementeringsretsakt for stål-toldkvoter på 18,3 mio. ton/år.",
+        "26 stålkategorier pålægges 50 pct. told ud over kvoten fra 1. januar 2027.",
+        "Omkring 80 pct. af EU's stålimport kommer fra lande med frihandelsaftaler."
+      ],
+      "section": "EU og handel",
+      "headline": "Commission updates EU steel tariff quota distribution",
+      "primarySourceUrl": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+      "subheadline": "EU-Kommissionen gør sin stål-toldkvote permanent fra 1. januar 2027, og cementerer dermed sin beskyttelse af stålsektoren mod global overkapacitet.",
+      "body": [
+        "Europa-Kommissionen offentliggjorde 18. december en retsakt om fordelingen af EU's stål-toldkvoter på 18,3 mio. ton/år. Retsakten pålægger 50 pct. told ud over kvoten på 26 kategorier og er - modsat sin midlertidige forgænger fra juni - ikke tidsbegrænset. Gælder fra 1. januar 2027.",
+        "Omkring 80 pct. af EU's stålimport kommer fra lande med frihandelsaftaler, og der er siden juni indgået principielle aftaler med tre yderligere partnere."
+      ],
+      "whyItMatters": "For danske eksportvirksomheder betyder den permanente kvote mere forudsigelighed end hasteløsningen fra juni.",
+      "analysis": "Sagen viser, hvordan EU vælger at cementere sin egen beskyttelse mod stål-overkapacitet permanent, mens den bredere handelsrelation med USA om stål- og aluminiumstold fortsat er uafklaret.",
+      "topics": [
+        "eu-handel",
+        "erhverv",
+        "regulering"
+      ],
+      "entities": [
+        "Europa-Kommissionen",
+        "EU"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 74,
+        "decisionValue": 70,
+        "novelty": 55,
+        "sourceQuality": 85,
+        "personalRelevance": 85,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "EU-Kommissionen har gjort fordelingen af sin stål-toldkvote på 18,3 mio. ton/år permanent fra 1. januar 2027, med 50 pct. told ud over kvoten på 26 kategorier.",
+          "sourceUrls": [
+            "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Omkring 80 pct. af EU's stålimport kommer fra lande med frihandelsaftaler, og der er siden juni 2026 indgået principielle aftaler med tre yderligere partnere.",
+          "sourceUrls": [
+            "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Commission updates EU steel tariff quota distribution",
+          "publisher": "European Commission",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+          "publishedAt": "2026-12-18T10:00:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-datacenter-plan-2026-12-27",
+      "eventKey": "datacenter-handlingsplan-forsinket-2026-12",
+      "materialFacts": [
+        "Den nationale handlingsplan for datacentre er udskudt fra før jul til begyndelsen af det nye år, bekræfter erhvervsminister Martin Lidegaard.",
+        "Holbæk Kommune har sat sin lokalplanlægning for datacentre i bero i afventning af strategien.",
+        "Energinet oplyste i november 2026, at store datacenterprojekter ikke kan tilsluttes elnettet her og nu, på grund af manglende kapacitet."
+      ],
+      "section": "Erhverv",
+      "headline": "Plan for håndtering af datacentre er forsinket",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/politik/plan-haandtering-af-datacentre-er-forsinket",
+      "subheadline": "Regeringens nationale strategi for datacentre, der skulle ligge klar før jul, er nu udskudt til begyndelsen af det nye år. Holbæk Kommune har sat planlægningen i bero, mens Energinet advarer om kapacitetsmangel.",
+      "body": [
+        "Erhvervsminister Martin Lidegaard (R) skriver til Ritzau: »Jeg kan bekræfte, at den strategiske handlingsplan for datacentre er blevet lettere forsinket og nu forventes i begyndelsen af det nye år.« Planen skal afklare, hvilke datacentre Danmark har behov for.",
+        "Holbæk Kommune stoppede i oktober al planlægning for datacentre efter protester. Formand Eva Anker Lund (S): »Jeg tror, at det er rigtig godt, at vi lige får tænkt os om.« Energinet oplyste i november, at store projekter som datacentre ikke kan tilsluttes elnettet »her og nu«."
+      ],
+      "whyItMatters": "Datacentre er en kapitaltung industrigren og en belastning på et elnet, der først er opgraderet om et årti.",
+      "analysis": "Forsinkelsen føjer sig til et mønster: Elnet og datacenterstrategi rammer samme flaskehals. Det giver investorer måneders usikkerhed om rammevilkårene.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/ugedlz2z/20261107-155150-l_crop001.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Demonstranter foran Microsofts datacenter i Lille Skensved i protest mod udbygning af datacentre i Danmark, november 2026.",
+        "sourceUrl": "https://www.dr.dk/nyheder/politik/plan-haandtering-af-datacentre-er-forsinket"
+      },
+      "topics": [
+        "erhverv",
+        "tech",
+        "energi",
+        "regulering"
+      ],
+      "entities": [
+        "Martin Lidegaard",
+        "Energinet",
+        "Holbæk Kommune",
+        "Eva Anker Lund"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 72,
+        "novelty": 60,
+        "sourceQuality": 82,
+        "personalRelevance": 78,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Erhvervsminister Martin Lidegaard bekræfter, at den nationale handlingsplan for datacentre er forsinket til begyndelsen af det nye år.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/politik/plan-haandtering-af-datacentre-er-forsinket"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Energinet oplyste i slutningen af november 2026, at store datacenterprojekter ikke kan tilsluttes det danske elnet her og nu, på grund af manglende kapacitet.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/politik/plan-haandtering-af-datacentre-er-forsinket"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Plan for håndtering af datacentre er forsinket",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/politik/plan-haandtering-af-datacentre-er-forsinket",
+          "publishedAt": "2026-12-22T06:48:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-forbrugerraad-smartbriller-2026-12-27",
+      "eventKey": "forbrugerraad-forbud-smartbriller-2026-12",
+      "materialFacts": [
+        "En hollandsk domstol forbød juleaften salget af Metas smartbriller med henvisning til privatlivets fred.",
+        "Forbrugerrådet Tænk kræver et midlertidigt dansk forbud, mens lovgivningen afklares.",
+        "Forbrugerrådets test viser, at brillernes optage-indikator let kan overses eller tildækkes."
+      ],
+      "section": "Forbruger og tech",
+      "headline": "Forbrugerråd vil midlertidigt forbyde omstridte smartbriller",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/forbrugerraad-vil-midlertidigt-forbyde-omstridte-smartbriller",
+      "subheadline": "En hollandsk domstol forbød juleaften salget af Metas kamera-briller med henvisning til privatlivets fred. Nu kræver Forbrugerrådet Tænk et midlertidigt dansk forbud, mens lovgivningen afklares.",
+      "body": [
+        "Forbrugerrådet Tænk opfordrer til et midlertidigt forbud mod Metas kamera-smartbriller, mens lovgivningen afklares. Det sker, efter en hollandsk domstol juleaften forbød salget og kaldte dem »en uacceptabel trussel mod privatlivets fred«, fordi de gør det muligt at filme andre i det skjulte.",
+        "Direktør Winni Grosbøll: »Der er rigtig mange udfordringer forbundet med de her briller i forhold til at krænke folks privatliv. Derfor synes vi, at man skal indføre et midlertidigt forbud, mens man får juraen på plads.« Rådets test viser, at optage-indikatoren let kan overses. Meta har varslet en anke."
+      ],
+      "whyItMatters": "Sagen viser, hvordan et EU-land kan gribe ind over et produkt, før EU-lovgivningen indhenter teknologien.",
+      "analysis": "For Meta rejser sagen spørgsmålet, om forbrugerbeskyttelse kan indhente ny bærbar teknologi, når selskabets eget svar - en optage-lampe - viser sig let at omgå.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/n30ekrma/20261006-112121-4.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Meta-topchef Mark Zuckerberg iført selskabets smartbriller med indbygget kamera.",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/forbrugerraad-vil-midlertidigt-forbyde-omstridte-smartbriller"
+      },
+      "topics": [
+        "tech",
+        "forbruger",
+        "regulering",
+        "danmark"
+      ],
+      "entities": [
+        "Forbrugerrådet Tænk",
+        "Meta",
+        "Winni Grosbøll"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 55,
+        "novelty": 62,
+        "sourceQuality": 80,
+        "personalRelevance": 55,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "En hollandsk domstol forbød juleaften salget af Metas smartbriller, og Forbrugerrådet Tænk kræver nu et midlertidigt dansk forbud.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/forbrugerraad-vil-midlertidigt-forbyde-omstridte-smartbriller"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Forbrugerrådets egne test viser, at brillernes optage-indikator let kan overses eller tildækkes uden at stoppe optagelsen.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/forbrugerraad-vil-midlertidigt-forbyde-omstridte-smartbriller"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Forbrugerråd vil midlertidigt forbyde omstridte smartbriller",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/forbrugerraad-vil-midlertidigt-forbyde-omstridte-smartbriller",
+          "publishedAt": "2026-12-26T18:32:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-antonsen-verdensetter-2026-12-27",
+      "eventKey": "antonsen-verdensetter-badminton-2026-12",
+      "materialFacts": [
+        "Anders Antonsen står for første gang øverst på verdensranglisten i herresingle efter tre turneringssejre i efteråret 2026.",
+        "Viktor Axelsen var verdensetter 131 uger i træk og over tre et halvt år sammenlagt.",
+        "Der har været fem forskellige verdensettere i herresingle i 2026."
+      ],
+      "section": "Sport",
+      "headline": "Danmarks nye verdensetter tvivlede selv på stor bedrift",
+      "primarySourceUrl": "https://www.dr.dk/sporten/badminton/danmarks-nye-verdensetter-tvivlede-selv-paa-stor-bedrift",
+      "subheadline": "Anders Antonsen topper for første gang verdensranglisten i herresingle efter tre turneringssejre i efteråret - og indrømmer, at han engang ikke troede, han havde den nødvendige stabilitet.",
+      "body": [
+        "Anders Antonsen står for første gang øverst på verdensranglisten i herresingle efter tre turneringssejre i efteråret. »Jeg sagde til ham, at jeg ikke helt troede på, at jeg kunne blive nummer ét i verden, fordi det kræver en stabilitet, som jeg ikke troede, jeg besad,« siger Antonsen til DR Sporten.",
+        "Den pensionerede Viktor Axelsen var verdensetter 131 uger i træk - en dominans, Antonsen kalder »ret urealistisk« selv at gentage, da feltet nu er »enormt bredt og enormt lige«. Fem forskellige har været verdensetter i 2026."
+      ],
+      "whyItMatters": "En dansk verdensetter i en individuel sportsgren er sjælden - og bemærkelsesværdig, fordi Antonsen selv kalder det en overraskelse efter år som selvudnævnt 'titeljæger'.",
+      "analysis": "Antonsens pointe - at feltet er mere åbent end under Axelsens regime - betyder, at titlen nok skifter hænder hyppigt. Det gør det mindre om at fastholde positionen og mere om, at en dansker nåede derop.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/yqxlinsp/20261213-141937-l_crop001_crop001.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Anders Antonsen vandt sæsonfinalen i december og slutter året som verdens nummer et i herresingle.",
+        "sourceUrl": "https://www.dr.dk/sporten/badminton/danmarks-nye-verdensetter-tvivlede-selv-paa-stor-bedrift"
+      },
+      "topics": [
+        "sport",
+        "badminton",
+        "danmark"
+      ],
+      "entities": [
+        "Anders Antonsen",
+        "Viktor Axelsen",
+        "Kenneth Jonassen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 30,
+        "novelty": 75,
+        "sourceQuality": 85,
+        "personalRelevance": 70,
+        "contrast": 70
+      },
+      "claims": [
+        {
+          "text": "Anders Antonsen er for første gang i karrieren rykket op som verdensetter i herresingle efter tre turneringssejre i efteråret 2026.",
+          "sourceUrls": [
+            "https://www.dr.dk/sporten/badminton/danmarks-nye-verdensetter-tvivlede-selv-paa-stor-bedrift"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Viktor Axelsen var verdensetter 131 uger i træk og mere end tre et halvt år sammenlagt, og der har været fem forskellige verdensettere i herresingle i 2026.",
+          "sourceUrls": [
+            "https://www.dr.dk/sporten/badminton/danmarks-nye-verdensetter-tvivlede-selv-paa-stor-bedrift"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Danmarks nye verdensetter tvivlede selv på stor bedrift",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/sporten/badminton/danmarks-nye-verdensetter-tvivlede-selv-paa-stor-bedrift",
+          "publishedAt": "2026-12-25T09:16:00Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-isaksen-lazio-2026-12-27",
+      "eventKey": "isaksen-lazio-superpokal-2026-12",
+      "materialFacts": [
+        "Gustav Isaksen scorede begge mål, da Lazio vandt den italienske Super Cup-finale 2-1 over Inter den 22. december 2026.",
+        "Isaksen har otte mål og fire oplæg i 19 kampe for Lazio denne sæson.",
+        "Isaksens far siger, at flere klubber har budt på sønnen, men at kærligheden til Lazio gjorde forskellen."
+      ],
+      "section": "Sport",
+      "headline": "Isaksen skinner i Italien – har fået flere bud fra klubber",
+      "primarySourceUrl": "https://sport.tv2.dk/fodbold/2026-12-26-isaksen-skinner-i-italien-har-faaet-flere-bud-fra-klubber",
+      "subheadline": "Gustav Isaksen scorede begge mål, da Lazio vandt den italienske Super Cup. Nu fortæller hans far, at flere klubber har budt på ham - men kærligheden til Lazio vandt.",
+      "body": [
+        "Gustav Isaksen scorede begge mål, da Lazio vandt den italienske Super Cup-finale 2-1 over Inter den 22. december. Danskeren har otte mål og fire oplæg i 19 kampe denne sæson for Lazio, der fører Serie A.",
+        "Isaksens far, Klaus Isaksen, fortæller til La Gazzetta dello Sport, at flere klubber har budt på sønnen, men at »kærligheden til Lazio har gjort forskellen«. Isaksen selv: »Jeg er uden ord. Det er en af de største aftener i mit liv.« Målfejringen er ifølge faderen udtryk for en styrket kristen tro."
+      ],
+      "whyItMatters": "En dansker, der hjælper et af Serie As største klubber mod et mesterskab og afviser konkurrerende bud, er præcis den præstation i udlandet, der sjældent når danske medier.",
+      "analysis": "Isaksens udvikling føjer sig til flere danske spilleres gennembrud i de store europæiske ligaer. At han bliver i Lazio frem for at skifte siger noget om klubbens udvikling af ham - og hvor attraktivt projektet fremstår.",
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/f/7/2/f72f7cff-198d-4d3b-9fba-8a2547c3709c?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCw4MTksNzc4OCw0Mzcz&s=a2d4576603e4980fa2efe85213231eac",
+        "credit": "Kilde: TV 2",
+        "alt": "Gustav Isaksen efter sit første mål i Lazios sejr i den italienske Super Cup-finale.",
+        "sourceUrl": "https://sport.tv2.dk/fodbold/2026-12-26-isaksen-skinner-i-italien-har-faaet-flere-bud-fra-klubber"
+      },
+      "topics": [
+        "sport",
+        "fodbold",
+        "danmark"
+      ],
+      "entities": [
+        "Gustav Isaksen",
+        "Lazio",
+        "Klaus Isaksen",
+        "Inter"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 20,
+        "novelty": 60,
+        "sourceQuality": 80,
+        "personalRelevance": 50,
+        "contrast": 85
+      },
+      "claims": [
+        {
+          "text": "Gustav Isaksen scorede begge mål, da Lazio vandt den italienske Super Cup-finale 2-1 over Inter den 22. december 2026, og står med otte mål og fire oplæg i 19 kampe denne sæson.",
+          "sourceUrls": [
+            "https://sport.tv2.dk/fodbold/2026-12-26-isaksen-skinner-i-italien-har-faaet-flere-bud-fra-klubber"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Isaksens far siger til La Gazzetta dello Sport, at flere klubber har budt på sønnen, men at kærligheden til Lazio gjorde forskellen.",
+          "sourceUrls": [
+            "https://sport.tv2.dk/fodbold/2026-12-26-isaksen-skinner-i-italien-har-faaet-flere-bud-fra-klubber"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Isaksen skinner i Italien – har fået flere bud fra klubber",
+          "publisher": "TV 2",
+          "url": "https://sport.tv2.dk/fodbold/2026-12-26-isaksen-skinner-i-italien-har-faaet-flere-bud-fra-klubber",
+          "publishedAt": "2026-12-26T12:13:00Z",
+          "kind": "primary"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "Skal produceres i Danmark: Nyt luftforsvar skyder missiler ned 175 km væk",
+      "headline": "Skal produceres i Danmark: Nyt luftforsvar skyder missiler ned 175 km væk",
+      "url": "https://ing.dk/artikel/skal-produceres-i-danmark-nyt-luftforsvar-skyder-missiler-ned-175-km-vaek",
+      "summary": "Regeringen og forsvarsforligskredsen køber endnu et SAMP/T-luftforsvarssystem for ca. 8 mia. kr. oven i den oprindelige pakke på otte systemer til 58,2 mia. kr. Den franske koncern MBDA planlægger at producere Aster-missiler i Danmark.",
+      "publisher": "Ingeniøren",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-18T11:46:41Z"
+    },
+    {
+      "text": "Dyre lærepenge: Rustne rør og sjuskede fejl har bremset dansk geotermi i årtier – nu er koden knækket",
+      "headline": "Dyre lærepenge: Rustne rør og sjuskede fejl har bremset dansk geotermi i årtier – nu er koden knækket",
+      "url": "https://ing.dk/artikel/dyre-laerepenge-rustne-roer-og-sjuskede-fejl-har-bremset-dansk-geotermi-i-aartier-nu-er-koden",
+      "summary": "Skejby Varmeanlæg i Aarhus har siden oktober 2025 leveret varme fra undergrunden i et samarbejde mellem Kredsløb og Innargi. Tre planlagte anlæg skal dække ca. 20 pct. af Aarhus' fjernvarme i 2030.",
+      "publisher": "Ingeniøren",
+      "section": "Energi",
+      "publishedAt": "2026-12-21T08:17:56Z"
+    },
+    {
+      "text": "\"Det siger jo noget om, hvem han er\" – panel storroser Rune",
+      "headline": "\"Det siger jo noget om, hvem han er\" – panel storroser Rune",
+      "url": "https://sport.tv2.dk/tennis/2026-12-22-det-siger-jo-noget-om-hvem-han-er-panel-storroser-rune",
+      "summary": "Holger Rune siger i podcasten 'Off Court With Greg Rusedski', at målet for 2027 er at vinde en Grand Slam. Han har hyret Matt Little, tidligere fysisk træner for Andy Murray, efter en 11 måneder lang akilles-skade.",
+      "publisher": "TV 2 Sport",
+      "section": "Sport",
+      "publishedAt": "2026-12-22T16:48:00Z"
+    },
+    {
+      "text": "Indbrudstyve har travlt: 389 indbrud på otte dage",
+      "headline": "Indbrudstyve har travlt: 389 indbrud på otte dage",
+      "url": "https://www.dr.dk/nyheder/indland/indbrudstyve-har-travlt-389-indbrud-paa-otte-dage",
+      "summary": "389 indbrud blev anmeldt i Danmark fra 18. til 25. december, mod 356 sidste år og 333 i 2024. En 46-årig mand er anholdt i Hjørring med indbrudsværktøj.",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-26T09:19:33Z"
+    },
+    {
+      "text": "Elprisen ryger under nul: Her er strømmen billigst",
+      "headline": "Elprisen ryger under nul: Her er strømmen billigst",
+      "url": "https://www.dr.dk/nyheder/indland/elprisen-ryger-under-nul-her-er-stroemmen-billigst",
+      "summary": "Blæsevejr og lav juleefterspørgsel sendte elprisen i Østdanmark ned på -3,62 øre/kWh om natten. Lave priser ventes at holde frem mod nytår.",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-26T14:21:08Z"
+    },
+    {
+      "text": "Færge aflyser alle afgange de næste tre dage",
+      "headline": "Færge aflyser alle afgange de næste tre dage",
+      "url": "https://www.dr.dk/nyheder/indland/faerge-aflyser-alle-afgange-de-naeste-tre-dage",
+      "summary": "ÆrøXpressen mellem Marstal og Rudkøbing er aflyst 26.-28. december på grund af tekniske problemer - anden gang på en måned.",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-26T08:15:19Z"
+    },
+    {
+      "text": "To unge bragede ind i hus i Sabro",
+      "headline": "To unge bragede ind i hus i Sabro",
+      "url": "https://www.dr.dk/nyheder/indland/unge-bragede-ind-i-hus-i-sabro",
+      "summary": "To mænd på 19 og 20 år kørte ind i et hus på Fårupvej i Sabro ved Aarhus; bilen endte på taget. Begge kom på hospitalet uden alvorlige skader, ingen i huset kom til skade.",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-26T09:46:16Z"
+    },
+    {
+      "text": "Patienter venter månedsvis på afgørende hjælp, mens overlæge advarer om risiko for amputationer",
+      "headline": "Patienter venter månedsvis på afgørende hjælp, mens overlæge advarer om risiko for amputationer",
+      "url": "https://www.dr.dk/nyheder/indland/patienter-venter-maanedsvis-paa-afgoerende-hjaelp-mens-overlaege-advarer-om-risiko-amputationer",
+      "summary": "Diabetespatienter venter månedsvis på ortopædisk fodtøj - fra 10 dage i Syddjurs til 71 dage i Randers. Overlæge Christian Selmer Buhl advarer om øget risiko for fodsår og amputation.",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-26T07:47:00Z"
+    },
+    {
+      "text": "Kørelærer kan ikke længere se forældrene i øjnene: Forslag vil sende 17-årige alene ud på nattekørsel",
+      "headline": "Kørelærer kan ikke længere se forældrene i øjnene: Forslag vil sende 17-årige alene ud på nattekørsel",
+      "url": "https://www.dr.dk/nyheder/indland/koerelaerer-kan-ikke-laengere-se-foraeldrene-i-oejnene-forslag-vil-sende-17-aarige-alene-ud-paa",
+      "summary": "Venstre foreslår at lade 17-årige køre alene om natten. Kørelærer Pia Nybo siger op i protest og peger på 2.397 sigtelser mod 17-årige bilister siden sommeren 2025, halvdelen for høj fart.",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-26T11:53:49Z"
+    },
+    {
+      "text": "Forsvarsminister vil skrue op for dansk træningsbidrag i hemmelig lejr tæt på Ukraine",
+      "headline": "Forsvarsminister vil skrue op for dansk træningsbidrag i hemmelig lejr tæt på Ukraine",
+      "url": "https://www.dr.dk/nyheder/indland/forsvarsminister-vil-skrue-op-dansk-traeningsbidrag-i-hemmelig-lejr-taet-paa-ukraine",
+      "summary": "Forsvarsminister Jeppe Bruus vil sende flere danske instruktører til Camp Jomsborg i Polen under Operation Legio for at dele erfaringer med ukrainske soldater.",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-26T08:33:00Z"
+    },
+    {
+      "text": "200 babydyner forsvundet fra sygehus - nu slår personalet alarm",
+      "headline": "200 babydyner forsvundet fra sygehus - nu slår personalet alarm",
+      "url": "https://www.dr.dk/nyheder/indland/200-babydyner-forsvundet-fra-sygehus-nu-slaar-personalet-alarm",
+      "summary": "Omkring 200 babydyner er forsvundet fra barselsgangen på Aabenraa Sygehus i år. Chefsygeplejerske Vivian Mathiesen kalder det spild af skattekroner og beder folk aflevere dyner, de har liggende.",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-26T13:15:00Z"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-fullswing-s4-2026-12-27",
+      "mode": "watch",
+      "kind": "Dokumentarserie",
+      "status": "available",
+      "title": "Full Swing, Sæson 4",
+      "provider": "Netflix",
+      "url": "https://www.netflix.com/title/81483353",
+      "availability": "Streaming på Netflix",
+      "commitment": "Flere episoder, ca. 45 min/stk.",
+      "description": "Dokumentarserien følger verdens bedste PGA Tour-golfspillere på og uden for banen gennem en sæson med benhård konkurrence, herunder Ryder Cup-dramaet.",
+      "rationale": "Golf er en af de sportsgrene, der altid er interessant for denne læser, og serien kombinerer sport med den slags adgang til spillernes liv, en travl leder sjældent selv har tid til at opsøge.",
+      "topics": [
+        "golf",
+        "sport"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://occ-0-3012-116.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXha-35_EczStmZyIfmsjuQcI7qHsJP5sa39HyPDtbwE3KvhJZz5Loe44TJEaM4DsagHJq2ZREWcpPQmIrRtU0T2fRP1cznTviRN.jpg",
+        "credit": "Kilde: Netflix",
+        "alt": "Et hold golfspillere i ens tøj jubler med Ryder Cup-pokalen løftet i luften.",
+        "sourceUrl": "https://www.netflix.com/title/81483353"
+      }
+    },
+    {
+      "id": "rec-brokenchina-book-2026-12-27",
+      "mode": "read",
+      "kind": "Bog",
+      "status": "available",
+      "title": "Broken China: How the Economic Miracle Shattered and What it Means for the World",
+      "creator": "Logan Wright",
+      "provider": "Polity",
+      "url": "https://www.goodreads.com/en/book/show/248051399-broken-china",
+      "availability": "Udkom 9. juli 2026",
+      "description": "Rhodium Group-partner Logan Wright argumenterer for, at Kinas opbremsning skyldes en ustyret og nu udtømt kreditudvidelse siden 2008 - ikke en bevidst langsigtet plan - og at Beijing derfor er henvist til at presse hårdere på eksporten.",
+      "rationale": "Et modvægt til nyhedsstrømmens daglige Kina-vinkler: en seriøs, kvantitativ analyse af hvad landets opbremsning betyder for resten af verden, herunder europæisk eksport og handelsfriktion.",
+      "topics": [
+        "kina",
+        "makroøkonomi",
+        "handel"
+      ],
+      "isFeatured": false,
+      "image": {
+        "url": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1771158598i/248051399.jpg",
+        "credit": "Kilde: Polity (forlag)",
+        "alt": "Bogomslag til 'Broken China' med et knust blåt-hvidt porcelænsmotiv.",
+        "sourceUrl": "https://www.goodreads.com/en/book/show/248051399-broken-china"
+      }
+    },
+    {
+      "id": "rec-glyptotek-romanfashion-2026-12-27",
+      "mode": "experience",
+      "kind": "Udstilling",
+      "status": "available",
+      "title": "The Power of Fashion in the Roman Empire",
+      "provider": "Ny Carlsberg Glyptotek",
+      "url": "https://glyptoteket.com/exhibitions",
+      "availability": "Vises til 29. marts 2027",
+      "description": "Udstilling om beklædning og mode i det romerske samfund, bygget op om blandt andet en torso af kejser Tiberius.",
+      "rationale": "En solid, Københavns-nær pause fra dagsaktuelt stof - klassisk historie fortalt gennem noget så konkret som tøj og stil.",
+      "topics": [
+        "kultur",
+        "historie"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-rocky-50th-2026-12-27",
+      "mode": "watch",
+      "kind": "Film (jubilæumsudgivelse)",
+      "status": "classic",
+      "title": "Rocky — 50 års jubilæumsudgave (4K Ultra HD Steelbook)",
+      "creator": "John G. Avildsen",
+      "provider": "MGM Home Entertainment",
+      "url": "https://www.blu-ray.com/news/?id=39176",
+      "availability": "Udkom 15. december 2026 på 4K Ultra HD/Blu-ray",
+      "description": "Den Oscar-vindende boksefilm fra 1976 med Sylvester Stallone, nomineret til 10 Oscars, genudgives i en begrænset 4K Ultra HD-steelboks i anledning af 50-året.",
+      "rationale": "En klassiker, der stadig holder, og en anledning til at genopdage en af filmhistoriens mest citerede underdog-fortællinger.",
+      "topics": [
+        "film",
+        "klassiker"
+      ],
+      "isFeatured": false,
+      "image": {
+        "url": "https://images.blu-ray.com/news/upload/22083.jpg",
+        "credit": "Kilde: MGM Home Entertainment / Blu-ray.com",
+        "alt": "Rocky 50-års jubilæums-steelboks med samleplakat, to steelbook-paneler og discs.",
+        "sourceUrl": "https://www.blu-ray.com/news/?id=39176"
+      }
+    }
+  ],
+  "quality": {
+    "importance": 70,
+    "decisionValue": 60,
+    "novelty": 62,
+    "sourceQuality": 78,
+    "personalRelevance": 68,
+    "contrast": 56
+  }
+}
