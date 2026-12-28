@@ -1,0 +1,771 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-20261228-daily",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T07:17:49Z",
+  "readingMinutes": 12,
+  "title": "Thomas' Nyheder",
+  "dek": "En stille uge mellem jul og nytår bringer alligevel en ny amerikansk chiplov, amerikansk oprustning ved Cuba, et serbisk præsidentvalg, to tech- og erhvervsaftaler og en kulturministers Facebook-problem.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-usa-chip-eksportlov-trump-ikke-underskrift",
+      "eventKey": "usa-chip-eksportlov-trump-ikke-underskrift",
+      "materialFacts": [
+        "Ny lov strammer eksportkontrol af avancerede chips mod Kina",
+        "Træder i kraft 1. januar 2027 uden Trumps underskrift, efter enstemmig vedtagelse i Kongressen",
+        "Trump kalder loven »dårlig og farlig«, men nedlægger ikke veto"
+      ],
+      "section": "Handel og teknologi",
+      "headline": "Trump nægter at underskrive lovforslag om mikrochips - men lader den træde i kraft",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/trump-vil-ikke-stille-sig-i-vejen-lovforslag-om-mikrochips-men-han-vil-heller-ikke-underskrive-det",
+      "subheadline": "Eksportkontrol-loven mod Kina træder i kraft 1. januar uden præsidentens underskrift, efter at Kongressen vedtog den enstemmigt",
+      "body": [
+        "Den amerikanske Kongres vedtog i december enstemmigt en ny lov, der strammer eksportkontrollen af avancerede mikrochips mod Kina, efter afsløringer af at Nvidias mest avancerede chips alligevel var endt der. Loven træder i kraft 1. januar 2027.",
+        "Donald Trump kalder loven »forfejlet« og advarer om en handelskrig, men vælger hverken at underskrive eller nedlægge veto: »Jeg vil ikke underskrive den, fordi den er så dårlig og farlig for vores land og dets nationale sikkerhed,« siger han. Loven bliver dermed automatisk gældende under forfatningens regler for præsidentens passivitet."
+      ],
+      "whyItMatters": "For en handelspolitisk læser er det interessante ikke kun Kina-fronten: når Kongressen kan overtrumfe en præsident på eksportkontrol med et enstemmigt flertal, mister Det Hvide Hus en del af sit forhandlingsrum over for Beijing og Bruxelles.",
+      "analysis": "Eksportkontrol bliver i stigende grad lovgivning frem for præsidentielt skøn. En mere regelbunden amerikansk eksportkontrol bliver mere forudsigelig for europæiske virksomheder, men sværere at forhandle sig til undtagelser fra, fordi ingen enkeltperson længere kan love dem.",
+      "topics": [
+        "handel",
+        "chips",
+        "usa-politik",
+        "eksportkontrol"
+      ],
+      "entities": [
+        "Donald Trump",
+        "USA",
+        "Kina",
+        "Kongressen"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 78,
+        "decisionValue": 75,
+        "novelty": 65,
+        "sourceQuality": 83,
+        "personalRelevance": 80,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "En ny amerikansk lov strammer eksportkontrol af avancerede chips mod Kina og træder i kraft 1. januar 2027 uden Trumps underskrift, efter enstemmig vedtagelse i begge kamre af Kongressen.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/trump-vil-ikke-stille-sig-i-vejen-lovforslag-om-mikrochips-men-han-vil-heller-ikke-underskrive-det"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Trump: »Derfor vil jeg lade denne forfejlede lovgivning gå videre, men jeg vil ikke underskrive den, fordi den er så dårlig og farlig for vores land og dets nationale sikkerhed.«",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/trump-vil-ikke-stille-sig-i-vejen-lovforslag-om-mikrochips-men-han-vil-heller-ikke-underskrive-det"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Trump nægter at underskrive lovforslag om mikrochips - men lader den træde i kraft",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/trump-vil-ikke-stille-sig-i-vejen-lovforslag-om-mikrochips-men-han-vil-heller-ikke-underskrive-det",
+          "publishedAt": "2026-12-27T22:25:20Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/44ujnxah/20261225-103002-l.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Donald Trump taler foran et amerikansk flag",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/trump-vil-ikke-stille-sig-i-vejen-lovforslag-om-mikrochips-men-han-vil-heller-ikke-underskrive-det"
+      }
+    },
+    {
+      "id": "story-usa-cuba-militaerfly-oprustning",
+      "eventKey": "usa-cuba-militaerfly-oprustning",
+      "materialFacts": [
+        "Mindst 22 amerikanske tankfly flyttet til Florida, 145 km fra Cuba",
+        "USS Hershel Woody Williams positioneret ca. 37 km fra Cubas sydøstkyst ifølge sporingsdata",
+        "Tværpolitisk kongresadvarsel mod angreb uden Kongres-godkendelse",
+        "Diaz-Canel afviser at overgive sig ved et amerikansk angreb"
+      ],
+      "section": "Geopolitik",
+      "headline": "USA flytter mindst 22 militærfly tættere på Cuba",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/usa-flytter-mindst-22-militaerfly-taettere-paa-cuba",
+      "subheadline": "Tværpolitisk advarsel i Kongressen og cubansk trods, mens amerikansk militær opbygges omkring øen",
+      "body": [
+        "USA har på få dage flyttet mindst 22 militære tankfly til Florida, 145 km fra Cuba, og ifølge sporingsdata positioneret flådefartøjet USS Hershel »Woody« Williams omkring 37 km fra øens sydøstkyst. Trump svarer blot »det finder vi ud af i løbet af de næste par uger«, når han spørges om en militæraktion.",
+        "Demokrater og republikanere i Kongressen advarer i fællesskab om, at et angreb uden Kongres-godkendelse vil være en krigshandling. Cubas præsident Diaz-Canel afviser at overgive sig, hvis USA angriber."
+      ],
+      "whyItMatters": "En DIIS-forsker kalder det det stærkeste amerikanske pres under Trumps præsidentperiode – en eskalering, der sætter en præcedens for, hvor langt Washington vil gå militært uden FN-mandat.",
+      "analysis": "Den tværpolitiske advarsel er værd at bemærke: selv i en polariseret periode er der enighed om, at krigsmagten tilhører lovgiverne. Om enigheden holder under pres, er den egentlige test.",
+      "topics": [
+        "cuba",
+        "usa-militaer",
+        "geopolitik"
+      ],
+      "entities": [
+        "USA",
+        "Cuba",
+        "Donald Trump",
+        "Miguel Diaz-Canel",
+        "USS Hershel Woody Williams"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 75,
+        "decisionValue": 38,
+        "novelty": 62,
+        "sourceQuality": 83,
+        "personalRelevance": 30,
+        "contrast": 75
+      },
+      "claims": [
+        {
+          "text": "USA har flyttet mindst 22 militære tankfly til Florida (ca. 145 km fra Cuba) og ifølge sporingsdata positioneret USS Hershel »Woody« Williams ca. 37 km fra Cubas sydøstkyst.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/usa-flytter-mindst-22-militaerfly-taettere-paa-cuba",
+            "https://www.dr.dk/nyheder/udland/demokrater-og-republikanere-advarer-mod-angreb-paa-cuba"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Demokrater og republikanere advarer i fællesskab om, at et angreb på Cuba uden Kongres-godkendelse vil være en aggressiv krigshandling.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/demokrater-og-republikanere-advarer-mod-angreb-paa-cuba"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Diaz-Canel afviser at overgive sig ved et amerikansk angreb; en DIIS-forsker kalder det det stærkeste amerikanske pres under Trumps præsidentperiode.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/cubas-praesident-efter-oeget-pres-fra-usa-vi-overgiver-os-ikke-hvis-usa-angriber"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "USA flytter mindst 22 militærfly tættere på Cuba",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/usa-flytter-mindst-22-militaerfly-taettere-paa-cuba",
+          "publishedAt": "2026-12-27T00:39:45Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Demokrater og republikanere advarer mod angreb på Cuba",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/demokrater-og-republikanere-advarer-mod-angreb-paa-cuba",
+          "publishedAt": "2026-12-28T03:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Cubas præsident efter øget pres fra USA: Vi overgiver os ikke, hvis USA angriber",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/cubas-praesident-efter-oeget-pres-fra-usa-vi-overgiver-os-ikke-hvis-usa-angriber",
+          "publishedAt": "2026-12-27T03:39:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/pfgnyuwn/000_32md7n3-5568x3712ma.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Amerikansk tankfly under luft-til-luft-optankning nær Cuba",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/usa-flytter-mindst-22-militaerfly-taettere-paa-cuba"
+      }
+    },
+    {
+      "id": "story-serbien-praesidentvalg-saicic-sejr",
+      "eventKey": "serbien-praesidentvalg-saicic-sejr",
+      "materialFacts": [
+        "Saicic vinder det serbiske præsidentvalg med ca. 83,7 procent af stemmerne",
+        "Valgdeltagelse kun 33,2 procent efter Vucic-partiets boykot",
+        "Valget sker efter en fabrikseksplosion 12. december, der dræbte 20"
+      ],
+      "section": "Geopolitik",
+      "headline": "Kemiprofessor står til sejr i serbisk valg overskygget af eksplosion",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/kemiprofessor-staar-til-sejr-i-serbisk-valg-overskygget-af-eksplosion",
+      "subheadline": "Studenterbevægelsens kandidat vinder præsidentposten ved en valgdeltagelse på kun en tredjedel",
+      "body": [
+        "Kemiprofessoren Radomir Saicic vandt det serbiske præsidentvalg med omkring 83,7 procent af stemmerne på studenterbevægelsens mandat – ved en valgdeltagelse på kun 33,2 procent, efter at Vucics parti boykottede valget.",
+        "Sejren kommer, mens landet er rystet af en fabrikseksplosion 12. december, der dræbte 20. Amerikansk efterretning mistænker russisk indblanding, men Saicic vil ikke pege fingre ad Rusland og lover i stedet forfatningsmæssig tilbageholdenhed og fremdrift mod EU-medlemskab."
+      ],
+      "whyItMatters": "Et studenterdrevet systemskifte, der samtidig undgår et opgør med Moskva, er præcis den modsætning, som afgør, om Serbiens tilnærmelse til EU bliver reel eller kun retorisk.",
+      "analysis": "Den lave valgdeltagelse er selve historien: en bevægelse, der vandt parlamentet i oktober og nu præsidentposten, har endnu ikke overbevist to ud af tre vælgere om at møde op. Et mandat uden bred opbakning er skrøbeligt.",
+      "topics": [
+        "serbien",
+        "valg",
+        "politik",
+        "eu-periferi"
+      ],
+      "entities": [
+        "Radomir Saicic",
+        "Serbien",
+        "Aleksandar Vucic"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 25,
+        "novelty": 65,
+        "sourceQuality": 82,
+        "personalRelevance": 25,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Radomir Saicic vandt det serbiske præsidentvalg med ca. 83,7 procent af stemmerne på studenterbevægelsens mandat, ved en valgdeltagelse på 33,2 procent.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/kemiprofessor-staar-til-sejr-i-serbisk-valg-overskygget-af-eksplosion"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Valget fandt sted efter en fabrikseksplosion 12. december, der dræbte 20 mennesker; Saicic vil ikke pege på Rusland som ansvarlig trods amerikansk efterretningsmistanke.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/studenterne-sejrer-igen-i-serbien-men-et-opgoer-med-putin-er-ikke-givet"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kemiprofessor står til sejr i serbisk valg overskygget af eksplosion",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/kemiprofessor-staar-til-sejr-i-serbisk-valg-overskygget-af-eksplosion",
+          "publishedAt": "2026-12-27T20:53:07Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Studenterne sejrer igen i Serbien - men et opgør med Putin er ikke givet",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/studenterne-sejrer-igen-i-serbien-men-et-opgoer-med-putin-er-ikke-givet",
+          "publishedAt": "2026-12-27T04:30:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/kzqoh101/20261227-211343-2.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Radomir Saicic fejrer valgsejr på scenen omgivet af støtter",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/kemiprofessor-staar-til-sejr-i-serbisk-valg-overskygget-af-eksplosion"
+      }
+    },
+    {
+      "id": "story-carlsberg-india-ipo-listing",
+      "eventKey": "carlsberg-india-ipo-listing",
+      "materialFacts": [
+        "Carlsberg India indsendte prospekt 12. december for at sælge 15 procent (86.418.887 aktier)",
+        "Tegningsperiode 17.-21. december, derefter børsnotering på BSE og NSE",
+        "Provenu knyttet til koncernens gældsnedbringelse"
+      ],
+      "section": "Erhverv",
+      "headline": "Carlsberg India Limited announces initial public offering",
+      "primarySourceUrl": "https://www.carlsberggroup.com/newsroom/carlsberg-india-limited-announces-initial-public-offering/",
+      "subheadline": "Den danske bryggerikoncern beholder kontrollen, mens den indiske forretning børsnoteres i Mumbai",
+      "body": [
+        "Carlsberg India Limited indsendte 12. december sit prospekt for at sælge op til 86.418.887 aktier – 15 procent af selskabet – med tegningsperiode 17.-21. december. Herefter børsnoteres selskabet på BSE og NSE, mens Carlsberg-koncernen beholder kontrollen.",
+        "Koncernen har drevet indisk forretning siden 2007 med syv egne bryggerier og ni samarbejdspartnere. Adm. direktør Jacob Aarup-Andersen kobler børsnoteringen til koncernens gældsnedbringelse."
+      ],
+      "whyItMatters": "Det er et eksempel på den markedsudvikling, dansk erhvervsliv har bygget position i: en lokal børsnotering, der rejser kapital uden at Danmark mister kontrollen over forretningen.",
+      "analysis": "At bruge en delvis notering til gældsnedbringelse i moderselskabet, frem for at sælge hele forretningen, er en forsigtig vej til at frigøre værdi i et vækstmarked, mens vestlige koncerner søger kapital uden at opgive adgang til Asiens vækst.",
+      "topics": [
+        "emerging-markets",
+        "ipo",
+        "indien",
+        "dansk-erhvervsliv"
+      ],
+      "entities": [
+        "Carlsberg",
+        "Carlsberg India Limited",
+        "BSE",
+        "NSE",
+        "Indien",
+        "Jacob Aarup-Andersen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 42,
+        "novelty": 62,
+        "sourceQuality": 88,
+        "personalRelevance": 75,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Carlsberg India Limited indsendte 12. december 2026 prospekt for at sælge op til 86.418.887 aktier (15 procent af selskabet), med tegningsperiode 17.-21. december, hvorefter selskabet børsnoteres på BSE og NSE.",
+          "sourceUrls": [
+            "https://www.carlsberggroup.com/newsroom/carlsberg-india-limited-announces-initial-public-offering/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Carlsberg har drevet indiske ølaktiviteter siden 2007 med syv egne bryggerier og ni co-producenter; CEO Jacob Aarup-Andersen knytter noteringen til koncernens gældsnedbringelse.",
+          "sourceUrls": [
+            "https://www.carlsberggroup.com/newsroom/carlsberg-india-limited-announces-initial-public-offering/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Carlsberg India Limited announces initial public offering",
+          "publisher": "Carlsberg Group",
+          "url": "https://www.carlsberggroup.com/newsroom/carlsberg-india-limited-announces-initial-public-offering/",
+          "publishedAt": "2026-12-12T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://carlsberg-group-2022.euwest01.umbraco.io/media/5budlqjo/carlsberg-05168.jpg",
+        "credit": "Kilde: Carlsberg Group",
+        "alt": "Carlsberg India Limited announces initial public offering",
+        "sourceUrl": "https://www.carlsberggroup.com/newsroom/carlsberg-india-limited-announces-initial-public-offering/"
+      }
+    },
+    {
+      "id": "story-cohere-alephalpha-merger-close-dec2026",
+      "eventKey": "cohere-alephalpha-merger-close-dec2026",
+      "materialFacts": [
+        "Cohere og Aleph Alpha fuldfører fusion 23. december efter myndighedsgodkendelse",
+        "Fælles selskab opererer globalt under navnet Cohere, forankret i Canada og Tyskland",
+        "Uddyber samarbejde med Schwarz Digits om suveræn AI-infrastruktur i Europa"
+      ],
+      "section": "EU og teknologi",
+      "headline": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+      "primarySourceUrl": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/",
+      "subheadline": "Tysk-canadisk AI-fusion lukkes med løfte om et uafhængigt alternativ til amerikanske og kinesiske AI-giganter",
+      "body": [
+        "Det canadiske AI-selskab Cohere og det tyske Aleph Alpha har fuldført deres fusion efter myndighedsgodkendelse og opererer nu samlet under navnet Cohere. Selskabet kalder sig selv et »transatlantisk suverænt AI-selskab«, forankret i Canada og Tyskland.",
+        "Det fælles selskab vil fortsat investere i Canada og Tyskland og uddyber samarbejdet med den tyske it-virksomhed Schwarz Digits om suveræn AI-infrastruktur i Europa. Aleph Alphas kontorer ligger i Heidelberg, Berlin, Bayreuth og München."
+      ],
+      "whyItMatters": "Fusionen er et forsøg på en europæisk-nordamerikansk modvægt til amerikanske og kinesiske AI-giganter – et selskab, hvis kunder kan få AI-kraft uden at opgive kontrollen over egne data.",
+      "analysis": "Om det flytter noget, afhænger af, om selskabet kan hente kunder med brug for netop den uafhængighed, ikke blot af symbolværdien. EU's konkurrenceevnedebat har efterspurgt den slags svar; nu findes der ét at måle på.",
+      "topics": [
+        "eu-techsuveraenitet",
+        "industripolitik",
+        "ai"
+      ],
+      "entities": [
+        "Cohere",
+        "Aleph Alpha",
+        "Schwarz Digits"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 48,
+        "novelty": 45,
+        "sourceQuality": 85,
+        "personalRelevance": 60,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Cohere og Aleph Alpha afsluttede deres fusion den 23. december 2026 efter myndighedsgodkendelse; det fælles selskab opererer globalt som Cohere og beskriver sig som et transatlantisk suverænt AI-selskab forankret i Canada og Tyskland.",
+          "sourceUrls": [
+            "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Selskabet uddyber samarbejdet med Schwarz Digits og STACKIT om suveræn AI-infrastruktur i Europa; Aleph Alphas kontoradresser er i Heidelberg, Berlin, Bayreuth og München.",
+          "sourceUrls": [
+            "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+          "publisher": "Aleph Alpha",
+          "url": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://aleph-alpha.com/_astro/00-cover.BtHIi-F8_Z2nxvVU.jpeg",
+        "credit": "Kilde: Aleph Alpha",
+        "alt": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+        "sourceUrl": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/"
+      }
+    },
+    {
+      "id": "story-zenia-stampe-facebook-kritik",
+      "eventKey": "zenia-stampe-facebook-kritik",
+      "materialFacts": [
+        "Stampe påstod kun én politiker stillede spørgsmål ved 1. behandling af medieombudsmand-lovforslaget",
+        "8 politikere deltog ifølge Folketingets referat",
+        "Professor peger på, at Stampes egne opslag kan rammes af den regel, hun selv indfører"
+      ],
+      "section": "Dansk politik",
+      "headline": "Kulturminister Zenia Stampe kritiseres for at skrive usandt på Facebook",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/politik/kulturminister-zenia-stampe-kritiseres-skrive-usandt-paa-facebook",
+      "subheadline": "Folketingets eget referat modsiger ministerens opslag om debatten for en ny medieombudsmand",
+      "body": [
+        "Kulturminister Zenia Stampe skrev på Facebook, at kun én politiker stillede spørgsmål ved første behandling af lovforslaget om en medieombudsmand. Ifølge Folketingets eget referat deltog otte politikere i debatten.",
+        "En professor peger på en ironi: Stampes egne opslag til 108.000 følgere kan selv blive omfattet af den regulering, hun er i gang med at indføre, hvis reglen vedtages, som den foreligger."
+      ],
+      "whyItMatters": "Sagen handler ikke kun om én faktuel fejl, men om den troværdighed, en minister har brug for, når hun samtidig forsøger at lovgive om, hvad der er sandt og falsk i den offentlige debat.",
+      "analysis": "At blive taget i selv at overdrive en politisk proces, mens man indfører regler mod akkurat det, er den slags selvmodsigelse, der kan koste et lovforslag sin opbakning, længe før indholdet bliver diskuteret.",
+      "topics": [
+        "dansk-politik",
+        "medier"
+      ],
+      "entities": [
+        "Zenia Stampe",
+        "Malte Larsen",
+        "Katrine Daugaard",
+        "Susie Jessen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 30,
+        "novelty": 58,
+        "sourceQuality": 80,
+        "personalRelevance": 30,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Kulturminister Zenia Stampe skrev, at kun én politiker stillede spørgsmål ved 1. behandling af lovforslaget om en medieombudsmand; 8 politikere deltog ifølge Folketingets referat.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/politik/kulturminister-zenia-stampe-kritiseres-skrive-usandt-paa-facebook"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "En professor peger på, at Stampes egne Facebook-opslag til 108.000 følgere kan blive ramt af den regulering, hun selv er i gang med at indføre.",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/politik/kulturminister-zenia-stampe-kritiseres-skrive-usandt-paa-facebook"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kulturminister Zenia Stampe kritiseres for at skrive usandt på Facebook",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/politik/kulturminister-zenia-stampe-kritiseres-skrive-usandt-paa-facebook",
+          "publishedAt": "2026-12-27T17:13:02Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/riwnyrx4/20261218-132729-l.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Kulturminister Zenia Stampe",
+        "sourceUrl": "https://www.dr.dk/nyheder/politik/kulturminister-zenia-stampe-kritiseres-skrive-usandt-paa-facebook"
+      }
+    },
+    {
+      "id": "story-mitid-google-apple-eu-alarm-dec2026",
+      "eventKey": "mitid-google-apple-eu-alarm-dec2026",
+      "materialFacts": [
+        "Digitaliseringsstyrelsen har kontaktet europæiske kolleger om at genvinde kontrol over nationale ID-apps",
+        "EU's DiversifyEU-pakke peger på afhængighed af én/få leverandører for 941 produkter"
+      ],
+      "section": "EU og teknologi",
+      "headline": "Google og Apple har MitID i et jerngreb: Styrelse slår nu alarm i Europa",
+      "primarySourceUrl": "https://ing.dk/artikel/google-og-apple-har-mitid-i-et-jerngreb-styrelse-slaar-nu-alarm-i-europa-0",
+      "subheadline": "Danske myndigheder forsøger at rejse sagen i EU, mens Kommissionen lancerer sin egen plan mod teknologiafhængighed",
+      "body": [
+        "Digitaliseringsstyrelsen har i sommer kontaktet europæiske kolleger for at rejse en alarm: Danmark og andre EU-lande risikerer at miste kontrollen over nationale ID-løsninger som MitID, fordi de reelt kører inde i Apples og Googles styresystemer.",
+        "Bekymringen passer ind i et større billede. EU-Kommissionens »DiversifyEU«-pakke fra midten af december peger på, at unionen er afhængig af én eller få leverandører for 941 produkter."
+      ],
+      "whyItMatters": "MitID er ikke et perifert eksempel: det er den digitale infrastruktur, den danske offentlige sektor og bankvæsen hænger på. Afhængighed af to amerikanske platformes velvilje er en sårbarhed, ingen minister kan lovgive sig ud af alene.",
+      "analysis": "Det er den konkrete, navngivne afhængighed, EU's tale om digital suverænitet har brug for, hvis den skal blive andet end et slogan – men løsningen kræver teknisk suverænitet over styresystemer, EU ikke kontrollerer i dag.",
+      "topics": [
+        "digital-suveraenitet",
+        "eu-regulering"
+      ],
+      "entities": [
+        "Digitaliseringsstyrelsen",
+        "Google",
+        "Apple",
+        "EU-Kommissionen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 42,
+        "novelty": 58,
+        "sourceQuality": 58,
+        "personalRelevance": 60,
+        "contrast": 48
+      },
+      "claims": [
+        {
+          "text": "Digitaliseringsstyrelsen har i løbet af sommeren kontaktet europæiske kolleger om at genvinde kontrol over nationale ID-apps som MitID fra amerikanske platforme.",
+          "sourceUrls": [
+            "https://ing.dk/artikel/google-og-apple-har-mitid-i-et-jerngreb-styrelse-slaar-nu-alarm-i-europa-0"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "EU-Kommissionens DiversifyEU-pakke (9.-10. december 2026) identificerer 941 produkter, hvor EU er afhængig af én eller få leverandører.",
+          "sourceUrls": [
+            "https://www.eeas.europa.eu/delegations/norway/diversifyeu-new-measures-protect-europes-economic-security-diversify-our-supply-chains-and_en"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Google og Apple har MitID i et jerngreb: Styrelse slår nu alarm i Europa",
+          "publisher": "Ingeniøren",
+          "url": "https://ing.dk/artikel/google-og-apple-har-mitid-i-et-jerngreb-styrelse-slaar-nu-alarm-i-europa-0",
+          "publishedAt": "2026-12-27T06:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "DiversifyEU: new measures to protect Europe's economic security, diversify our supply chains and strengthen the trade toolbox",
+          "publisher": "European External Action Service",
+          "url": "https://www.eeas.europa.eu/delegations/norway/diversifyeu-new-measures-protect-europes-economic-security-diversify-our-supply-chains-and_en",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://ing.dk/sites/mi/files/styles/open_graph_image_16_9/public/2026-08/20220210-161845-5-7383x4922ma.jpg?itok=kEMN4Q62",
+        "credit": "Kilde: Ingeniøren",
+        "alt": "Arkivfoto af MitID-appen åbnet på en iPhone",
+        "sourceUrl": "https://ing.dk/artikel/google-og-apple-har-mitid-i-et-jerngreb-styrelse-slaar-nu-alarm-i-europa-0"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Eisenkot lover hård kurs over for voldelige demonstranter i Israel",
+      "headline": "Eisenkot lover hård kurs over for voldelige demonstranter i Israel",
+      "url": "https://www.dr.dk/nyheder/udland/eisenkot-lover-haard-kurs-over-voldelige-demonstranter-i-israel",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-28T03:45:39Z",
+      "summary": "Ca. 100 anholdt og 31 betjente såret i Tel Aviv-demonstrationer; Eisenkot varsler hårdere kurs og en uddannelsesreform."
+    },
+    {
+      "text": "Ansat hos svensk politi dræbt i skyderi",
+      "headline": "Ansat hos svensk politi dræbt i skyderi",
+      "url": "https://www.dr.dk/nyheder/udland/ansat-hos-svensk-politi-draebt-i-skyderi",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-27T20:22:00Z",
+      "summary": "Skyderi i Tallkrogen i Stockholm; to dræbt, heriblandt en civilansat hos politiet. To anholdt og sigtet for drab."
+    },
+    {
+      "text": "Partier splittet om Venstres forslag om at lade 17-årige køre alene om natten",
+      "headline": "Partier splittet om Venstres forslag om at lade 17-årige køre alene om natten",
+      "url": "https://www.dr.dk/nyheder/politik/partier-splittet-om-venstres-forslag-om-lade-17-aarige-koere-alene-om-natten",
+      "publisher": "DR",
+      "section": "Politik",
+      "publishedAt": "2026-12-26T16:54:06Z",
+      "summary": "Konservative imod med henvisning til 2.397 sigtelser af 17-årige siden soloreglen; Liberal Alliance vil gå videre end Venstre og udvide de tilladte køretider yderligere."
+    },
+    {
+      "text": "Ny enhed af grønlandske 'rangers' skal styrke Forsvaret",
+      "headline": "Ny enhed af grønlandske 'rangers' skal styrke Forsvaret",
+      "url": "https://www.dr.dk/nyheder/politik/ny-enhed-af-groenlandske-rangers-skal-styrke-forsvaret",
+      "publisher": "DR",
+      "section": "Politik",
+      "publishedAt": "2026-12-26T15:09:47Z",
+      "summary": "Danmark og Grønland opretter pilot-rangerenhed af lokale fiskere og jægere i Østgrønland til patruljering og suverænitetshåndhævelse."
+    },
+    {
+      "text": "DSB's kompensation til kunder overstiger i år 120 millioner",
+      "headline": "DSB's kompensation til kunder overstiger i år 120 millioner",
+      "url": "https://www.dr.dk/nyheder/indland/dsb-s-kompensation-til-kunder-overstiger-i-aar-120-millioner",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-28T06:26:01Z",
+      "summary": "DSB har udbetalt 124,6 mio. kr. i rejsetidsgaranti i årets 11 første måneder – første gang over 100 mio., mod 65,3 mio. i 2025."
+    },
+    {
+      "text": "Hun kom i Folketinget for Borgernes Parti. Efter en uge fortrød Nadja Isaksen det hele",
+      "headline": "Hun kom i Folketinget for Borgernes Parti. Efter en uge fortrød Nadja Isaksen det hele",
+      "url": "https://www.altinget.dk/artikel/hun-kom-i-folketinget-for-borgernes-parti-efter-en-uge-fortroed-nadja-isaksen-det-hele",
+      "publisher": "Altinget",
+      "section": "Politik",
+      "publishedAt": "2026-12-28T01:00:00Z",
+      "summary": "Den nye folketingspolitiker har forladt Borgernes Parti 40 dage efter sin indtræden, mens partiet er i hastig opløsning."
+    },
+    {
+      "text": "Vicedirektør i Tænketanken Europa: Krisen i Ceuta afslørede et større dilemma for det europæiske samarbejde",
+      "headline": "Vicedirektør i Tænketanken Europa: Krisen i Ceuta afslørede et større dilemma for det europæiske samarbejde",
+      "url": "https://www.altinget.dk/artikel/vicedirektoer-i-taenketanken-europa-krisen-i-ceuta-afsloerede-et-stoerre-dilemma-for-det-europaeiske-samarbejde",
+      "publisher": "Altinget",
+      "section": "Udland",
+      "publishedAt": "2026-12-28T01:00:00Z",
+      "summary": "Analyse: hensynet til hjemlige vælgere vejede tungere end EU-partnerskabet under sommerens Ceuta-krise."
+    },
+    {
+      "text": "Gidsels vilde 2026 – har overhalet Karabatic og Mikkel Hansen",
+      "headline": "Gidsels vilde 2026 – har overhalet Karabatic og Mikkel Hansen",
+      "url": "https://sport.tv2.dk/haandbold/2026-12-27-gidsels-vilde-2026-har-overhalet-karabatic-og-mikkel-hansen",
+      "publisher": "TV 2 Sport",
+      "section": "Håndbold",
+      "publishedAt": "2026-12-27T10:54:00Z",
+      "summary": "317 Bundesliga-mål og 161 Champions League-mål, begge ligarekorder; tredje år i træk som verdens bedste håndboldspiller."
+    },
+    {
+      "text": "Vingegaard i markant ændring – ekspert ser klart potentiale",
+      "headline": "Vingegaard i markant ændring – ekspert ser klart potentiale",
+      "url": "https://sport.tv2.dk/cykling/2026-12-27-vingegaard-i-markant-aendring-ekspert-ser-klart-potentiale",
+      "publisher": "TV 2 Sport",
+      "section": "Cykling",
+      "publishedAt": "2026-12-27T16:51:00Z",
+      "summary": "Vingegaard er for første gang begyndt styrketræning; planlagt comeback i marts 2027 ved Tirreno-Adriatico."
+    },
+    {
+      "text": "Dansker leverer overlevelses-guide til Manchester United",
+      "headline": "Dansker leverer overlevelses-guide til Manchester United",
+      "url": "https://www.dr.dk/sporten/fodbold/england/hvordan-undgaar-manchester-united-nedrykning-her-er-tre-gode-raad-fra-en-der-selv-har-proevet-det",
+      "publisher": "DR Sporten",
+      "section": "Fodbold",
+      "publishedAt": "2026-12-27T08:37:00Z",
+      "summary": "Man Utd ligger sidst i Premier League for første gang siden 1936; tidligere dansk forsvarsspiller Thomas Gaardsøe giver tre konkrete råd."
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "simpsons-paradoks-gennemsnit",
+    "title": "Gennemsnittet, der peger den forkerte vej",
+    "thesis": "En tendens, der holder i hver undergruppe af et datasæt, kan vende til sin modsætning, når grupperne lægges sammen – ikke en sjælden kuriositet, men en strukturel risiko, når grupperne har forskellig størrelse, hvilket de næsten altid har.",
+    "body": [
+      "Det klassiske eksempel er UC Berkeleys optagelsestal fra 1973. Samlet blev 44 procent af mændene optaget mod kun 35 procent af kvinderne. Men brudt ned på institut vendte billedet: på ét institut havde kvinder 82 procents optagelse mod mændenes 62, på et andet 68 mod 63.",
+      "Forklaringen var ikke forskelsbehandling i det enkelte institut, men at kvinder søgte ind på institutter med lavere optagelsesprocent for alle. Lagt sammen uden at tage højde for det opstod et gennemsnit, der pegede modsat af virkeligheden i næsten hvert institut."
+    ],
+    "uncertainty": "Hvis nogen kan vise, at denne effekt kun opstår i særligt konstruerede datasæt – og ikke er en risiko, der lurer i de fleste datasæt med ulige store undergrupper – er min pointe forkert, og gennemsnit fortjener mere tillid, end jeg giver dem her.",
+    "topics": [
+      "statistik",
+      "metode"
+    ],
+    "claims": [
+      {
+        "text": "I UC Berkeleys optagelsestal fra 1973 blev 44 procent af mandlige ansøgere optaget mod 35 procent af kvindelige ansøgere samlet set, mens kvinder havde højere optagelsesprocent end mænd på flere af de største institutter (for eksempel 82 mod 62 procent og 68 mod 63 procent).",
+        "sourceUrls": [
+          "https://en.wikipedia.org/wiki/Simpson%27s_paradox"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Simpson's paradox",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Simpson%27s_paradox",
+        "publishedAt": "2026-09-27T05:55:36Z",
+        "kind": "reporting"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-mrplayer-20261228",
+      "mode": "watch",
+      "kind": "Dokumentarfilm",
+      "status": "new",
+      "title": "Mr Player: The Extraordinary Life of a Champion",
+      "creator": "Chris Green & Gareth Whittaker",
+      "provider": "Amazon Prime Video",
+      "url": "https://www.primevideo.com/detail/0GEV3STND7AO6RXL82WXOEEM54",
+      "availability": "Prime Video-abonnement. Regional tilgængelighed, herunder i Danmark, er ikke uafhængigt bekræftet ud over selve titeloversigten på Prime Video.",
+      "commitment": "97 min",
+      "description": "97 minutters officiel dokumentar om golflegenden Gary Players ni årtier i sporten, bygget på to års adgang til hans private arkiv, med interviews med Nicklaus, Faldo, Els, Langer og Trevino.",
+      "rationale": "Golf er en fast interesse, men dette er en menneskelig, arkivbaseret biografi snarere end turneringsstof – det serendipitøse valg uden for den åbenlyse erhvervsprofil, og et sjældent kig på arkivmateriale fra en af sportens længstlevende skikkelser.",
+      "topics": [
+        "golf",
+        "sportsdokumentar"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://m.media-amazon.com/images/S/pv-target-images/b83207b128a79124369bae4eb582e457603f67ceec6158324b951aa7d6bfcc5d.jpg",
+        "credit": "Kilde: Amazon Prime Video",
+        "alt": "Officiel plakat til dokumentaren \"Mr Player\" med Gary Player",
+        "sourceUrl": "https://www.primevideo.com/detail/0GEV3STND7AO6RXL82WXOEEM54"
+      }
+    },
+    {
+      "id": "rec-emin-20261228",
+      "mode": "experience",
+      "kind": "Udstilling",
+      "status": "available",
+      "title": "Tracey Emin: A Second Life",
+      "creator": "Tracey Emin",
+      "provider": "Louisiana Museum of Modern Art",
+      "url": "https://louisiana.dk/en/exhibition/tracey-emin/",
+      "availability": "Åben nu til 18. april 2027, Humlebæk, Danmark. Billetkrav.",
+      "commitment": "museumsbesøg",
+      "description": "Udstilling med værker på tværs af Tracey Emins fire årtier lange karriere – maleri, skulptur, tekstil og film – med titlen \"A Second Life\". Omfang og tema ud over titlen er ikke uafhængigt bekræftet fra museets egen side.",
+      "rationale": "En sjælden mulighed for at se Emins samlede udvikling på én gang, en halv times kørsel fra København – et konkret modstykke til dagens tunge erhvervs- og geopolitikstof.",
+      "topics": [
+        "kunst",
+        "kultur"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-schnabel-20261228",
+      "mode": "read",
+      "kind": "Interview",
+      "status": "new",
+      "title": "Interview with Frankfurter Allgemeine Zeitung",
+      "creator": "Isabel Schnabel",
+      "provider": "Den Europæiske Centralbank (ECB)",
+      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "availability": "Frit tilgængeligt, officiel transskription, engelsk",
+      "commitment": "~10 min læsning",
+      "description": "Afskedsinterview, da Schnabel forlader ECB's direktion for IMF den 3. januar 2027; hun indrømmer, at ECB var sent ude på inflation, og peger på AI-værdiansættelser som en ny risiko for finansiel stabilitet.",
+      "rationale": "Et sjældent øjeblik, hvor et siddende ECB-direktionsmedlem indrømmer en fejl offentligt i sin sidste uge i embedet – relevant for enhver, der følger pengepolitik og den faste kronekurs, Danmark er bundet af.",
+      "topics": [
+        "pengepolitik",
+        "makro"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-tradeoff-20261228",
+      "mode": "listen",
+      "kind": "Podcast",
+      "status": "new",
+      "title": "What does trade policy have to do to get a bar of chocolate into our hands, and who benefits along the way?",
+      "creator": "EU-Kommissionen, DG TRADE",
+      "provider": "Trade-Off (EU-Kommissionens podcast)",
+      "url": "https://policy.trade.ec.europa.eu/trade-podcast_en",
+      "availability": "Gratis, Spotify/Apple Podcasts/RSS",
+      "commitment": "34 min",
+      "description": "EU-Kommissionens egen handelspolitik-podcast bruger kakao- og chokoladekæden til at vise, hvordan værdien i en handelskæde fordeler sig mellem led og lande.",
+      "rationale": "Et letfordøjeligt, officielt format, der gør handelspolitikkens abstrakte mekanik konkret gennem ét produkt – en god modvægt til dagens tungere handelsstof, fra samme type institution, der skriver EU's regler.",
+      "topics": [
+        "handelspolitik",
+        "eu"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 95,
+    "freshness": 82,
+    "novelty": 72,
+    "perspectiveBalance": 78,
+    "render": 100
+  }
+}
