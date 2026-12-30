@@ -1,0 +1,717 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-2026-12-30",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T05:52:26Z",
+  "readingMinutes": 10,
+  "title": "Thomas' Nyheder",
+  "dek": "Et forlig lukker en af de sidste udbytteskattesager, DI åbner dør til Sydamerika, og EU's skovlov skærpes administrativt fra i dag - plus dronningens popularitet, en reddet odderunge og ulovligt fyrværkeri på Snapchat.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-hoopp-forlig-20261230",
+      "eventKey": "hoopp-udbytteskat-forlig-2026",
+      "materialFacts": [
+        "HOOPP betaler 1,6 mia. kr. tilbage til den danske stat i forlig med Skatteforvaltningen",
+        "Sagen ved Østre Landsret, berammet til 12. januar 2027, er hævet som følge af forliget",
+        "Omkring 6 mia. kr. er nu i alt hjemtaget i de danske udbytteskattesager efter 2015-skandalen"
+      ],
+      "section": "Erhverv",
+      "headline": "Efter årelang strid om udbytteskat: Canadisk pensionskasse betaler 1,6 mia. tilbage til Danmark",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/penge/efter-aarelang-strid-om-udbytteskat-canadisk-pensionskasse-betaler-1-6-mia-tilbage-til-danmark",
+      "subheadline": "Den canadiske pensionskasse HOOPP afslutter en af de sidste store sager fra 2015-skandalen om udbytteskat med et forlig på 1,6 mia. kr.",
+      "body": [
+        "Skatteforvaltningen har indgået forlig med den canadiske pensionskasse HOOPP (Healthcare of Ontario Pension Plan) i en af de sidste store sager fra udbytteskat-skandalen. HOOPP betaler 1,6 mia. kr. tilbage, og retssagen ved Østre Landsret, der ellers skulle starte 12. januar 2027, er nu hævet.",
+        "Sagen stammer fra den såkaldte bankordning, hvor Danske Bank, Nordea og SEB frem til 2015 kunne søge refusion af udbytteskat for udenlandske kunder. HOOPP fik ad den vej 900 mio. kr. i refusion 2011-2016, før ordningen blev erklæret ulovlig, og staten rejste sag i 2018."
+      ],
+      "whyItMatters": "Forliget er en af flere sager, der tilsammen har hentet omkring 6 mia. kr. hjem til statskassen efter 2015-skandalen. HOOPP understreger, at forliget ikke påvirker udbetalingerne til fondens over 500.000 medlemmer, sundhedsansatte i Ontario.",
+      "analysis": "At sagen lukkes ved forlig, tre uger før den skulle for landsretten, er typisk for sagerne nu: dyre retssager erstattes af forlig, når bevisbyrden er svær at vinde fuldt ud, men risikoen ved at tabe er for stor for modparten.",
+      "counterpoint": "Professor Michael Gøtze peger på bagsiden: myndighederne kradser gode penge ind, men pengene skal hurtigt udbetales igen til dækning af advokatregninger.",
+      "topics": [
+        "erhverv",
+        "skat",
+        "danmark"
+      ],
+      "entities": [
+        "Skatteforvaltningen",
+        "HOOPP",
+        "Lars Aagaard",
+        "Østre Landsret",
+        "Michael Gøtze"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 65,
+        "novelty": 55,
+        "sourceQuality": 90,
+        "personalRelevance": 60,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "HOOPP betaler 1,6 mia. kr. tilbage til den danske stat i forlig med Skatteforvaltningen",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/efter-aarelang-strid-om-udbytteskat-canadisk-pensionskasse-betaler-1-6-mia-tilbage-til-danmark",
+            "https://nyheder.tv2.dk/business/2026-12-29-skattestyrelsen-indgaar-forlig-16-milliarder-kommer-retur"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Sagen ved Østre Landsret, berammet til 12. januar 2027, er hævet",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/efter-aarelang-strid-om-udbytteskat-canadisk-pensionskasse-betaler-1-6-mia-tilbage-til-danmark",
+            "https://nyheder.tv2.dk/business/2026-12-29-skattestyrelsen-indgaar-forlig-16-milliarder-kommer-retur"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Citat fra Michael Gøtze om advokatomkostninger",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/penge/efter-aarelang-strid-om-udbytteskat-canadisk-pensionskasse-betaler-1-6-mia-tilbage-til-danmark"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Efter årelang strid om udbytteskat: Canadisk pensionskasse betaler 1,6 mia. tilbage til Danmark",
+          "publisher": "DR Nyheder",
+          "url": "https://www.dr.dk/nyheder/penge/efter-aarelang-strid-om-udbytteskat-canadisk-pensionskasse-betaler-1-6-mia-tilbage-til-danmark",
+          "publishedAt": "2026-12-29T17:02:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Skattestyrelsen indgår forlig – 1,6 milliarder kommer retur",
+          "publisher": "TV 2 Nyheder",
+          "url": "https://nyheder.tv2.dk/business/2026-12-29-skattestyrelsen-indgaar-forlig-16-milliarder-kommer-retur",
+          "publishedAt": "2026-12-29T10:16:22Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/pifjowrw/20260619-135617-5.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR Nyheder",
+        "alt": "Stak af danske mønter som illustration af den tilbagebetalte udbytteskat",
+        "sourceUrl": "https://www.dr.dk/nyheder/penge/efter-aarelang-strid-om-udbytteskat-canadisk-pensionskasse-betaler-1-6-mia-tilbage-til-danmark"
+      }
+    },
+    {
+      "id": "story-di-saopaulo-20261230",
+      "eventKey": "di-saopaulo-mercosur-2026",
+      "materialFacts": [
+        "DI åbner nyt kontor i São Paulo ledet af Christian Wolthers og Lauritz Stræde Hansen",
+        "Kontoret skal udnytte EU-Mercosur-aftalen, der efter 26 års forhandling trådte i kraft i 2026",
+        "DI vurderer en dansk eksportgevinst på over 13,5 mia. kr. årligt"
+      ],
+      "section": "Erhverv",
+      "headline": "DI åbner døren til Sydamerika i 2027",
+      "primarySourceUrl": "https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/12/di-abner-doren-til-sydamerika-i-2027",
+      "subheadline": "Dansk Industri åbner kontor i São Paulo for at hjælpe danske virksomheder med at udnytte EU's nye handelsaftale med Mercosur-landene.",
+      "body": [
+        "Dansk Industri har åbnet et kontor i São Paulo for at hjælpe danske virksomheder ind på det sydamerikanske marked, efter EU og Mercosur-landene landede en handelsaftale i 2026 efter 26 års forhandling. Kontoret ledes af Christian Wolthers og Lauritz Stræde Hansen.",
+        "DI vurderer, at aftalen kan løfte dansk eksport med over 13,5 mia. kr. årligt, især maskiner, medicinsk udstyr og energiteknologi. Kommissionen sætter EU's eksportgevinst til ca. 366 mia. kr. årligt i et marked med 700 mio. forbrugere."
+      ],
+      "whyItMatters": "For en eksportnation med høj koncentrationsrisiko er et marked med toldlettelser en sjælden mulighed for at sprede eksporten væk fra få, store aftagerlande - den type åbning DI har brugt årtier på at udnytte.",
+      "analysis": "At kontoret ledes af navngivne, lokale chefer frem for at styres fra København, signalerer en flerårig satsning - ikke blot et forsøg på at udnytte toldlettelserne i aftalens første år.",
+      "topics": [
+        "erhverv",
+        "eksport",
+        "latinamerika",
+        "di"
+      ],
+      "entities": [
+        "Dansk Industri",
+        "Kinga Szabo Christensen",
+        "Lauritz Hansen",
+        "Christian Wolthers",
+        "Mercosur"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 70,
+        "novelty": 60,
+        "sourceQuality": 75,
+        "personalRelevance": 85,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "DI åbner nyt kontor i São Paulo ledet af Christian Wolthers og Lauritz Stræde Hansen",
+          "sourceUrls": [
+            "https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/12/di-abner-doren-til-sydamerika-i-2027"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "DI vurderer en dansk eksportgevinst på over 13,5 mia. kr. årligt",
+          "sourceUrls": [
+            "https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/12/di-abner-doren-til-sydamerika-i-2027"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "DI åbner døren til Sydamerika i 2027",
+          "publisher": "Dansk Industri",
+          "url": "https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/12/di-abner-doren-til-sydamerika-i-2027",
+          "publishedAt": "2026-12-29T08:51:29Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://www.danskindustri.dk/globalassets/di-business/diverse/di-brasilien-team-ledelse.jpg",
+        "credit": "Kilde: Dansk Industri",
+        "alt": "Christian Wolthers, Kinga Szabo Christensen og Lauritz Stræde Hansen fra DI's nye kontor i São Paulo",
+        "sourceUrl": "https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/12/di-abner-doren-til-sydamerika-i-2027"
+      }
+    },
+    {
+      "id": "story-eudr-ikraft-20261230",
+      "eventKey": "eudr-ikrafttraeden-2026",
+      "materialFacts": [
+        "EUDR træder i kraft for mellemstore og store virksomheder den 30. december 2026",
+        "DI har forhandlet forenklinger igennem, bl.a. lettere dokumentationskrav",
+        "Kommissionen vurderer en besparelse på ca. 6 mia. euro årligt for europæiske virksomheder"
+      ],
+      "section": "EU",
+      "headline": "EU's forenklede skovrydningsforordning gælder fra nytår",
+      "primarySourceUrl": "https://www.danskindustri.dk/politik-og-analyser/di-mener/miljoenergi/nyheder-fra-miljo-og-klima/2026/12/eus-skovrydningsforordning-trader-i-kraft-med-enklere-regler",
+      "subheadline": "EU's skovrydningsforordning (EUDR) bliver i dag bindende for mellemstore og store virksomheder, efter DI har forhandlet lettelser i dokumentationskravene igennem.",
+      "body": [
+        "EU's skovrydningsforordning (EUDR) træder i kraft for mellemstore og store virksomheder 30. december 2026 og rammer varer som træ, kaffe, kakao, soja, palmeolie og kvæg. Virksomhederne skal dokumentere, at varerne ikke stammer fra nyligt afskovet jord.",
+        "Dansk Industri har forhandlet forenklinger igennem: lettere dokumentationskrav, ansvaret for due diligence flyttet til det første led på EU-markedet, og særregler for små producenter. Kommissionen vurderer besparelsen til ca. 6 mia. euro årligt."
+      ],
+      "whyItMatters": "Forordningen er et eksempel på EU's forenklingsspor: vedtagne regler strammes administrativt, før de træder i kraft, fordi erhvervslivet har presset på - den kamp, DI og BusinessEurope fører i Bruxelles.",
+      "analysis": "At forenklingen kommer gennem forhandling, ikke ved at kravene opgives, er mønsteret for EU's grønne regelsæt: kravene består, men bliver billigere at efterleve for virksomheder med styr på kæden.",
+      "topics": [
+        "eu",
+        "regulering",
+        "erhverv",
+        "di"
+      ],
+      "entities": [
+        "Dansk Industri",
+        "EU-Kommissionen",
+        "EUDR"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 60,
+        "novelty": 40,
+        "sourceQuality": 70,
+        "personalRelevance": 70,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "EUDR træder i kraft for mellemstore og store virksomheder den 30. december 2026",
+          "sourceUrls": [
+            "https://www.danskindustri.dk/politik-og-analyser/di-mener/miljoenergi/nyheder-fra-miljo-og-klima/2026/12/eus-skovrydningsforordning-trader-i-kraft-med-enklere-regler"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Kommissionen vurderer en besparelse på ca. 6 mia. euro årligt",
+          "sourceUrls": [
+            "https://www.danskindustri.dk/politik-og-analyser/di-mener/miljoenergi/nyheder-fra-miljo-og-klima/2026/12/eus-skovrydningsforordning-trader-i-kraft-med-enklere-regler"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "EU's forenklede skovrydningsforordning gælder fra nytår",
+          "publisher": "Dansk Industri",
+          "url": "https://www.danskindustri.dk/politik-og-analyser/di-mener/miljoenergi/nyheder-fra-miljo-og-klima/2026/12/eus-skovrydningsforordning-trader-i-kraft-med-enklere-regler",
+          "publishedAt": "2026-12-15T08:17:32Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-de-cyberakut-20261230",
+      "eventKey": "dansk-erhverv-cyberakutpakke-2026",
+      "materialFacts": [
+        "Dansk Erhverv fremlægger en akutpakke med tre forslag til styrket cybersikkerhed",
+        "Globalt er 107.063 sårbarheder registreret i årets første 11 måneder mod 42.659 i samme periode 2025"
+      ],
+      "section": "Erhverv",
+      "headline": "2,5 gange så mange sikkerhedshuller – Dansk Erhverv fremlægger akutpakke for cyberområdet",
+      "primarySourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/25-gange-sa-mange-sikkerhedshuller--dansk-erhverv-fremlagger-akutpakke-for-cyberomradet",
+      "subheadline": "Dansk Erhverv foreslår nationale cyberøvelser, mere rådgivning til SMV'er og lettere medfinansiering, efter antallet af kendte sikkerhedshuller er eksploderet i 2026.",
+      "body": [
+        "Dansk Erhverv har fremlagt en akutpakke for cybersikkerhed efter tal, der viser 107.063 offentliggjorte sårbarheder i årets første 11 måneder mod 42.659 i samme periode 2025 - en stigning på 2,5 gange, ifølge den amerikanske database NVD.",
+        "Pakken rummer tre forslag: årlige nationale cyberøvelser fra 2027 med myndigheder og kritiske virksomheder, mere upartisk rådgivning til SMV'er gennem ordningen Cybersikker Virksomhed, og lettere medfinansiering af forældet sikkerhedsudstyr."
+      ],
+      "whyItMatters": "Joen Magieres fra Dansk Erhverv: 'Antallet af kendte sikkerhedshuller stiger nu så voldsomt, at selv velforberedte virksomheder kan få svært ved at lukke dem i tide' - en kapacitetskrise, ikke kun teknisk.",
+      "analysis": "Forslaget placerer sig i debatten om, hvem der skal betale for sikkerhedsopgraderinger i en SMV-tung økonomi - samme problemstilling som DI's egne krav til digital infrastruktur i erhvervslivets bagland.",
+      "topics": [
+        "erhverv",
+        "cybersikkerhed",
+        "regulering"
+      ],
+      "entities": [
+        "Dansk Erhverv",
+        "Joen Magieres"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 60,
+        "novelty": 50,
+        "sourceQuality": 70,
+        "personalRelevance": 65,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "107.063 sårbarheder registreret jan-nov 2026 mod 42.659 i samme periode 2025",
+          "sourceUrls": [
+            "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/25-gange-sa-mange-sikkerhedshuller--dansk-erhverv-fremlagger-akutpakke-for-cyberomradet"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Citat fra Joen Magieres om sikkerhedshuller",
+          "sourceUrls": [
+            "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/25-gange-sa-mange-sikkerhedshuller--dansk-erhverv-fremlagger-akutpakke-for-cyberomradet"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2,5 gange så mange sikkerhedshuller – Dansk Erhverv fremlægger akutpakke for cyberområdet",
+          "publisher": "Dansk Erhverv",
+          "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/25-gange-sa-mange-sikkerhedshuller--dansk-erhverv-fremlagger-akutpakke-for-cyberomradet",
+          "publishedAt": "2026-12-29T08:01:06Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Dansk Erhverv klar med akutpakke for cybersikkerhed",
+          "publisher": "Computerworld DK",
+          "url": "https://www.computerworld.dk/live/48/dagens-it-nyheder-29-december-2026/?art=298310",
+          "publishedAt": "2026-12-29T09:29:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://www.danskerhverv.dk/contentassets/78e307ee67e748bf8c9253a1e9e83f3b/kreakom-dansk-erhverv-dobbeltmedlemskab-c3c5NDVmWDdqM1ZoYUJSQytuMCtnc25sNlFJPQ.jpg",
+        "credit": "Kilde: Dansk Erhverv",
+        "alt": "2,5 gange så mange sikkerhedshuller – Dansk Erhverv fremlægger akutpakke for cyberområdet",
+        "sourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/25-gange-sa-mange-sikkerhedshuller--dansk-erhverv-fremlagger-akutpakke-for-cyberomradet"
+      }
+    },
+    {
+      "id": "story-kongehus-maaling-20261230",
+      "eventKey": "kongehus-maaling-dec2026",
+      "materialFacts": [
+        "Ny Epinion-måling for DR: Dronning Margrethe topper med 86% positiv omtale",
+        "73% af danskerne ønsker at bevare monarkiet, 15% vil afskaffe det"
+      ],
+      "section": "Danmark",
+      "headline": "Dronning Margrethe indtager topplacering i ny måling",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/dronning-margrethe-indtager-topplacering-i-ny-maaling",
+      "subheadline": "En ny måling for DR viser, at den tidligere regent fortsat er den mest populære person i kongehuset, mens opbakningen til monarkiet ligger stabilt.",
+      "body": [
+        "En ny Epinion-måling for DR viser, at Dronning Margrethe topper danskernes sympati med 86 procent positive, foran Kong Frederik (85 procent) og Dronning Mary (84 procent). Kronprins Christian får 77 procent, Prinsesse Isabella 75 procent.",
+        "73 procent af danskerne ønsker at bevare monarkiet, 15 procent vil afskaffe det - uændret fra sidste år. Royal ekspert Thomas Larsen: 'Kongehuset er et sindbillede på stabilitet og ro, og det bliver kun vigtigere, når verden buldrer og brager.'"
+      ],
+      "whyItMatters": "Tallene bekræfter, at opbakningen til monarkiet ikke har rykket sig siden tronskiftet, selv i et år med uro i verden omkring Danmark - en stabilitet, kongehusets rådgivere typisk fremhæver som en styrke.",
+      "analysis": "At den tidligere regent fortsat topper, mens kongen og dronningen ligger tæt bagved, tyder på, at opbakningen i høj grad er personbåren og optjent over årtier, snarere end knyttet til embedet alene.",
+      "topics": [
+        "danmark",
+        "kongehus"
+      ],
+      "entities": [
+        "Dronning Margrethe",
+        "Kong Frederik",
+        "Dronning Mary",
+        "Epinion",
+        "Thomas Larsen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 40,
+        "decisionValue": 20,
+        "novelty": 45,
+        "sourceQuality": 80,
+        "personalRelevance": 20,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Dronning Margrethe topper med 86% positiv, foran Kong Frederik (85%) og Dronning Mary (84%)",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/dronning-margrethe-indtager-topplacering-i-ny-maaling"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "73% ønsker at bevare monarkiet, 15% vil afskaffe det",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/dronning-margrethe-indtager-topplacering-i-ny-maaling"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dronning Margrethe indtager topplacering i ny måling",
+          "publisher": "DR Nyheder",
+          "url": "https://www.dr.dk/nyheder/indland/dronning-margrethe-indtager-topplacering-i-ny-maaling",
+          "publishedAt": "2026-12-30T05:03:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/ufff0mjo/photo_collage-3.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR Nyheder",
+        "alt": "Fotocollage af Dronning Mary, Dronning Margrethe og Kong Frederik",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/dronning-margrethe-indtager-topplacering-i-ny-maaling"
+      }
+    },
+    {
+      "id": "story-odin-odderunge-20261230",
+      "eventKey": "odderungen-odin-2026",
+      "materialFacts": [
+        "Dyrlæge Hilde Reed reddede en forkommen odderunge i stedet for at aflive den 23. december",
+        "Ungen, døbt Odin, er nu på et center for vilde dyr forud for udsætning"
+      ],
+      "section": "Danmark",
+      "headline": "Odderungen Odin skulle aflives, men dyrlæge sagde nej",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/odderungen-odin-skulle-aflives-men-dyrlaege-sagde-nej",
+      "subheadline": "En dyrlæge i Ringkøbing valgte at redde en forkommen, forældreløs odderunge i stedet for at følge den oprindelige plan om aflivning.",
+      "body": [
+        "En forkommen, forældreløs odderunge blev 23. december bragt til Dyrlægecenter Vest i Ringkøbing for at blive aflivet, efter den i 36 timer havde kaldt forgæves på sin mor. Dyrlæge Hilde Reed valgte i stedet at varme den op og made den med kattemælkserstatning.",
+        "Ungen, der fik navnet Odin, havde en kropstemperatur under 30 grader, men kom sig efter Reeds pleje og tilbragte julen hos hende. 1. juledag blev Odin overført til et center for vilde dyr i Vestjylland, hvor den gradvist skal vænnes til naturen."
+      ],
+      "whyItMatters": "Historien er delt massivt på Facebook og peger på afvejningen, dyrlæger rutinemæssigt står i: hvornår aflivning er rigtig, og hvornår et dyr uden synlige skader eller sygdom fortjener en chance til.",
+      "analysis": "Reeds begrundelse er enkel: hun mener ikke, alle dyr skal aflives, bare fordi de er forældreløse, og vurderede, at ungen hverken var skadet eller syg - en praktisk afvigelse fra proceduren.",
+      "topics": [
+        "danmark",
+        "dyreliv"
+      ],
+      "entities": [
+        "Hilde Reed",
+        "Dyrlægecenter Vest"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 30,
+        "decisionValue": 10,
+        "novelty": 55,
+        "sourceQuality": 75,
+        "personalRelevance": 15,
+        "contrast": 70
+      },
+      "claims": [
+        {
+          "text": "Dyrlæge Hilde Reed reddede odderungen Odin i stedet for at aflive den 23. december",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/odderungen-odin-skulle-aflives-men-dyrlaege-sagde-nej"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Odderungen Odin skulle aflives, men dyrlæge sagde nej",
+          "publisher": "DR Nyheder",
+          "url": "https://www.dr.dk/nyheder/indland/odderungen-odin-skulle-aflives-men-dyrlaege-sagde-nej",
+          "publishedAt": "2026-12-29T13:48:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/egmdkkke/ingen-tilgaengelig-billedbeskrivelse_crop001.png?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR Nyheder",
+        "alt": "Odderungen Odin skulle aflives, men dyrlæge sagde nej",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/odderungen-odin-skulle-aflives-men-dyrlaege-sagde-nej"
+      }
+    },
+    {
+      "id": "story-snapchat-fyrvaerkeri-20261230",
+      "eventKey": "ulovligt-fyrvaerkeri-snapchat-2026",
+      "materialFacts": [
+        "DR's undersøgelse viser, at ulovligt fyrværkeri med op til 350 g sprængstof nemt kan købes på Snapchat",
+        "Fyrværkeriet distribueres videre gennem almindelige pakketjenester uden transportørernes vidende"
+      ],
+      "section": "Danmark",
+      "headline": "Så nemt er det at købe 'lille granat' på Snapchat",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/saa-nemt-er-det-koebe-lille-granat-paa-snapchat",
+      "subheadline": "DR's undersøgelse viser, hvor let ulovligt fyrværkeri med granatlignende sprængkraft kan købes og sendes gennem almindelige pakketjenester.",
+      "body": [
+        "DR har i en måned undersøgt salg af ulovligt fyrværkeri på Snapchat og fandt, at kontakt til sælgere kan etableres på få timer: en krysantemumbombe til 300 kr., mens andre produkter indeholdt op til 350 gram sprængstof, solgt gennem anonyme profiler, der hurtigt genopstår.",
+        "Peter Hald, sikkerhedsleder ved Aarhus Universitet, om et af produkterne: '300 gram netto sprængstof. Det er en lille granat,' og noget af det, han har set, 'kan man blive slået ihjel af.' Politikommissær Sune Fletcher Hjortel: 'Det er et stort problem, for det er jo enormt farligt.'"
+      ],
+      "whyItMatters": "Sælgerne tilbyder selv at sende fyrværkeriet gennem pakketjenester som PostNord, GLS og Dao - en distributionsvej, der rammer bredere end køberne selv.",
+      "analysis": "At hverken Snapchat eller sælgerne har svaret på DR, mens nye profiler erstatter lukkede, ligner håndhævelsesproblemet, politiet beskriver om anmeldelser, der sjældent fører til bøder.",
+      "topics": [
+        "danmark",
+        "kriminalitet",
+        "forbrugersikkerhed"
+      ],
+      "entities": [
+        "Peter Hald",
+        "Sune Fletcher Hjortel",
+        "Snapchat"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 35,
+        "novelty": 55,
+        "sourceQuality": 80,
+        "personalRelevance": 20,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Ulovligt fyrværkeri med op til 350 g sprængstof kan nemt købes på Snapchat",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/saa-nemt-er-det-koebe-lille-granat-paa-snapchat"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Citater fra Peter Hald og Sune Fletcher Hjortel om faren",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/saa-nemt-er-det-koebe-lille-granat-paa-snapchat"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Så nemt er det at købe 'lille granat' på Snapchat",
+          "publisher": "DR Nyheder",
+          "url": "https://www.dr.dk/nyheder/indland/saa-nemt-er-det-koebe-lille-granat-paa-snapchat",
+          "publishedAt": "2026-12-29T10:33:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://asset.dr.dk/imagemanager/magic?server=api.dr.dk&file=%2Fodacache%2Fapi%2FPublication%2FImage%2Furn%3Adr%3Aod3%3Aclippublication%3A6b20f7c2074067000132d746%3FimageId%3D2d547cdb-441e-466c-9c34-2adc747e07ed&im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR Nyheder",
+        "alt": "Så nemt er det at købe 'lille granat' på Snapchat",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/saa-nemt-er-det-koebe-lille-granat-paa-snapchat"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Danske arbejdsgivere søger AI-kompetencer: Står i høj kurs i mange fag",
+      "headline": "Danske arbejdsgivere søger AI-kompetencer: Står i høj kurs i mange fag",
+      "url": "https://www.computerworld.dk/live/48/dagens-it-nyheder-29-december-2026/?art=298321",
+      "publisher": "Computerworld DK",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-29T14:31:00Z",
+      "summary": "Jobindex-tal viser, at jobopslag der nævner AI er steget 73% det seneste år, mens IT-specifikke opslag kun steg 0,5%."
+    },
+    {
+      "text": "Laveste drabstal i mere end 35 år i Danmark",
+      "headline": "Laveste drabstal i mere end 35 år i Danmark",
+      "url": "https://www.tvmidtvest.dk/midt-og-vestjylland/laveste-drabstal-i-mere-end-35-ar-i-danmark-cedac",
+      "publisher": "TV Midtvest (Ritzau)",
+      "section": "Danmark",
+      "publishedAt": "2026-12-30T05:10:00Z",
+      "summary": "28 drabsofre i 27 sager i 2026 - det laveste tal i mindst 35 år, ned fra 35-38 i de foregående tre år."
+    },
+    {
+      "text": "Principielt gennembrud i millionsag: Landmænd kan have store rentebeløb til gode hos staten",
+      "headline": "Principielt gennembrud i millionsag: Landmænd kan have store rentebeløb til gode hos staten",
+      "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/politik/127027/landmaend-kan-have-store-rentebeloeb-til-gode-hos-staten",
+      "publisher": "Effektivt Landbrug",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-29T07:33:00Z",
+      "summary": "Staten anerkender princip om rentebetaling til landmænd, hvis EU-landbrugsstøtte blev tilbageholdt i strid med EU-retten."
+    },
+    {
+      "text": "Vestas secures major US orders despite Trump's opposition to wind power",
+      "headline": "Vestas secures major US orders despite Trump's opposition to wind power",
+      "url": "https://cphpost.dk/2026-12-28/news/round-up/vestas-secures-major-us-orders-despite-trumps-opposition-to-wind-power/",
+      "publisher": "The Copenhagen Post",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-28T10:58:35Z",
+      "summary": "Vestas sikrer 860 MW nye amerikanske ordrer trods Trump-modstand; 2026-ordreindtag når 14.026 MW."
+    },
+    {
+      "text": "Kan stød give amatør fordel mod professionel tennisspiller?",
+      "headline": "Kan stød give amatør fordel mod professionel tennisspiller?",
+      "url": "https://www.dr.dk/sporten/tennis/reels/kan-stoed-give-amatoer-fordel-mod-professionel-tennisspiller",
+      "publisher": "DR Sporten",
+      "section": "Sport",
+      "publishedAt": "2026-12-29T10:00:00Z",
+      "summary": "Davis Cup-spiller Oskar Brostrøm møder skuespiller Nicolaj Kopernikus i håndicap-opgør med 1965-ketsjer og bind for øjnene."
+    },
+    {
+      "text": "Person udsat for røveri på åben gade ved hotel i København",
+      "headline": "Person udsat for røveri på åben gade ved hotel i København",
+      "url": "https://nyheder.tv2.dk/krimi/2026-12-30-person-udsat-for-roeveri-paa-aaben-gade-ved-hotel-i-koebenhavn",
+      "publisher": "TV 2 Nyheder",
+      "section": "Krimi",
+      "publishedAt": "2026-12-30T04:45:50Z",
+      "summary": "Fire anholdt efter røveri på Engvej, Amager, tirsdag aften, da et aftalt møde eskalerede."
+    },
+    {
+      "text": "17-årig varetægtsfængslet efter 'krudtkrig'",
+      "headline": "17-årig varetægtsfængslet efter 'krudtkrig'",
+      "url": "https://www.dr.dk/nyheder/indland/17-aarig-varetaegtsfaengslet-efter-krudtkrig",
+      "publisher": "DR Nyheder",
+      "section": "Danmark",
+      "publishedAt": "2026-12-29T13:26:00Z",
+      "summary": "17-årig fængslet til 19. januar efter at have affyret fyrværkeri mod politiet under en 'krudtkrig' med ca. 100 deltagere i Odense."
+    },
+    {
+      "text": "Kanonslag og krysantemumbomber sendes med pakkeposten: 'Det er fuldstændig uanstændigt'",
+      "headline": "Kanonslag og krysantemumbomber sendes med pakkeposten: 'Det er fuldstændig uanstændigt'",
+      "url": "https://www.dr.dk/nyheder/indland/krysantemumbomber-og-kanonslag-sendes-med-almindelig-pakkepost-der-er-en-chance-man-bliver-slaaet",
+      "publisher": "DR Nyheder",
+      "section": "Danmark",
+      "publishedAt": "2026-12-29T07:12:00Z",
+      "summary": "Ulovligt fyrværkeri sendes via almindelig pakkepost (PostNord, GLS, Dao), uden at transportørerne ved det."
+    },
+    {
+      "text": "Flere hundrede anmeldelser af ulovligt fyrværkeri har kun ført til få bøder",
+      "headline": "Flere hundrede anmeldelser af ulovligt fyrværkeri har kun ført til få bøder",
+      "url": "https://www.dr.dk/nyheder/indland/flere-hundrede-anmeldelser-af-ulovligt-fyrvaerkeri-har-kun-foert-til-faa-boeder",
+      "publisher": "DR Nyheder",
+      "section": "Danmark",
+      "publishedAt": "2026-12-30T05:30:00Z",
+      "summary": "Ca. 300 anmeldelser i to politikredse før jul har ikke ført til bøder for ulovligt fyrværkeri."
+    },
+    {
+      "text": "Danish pharmacies and Matas withdraw eye drops containing PFAS",
+      "headline": "Danish pharmacies and Matas withdraw eye drops containing PFAS",
+      "url": "https://cphpost.dk/2026-12-30/news/round-up/danish-pharmacies-and-matas-withdraw-eye-drops-containing-pfas/",
+      "publisher": "The Copenhagen Post",
+      "section": "Danmark",
+      "publishedAt": "2026-12-30T05:14:45Z",
+      "summary": "Apoteker og Matas har trukket øjendråberne HYLO EvoTears efter Informations afsløring af PFAS-indhold."
+    },
+    {
+      "text": "Hemmelige ejere og ukendte formål: Mørklagte datacentre er »meget bekymrende«",
+      "headline": "Hemmelige ejere og ukendte formål: Mørklagte datacentre er »meget bekymrende«",
+      "url": "https://ing.dk/artikel/hemmelige-ejere-og-ukendte-formaal-moerklagte-datacentre-er-meget-bekymrende-0",
+      "publisher": "Ingeniøren",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "summary": "Flere danske kommuner kan ikke identificere de reelle ejere af mindst ni kommende datacentre."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-vibskov-exhibition",
+      "mode": "experience",
+      "kind": "udstilling",
+      "status": "available",
+      "title": "Henrik Vibskov: The Exhibition",
+      "creator": "Henrik Vibskov",
+      "provider": "Designmuseum Danmark",
+      "url": "https://designmuseum.dk/henrikvibskov/",
+      "availability": "Vises på Designmuseum Danmark, Bredgade 68, København, frem til 28. februar 2027",
+      "commitment": "~1-2 timers besøg",
+      "description": "Designmuseets hidtil største retrospektiv over Henrik Vibskovs 25 år som designer og kunstner: 44 montrer med objekter og prototyper fra hans studie, modekollektioner og store, gennemgribelige installationer.",
+      "rationale": "Vibskov er et af de få danske en-mands-mærker, der har bygget reel international eksportrække ud fra et personligt navn - en relevant parallel, når man selv bygger en ny, personlig konsulentpraksis op fra bunden efter en lang karriere i en stor organisation.",
+      "topics": [
+        "kultur",
+        "design",
+        "iværksætteri"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://www.kulturkupeen.dk/wp-content/uploads/2026/10/IMG_0655vib3-rotated.jpg",
+        "credit": "Foto: US.",
+        "alt": "Besøgende foran en af Henrik Vibskovs store installationer med røde og hvide vinger på udstillingen på Designmuseum Danmark",
+        "sourceUrl": "https://designmuseum.dk/henrikvibskov/"
+      }
+    },
+    {
+      "id": "rec-apple-in-china-book",
+      "mode": "read",
+      "kind": "bog",
+      "status": "available",
+      "title": "Apple in China: The Capture of the World's Greatest Company",
+      "creator": "Patrick McGee",
+      "provider": "Scribner",
+      "url": "https://en.wikipedia.org/wiki/Apple_in_China",
+      "availability": "Udgivet 13. maj 2025 i trykt og digital udgave",
+      "commitment": "~9-10 timers læsning",
+      "description": "Patrick McGees undersøgelse af, hvordan Apples årtier lange fremstillingsforhold til Kina gjorde landet til en avanceret elektronikstormagt - og hvad det kostede at bygge den afhængighed op.",
+      "rationale": "Du har selv brugt år på at bygge DI's Kina-kontor og rådgive om de-risking - bogen giver et detaljeret modstykke fra den anden side af bordet: hvordan en vestlig virksomheds egen leverandørstrategi overførte kompetence, ikke kun kapital, til Kina.",
+      "topics": [
+        "kina",
+        "industripolitik",
+        "forsyningskæder"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-ones-and-tooze-podcast",
+      "mode": "listen",
+      "kind": "podcast",
+      "status": "available",
+      "title": "Is Europe Falling Behind?",
+      "creator": "Adam Tooze og Cameron Abadi",
+      "provider": "Ones and Tooze (Foreign Policy)",
+      "url": "https://open.spotify.com/episode/7eCn1rbNMwbO0LQxsDAQWb",
+      "availability": "Tilgængelig på Spotify og Apple Podcasts",
+      "commitment": "~35-40 minutters lytning",
+      "description": "Adam Tooze og Cameron Abadi diskuterer Draghi-rapportens tese om voksende vækstgab mellem EU og USA, med indspark fra Paul Krugman og Philippe Aghion om, hvad der reelt driver forskellen.",
+      "rationale": "Samtalen går direkte til kernen af den europæiske konkurrenceevne-debat, som BusinessEurope og DI fører i Bruxelles - et skarpt modstykke til de officielle Kommissions-linjer, med økonomer der er uenige om, hvor meget af gabet der faktisk er reelt.",
+      "topics": [
+        "eu",
+        "konkurrenceevne",
+        "makroøkonomi"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-cebri-brazil-journal",
+      "mode": "read",
+      "kind": "tidsskriftartikel",
+      "status": "available",
+      "title": "Industrializing the Green Advantage: Brazil in the Midst of the Transition",
+      "creator": "Santos & Giusti",
+      "provider": "CEBRI-Journal",
+      "url": "https://cebri.org/revista/en/artigo/290/industrializing-the-green-advantage",
+      "availability": "Frit tilgængelig online, CEBRI-Journal Year 5, No. 18",
+      "commitment": "~20 minutters læsning",
+      "description": "En analyse af, hvordan Brasilien kan omsætte sin grønne energi- og biodiversitetsfordel til industriel opgradering frem for blot at eksportere råvarer - lige nu, hvor DI selv åbner dørene til markedet.",
+      "rationale": "Et naturligt følgestykke til dagens nyhed om DI's nye São Paulo-kontor: forstå, hvilken type brasiliansk industripolitik danske virksomheder reelt møder, før man selv rådgiver nogen om at gå ind på markedet.",
+      "topics": [
+        "brasilien",
+        "groen-omstilling",
+        "industripolitik"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 70,
+    "freshness": 75,
+    "novelty": 55,
+    "perspectiveBalance": 60,
+    "render": 100
+  }
+}
