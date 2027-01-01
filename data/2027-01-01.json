@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "thomas-20270101-full",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T05:29:43Z",
+  "readingMinutes": 11,
+  "title": "Thomas' Nyheder",
+  "dek": "Nytårsdag: USA's angreb på Cuba splitter FN's Sikkerhedsråd, to danske fonde skifter topchef, og selskabsskatten falder for første gang i ti år.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-cuba-strikes-20270101",
+      "eventKey": "cuba-us-strikes-un-security-council-2026-12",
+      "materialFacts": [
+        "USA angreb 28. december et flådeværft og militæranlæg i Havnen i Havanna; Cuba afbrød derefter de diplomatiske forbindelser til USA",
+        "FN's Sikkerhedsråd holdt 29.-30. december et hastemøde; Danmarks FN-ambassadør kaldte angrebet ulovligt",
+        "Amerikansk efterretning har ikke selv bekræftet det cubanske missilprogram, administrationen bruger som begrundelse"
+      ],
+      "section": "Udenrigspolitik",
+      "headline": "Fire grunde til at Trump angriber Cuba nu",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/fire-grunde-til-trump-angriber-cuba-nu",
+      "subheadline": "USA's flådeangreb på Havnen i Havanna udløste et hastemøde i FN's Sikkerhedsråd og en dansk advarsel om et farligt præcedens – mens amerikansk efterretning selv betvivler begrundelsen",
+      "body": [
+        "Natten til 28. december angreb amerikanske styrker et flådeværft og et militæranlæg i Havnen i Havanna, skriver DR. Cuba svarede med at afbryde de diplomatiske forbindelser til USA. USA's FN-udsending Mike Waltz fremviste under FN-mødet kort og billeder, han sagde understøttede USA's position, heriblandt det han kaldte dronebåde bygget til at sprænge.",
+        "FN's Sikkerhedsråd holdt et hastemøde 29.-30. december, hvor blandt andre Rusland og Brasilien afviste den amerikanske begrundelse. Danmarks FN-ambassadør Christina Lassen kaldte angrebet ulovligt og et 'farligt præcedens'."
+      ],
+      "whyItMatters": "Et amerikansk militærangreb på et land i den vestlige halvkugle, en brudt diplomatisk forbindelse og et FN-hastemøde er en konfrontationsskala, regionen ikke har set i årtier, og lægger pres på andre landes forhold til Washington.",
+      "analysis": "Sagen er usædvanlig, fordi begrundelsen vakler: tre efterretningskilder siger, man ikke har bekræftet et cubansk missilprogram, og specialisten Decker Eveleth fandt ingen produktionsanlæg på satellitbilleder.",
+      "counterpoint": "Administrationen fastholder, at truslen er reel og henviser til et israelsk tip fra 2025 om iransk droneoverførsel – aldrig selv bekræftet af amerikanske myndigheder.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/l0lbnhd5/20261228-163029-2.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Donald Trump taler ved et pressemøde om angrebet på Cuba, flankeret af udenrigsminister Marco Rubio og forsvarsminister Pete Hegseth.",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/fire-grunde-til-trump-angriber-cuba-nu"
+      },
+      "topics": [
+        "geopolitik",
+        "usa",
+        "cuba",
+        "udenrigspolitik"
+      ],
+      "entities": [
+        "USA",
+        "Cuba",
+        "Donald Trump",
+        "FN's Sikkerhedsråd",
+        "Christina Lassen",
+        "Mike Waltz"
+      ],
+      "isLead": true,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 90,
+        "decisionValue": 40,
+        "novelty": 70,
+        "sourceQuality": 85,
+        "personalRelevance": 20,
+        "contrast": 65
+      },
+      "claims": [
+        {
+          "text": "USA angreb 28. december et flådeværft og militæranlæg i Havnen i Havanna; Cuba afbrød efterfølgende de diplomatiske forbindelser til USA",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/fire-grunde-til-trump-angriber-cuba-nu"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "FN's Sikkerhedsråd holdt 29.-30. december et hastemøde; Danmarks FN-ambassadør Christina Lassen kaldte angrebet ulovligt og et farligt præcedens",
+          "sourceUrls": [
+            "https://thenightly.com.au/politics/world/us-cuba-strikes-condemned-by-united-nations-security-council-at-emergency-meeting--c-23351134"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Tre amerikanske efterretningskilder siger, man ikke har bekræftet et cubansk missilprogram; en missilspecialist fandt ingen produktionsanlæg på satellitbilleder",
+          "sourceUrls": [
+            "https://www.ibtimes.co.uk/us-intelligence-cuban-missile-programme-trump-strikes-1842221"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fire grunde til at Trump angriber Cuba nu",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/fire-grunde-til-trump-angriber-cuba-nu",
+          "publishedAt": "2026-12-28T20:35:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "US Cuba strikes condemned by United Nations Security Council at emergency meeting",
+          "publisher": "The Nightly",
+          "url": "https://thenightly.com.au/politics/world/us-cuba-strikes-condemned-by-united-nations-security-council-at-emergency-meeting--c-23351134",
+          "publishedAt": "2026-12-30T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "US Intelligence Does Not Support Trump's Claim That Cuba Is Developing Missiles That Can Hit America: Report",
+          "publisher": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/us-intelligence-cuban-missile-programme-trump-strikes-1842221",
+          "publishedAt": "2026-12-31T00:00:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-danske-fonde-20270101",
+      "eventKey": "danske-fonde-ny-ledelse-2027",
+      "materialFacts": [
+        "Mads Krogsgaard Thomsen tiltræder 1. januar 2027 som ny formand for Novo Nordisk Fonden; Flemming Konradsen bliver ny CEO",
+        "Karsten Munk Knudsen, hidtil CFO i Novo Nordisk A/S, tiltræder samme dag som ny CEO for Lundbeckfonden"
+      ],
+      "section": "Erhverv",
+      "headline": "Novo Nordisk Fonden udnævner ny formand og ny CEO",
+      "primarySourceUrl": "https://novonordiskfonden.dk/nyheder/novo-nordisk-fonden-udnaevner-ny-formand-og-ny-ceo",
+      "subheadline": "Landets to største erhvervsfonde bag børsnoteret medicinalindustri får nye topchefer samme dag – begge med rødder i Novo Nordisk",
+      "body": [
+        "Fra i dag er Mads Krogsgaard Thomsen ny bestyrelsesformand for Novo Nordisk Fonden efter Lars Rebien Sørensen, der stopper efter otte år. Flemming Konradsen tiltræder som ny administrerende direktør. Fonden ejer gennem det helejede Novo Holdings den bestemmende aktiepost i blandt andre Novo Nordisk A/S.",
+        "Samme dag tiltræder Karsten Munk Knudsen, indtil nu CFO i Novo Nordisk A/S, som ny CEO for Lundbeckfonden efter Lene Skole og bliver samtidig observatør i bestyrelserne for H. Lundbeck A/S, ALK-Abelló A/S og Falck A/S."
+      ],
+      "whyItMatters": "To af Danmarks mest magtfulde erhvervsfonde skifter ledelse samme uge, og begge chefer kommer fra Novo Nordisk A/S.",
+      "analysis": "For en rådgiver, der genopbygger sit netværk efter en karriere i erhvervsorganisationerne, er det den slags skift, der skaber åbninger: nye topchefer genbesætter ofte rådgiver- og bestyrelsesposter i deres første år.",
+      "image": {
+        "url": "https://novonordiskfonden.dk/storage/media/Untitled-Design-6.png",
+        "credit": "Kilde: Novo Nordisk Fonden",
+        "alt": "Foto fra Novo Nordisk Fondens meddelelse om ny bestyrelsesformand og ny administrerende direktør.",
+        "sourceUrl": "https://novonordiskfonden.dk/nyheder/novo-nordisk-fonden-udnaevner-ny-formand-og-ny-ceo"
+      },
+      "topics": [
+        "danske-fonde",
+        "ledelsesskifte",
+        "pharma",
+        "who-is-moving"
+      ],
+      "entities": [
+        "Novo Nordisk Fonden",
+        "Mads Krogsgaard Thomsen",
+        "Flemming Konradsen",
+        "Lars Rebien Sørensen",
+        "Lundbeckfonden",
+        "Karsten Munk Knudsen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 75,
+        "novelty": 55,
+        "sourceQuality": 90,
+        "personalRelevance": 85,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Mads Krogsgaard Thomsen tiltræder 1. januar 2027 som ny formand for Novo Nordisk Fonden efter Lars Rebien Sørensen; Flemming Konradsen tiltræder som ny CEO",
+          "sourceUrls": [
+            "https://novonordiskfonden.dk/nyheder/novo-nordisk-fonden-udnaevner-ny-formand-og-ny-ceo"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Karsten Munk Knudsen, hidtil CFO i Novo Nordisk A/S, tiltræder samme dag som ny CEO for Lundbeckfonden efter Lene Skole",
+          "sourceUrls": [
+            "https://lundbeckfonden.com/nyheder/karsten-munk-knudsen-ny-ceo"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Novo Nordisk Fonden udnævner ny formand og ny CEO",
+          "publisher": "Novo Nordisk Fonden",
+          "url": "https://novonordiskfonden.dk/nyheder/novo-nordisk-fonden-udnaevner-ny-formand-og-ny-ceo",
+          "publishedAt": "2026-12-11T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Ny CEO i Lundbeckfonden",
+          "publisher": "Lundbeckfonden",
+          "url": "https://lundbeckfonden.com/nyheder/karsten-munk-knudsen-ny-ceo",
+          "publishedAt": "2026-11-25T09:35:25Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-selskabsskat-20270101",
+      "eventKey": "selskabsskat-saenkes-2027",
+      "materialFacts": [
+        "Selskabsskatten falder fra i dag med 0,5 procentpoint som led i en skatteaftale mellem regeringen og Dansk Folkeparti",
+        "Yderligere fald følger i 2028 og 2029, så satsen når 19 pct. – første sænkning i ti år"
+      ],
+      "section": "Dansk erhvervsliv",
+      "headline": "Historisk, at selskabsskatten sænkes for første gang i 10 år",
+      "primarySourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/november/skatteaftale-vakker-begejstring-hos-dansk-erhverv-historisk-at-selskabsskatten-nu-sankes/",
+      "subheadline": "Fra i dag falder selskabsskatten som første skridt i en ny skatteaftale mellem regeringen og Dansk Folkeparti",
+      "body": [
+        "Selskabsskatten falder fra i dag med 0,5 procentpoint som første skridt i en aftale mellem regeringen og Dansk Folkeparti. Endnu et fald på 2 procentpoint følger i 2028, så satsen når 19 pct. fra 2029 – den første sænkning i ti år.",
+        "Samme aftale udfaser mellemskatten frem mod 2029 og fjerner toptopskatten fra 2028. Til gengæld forsvinder et fradrag for forsknings- og udviklingsudgifter, hvilket Dansk Erhvervs direktør Brian Mikkelsen kalder 'uforståeligt og kritisabelt'."
+      ],
+      "whyItMatters": "Et fald i selskabsskatten efter ti års stilstand ændrer konkurrencevilkårene for dansk erhvervsliv direkte og kan afgøre, om udenlandske investeringer vælger Danmark frem for nabolandene.",
+      "analysis": "At lempelsen finansieres ved at fjerne et R&D-fradrag, viser, at regeringen prioriterer den brede sats over målrettede incitamenter – en afvejning, der rammer forskningstunge virksomheder hårdere end andre.",
+      "image": {
+        "url": "https://danskerhverv.imgix.net/contentassets/4071a7b0caa94a38aab42320bea36830/bmk-skatteaftale-V3IyZ1RudHVTNkZDN1U2TnZja0dDQm00My9jPQ.jpg",
+        "credit": "Kilde: Dansk Erhverv",
+        "alt": "Brian Mikkelsen, administrerende direktør i Dansk Erhverv, som kalder skatteaftalen historisk.",
+        "sourceUrl": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/november/skatteaftale-vakker-begejstring-hos-dansk-erhverv-historisk-at-selskabsskatten-nu-sankes/"
+      },
+      "topics": [
+        "dansk-erhvervsliv",
+        "skattepolitik",
+        "business-conditions"
+      ],
+      "entities": [
+        "Dansk Erhverv",
+        "Brian Mikkelsen",
+        "Danmarks regering",
+        "Dansk Folkeparti"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 78,
+        "decisionValue": 58,
+        "novelty": 48,
+        "sourceQuality": 85,
+        "personalRelevance": 75,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Selskabsskatten falder fra i dag med 0,5 procentpoint som led i en aftale mellem regeringen og Dansk Folkeparti, med yderligere fald til 19 pct. fra 2029 – den første sænkning i ti år",
+          "sourceUrls": [
+            "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/november/skatteaftale-vakker-begejstring-hos-dansk-erhverv-historisk-at-selskabsskatten-nu-sankes/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Historisk, at selskabsskatten sænkes for første gang i 10 år",
+          "publisher": "Dansk Erhverv",
+          "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/november/skatteaftale-vakker-begejstring-hos-dansk-erhverv-historisk-at-selskabsskatten-nu-sankes/",
+          "publishedAt": "2026-11-12T10:35:52Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-eu-us-trade-20270101",
+      "eventKey": "eu-us-trade-battles-2027",
+      "materialFacts": [
+        "Ca. 24 pct. af EU's stål- og aluminiumsderivater ligger stadig over Turnberry-aftalens 15 pct.-loft, svarende til ca. 22 mia. euro i eksport",
+        "MATCH Act i den amerikanske kongres vil begrænse ASML's salg af chipudstyr til Kina"
+      ],
+      "section": "EU-US handel",
+      "headline": "Five trade battles that will define EU-US relations in 2027",
+      "primarySourceUrl": "https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027",
+      "subheadline": "Stål, chips, vin og medicinpriser er de uafklarede stridspunkter, der afgør temperaturen mellem Bruxelles og Washington i det nye år",
+      "body": [
+        "Selvom Turnberry-aftalen satte et loft på 15 pct. i gensidig told, ligger ca. 24 pct. af EU's stål- og aluminiumsderivater stadig over loftet – ca. 22 mia. euro i eksport. MATCH Act i den amerikanske kongres vil desuden begrænse ASML's salg af chipudstyr til Kina, hvor selskabet henter ca. 20 pct. af sit salg.",
+        "Vin og spiritus blev holdt uden for Turnberry-lempelserne, og Trump har truet med 100 pct. told på fransk vin i en strid om digitale tjenesteafgifter. Washington presser samtidig EU for lavere medicinpriser efter amerikansk model."
+      ],
+      "whyItMatters": "Disse stridspunkter rammer de sektorer – stål, teknologi, landbrug og medicin – hvor dansk erhvervsliv har mest at tabe, og ingen er afklaret ved årsskiftet.",
+      "analysis": "Mønsteret går igen: en aftale på papiret, som i praksis lader samhandlen stå uafklaret – en usikkerhed, virksomheder må indregne i 2027-budgetterne, uanset hvad forhandlerne når frem til.",
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/03/89/58/1200x675_cmsv2_a636e834-c140-5446-a03b-ecc47c1e3fc5-10038958.jpg",
+        "credit": "Kilde: Euronews",
+        "alt": "Arkivfoto af Donald Trump, hvis handelspolitik sætter dagsordenen for flere uafklarede EU-USA-stridspunkter i 2027.",
+        "sourceUrl": "https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027"
+      },
+      "topics": [
+        "eu-us-handel",
+        "toldpolitik",
+        "eu-konkurrenceevne"
+      ],
+      "entities": [
+        "Europa-Kommissionen",
+        "USTR",
+        "ASML",
+        "Maroš Šefčovič"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 62,
+        "novelty": 58,
+        "sourceQuality": 75,
+        "personalRelevance": 85,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Omkring 24 pct. af EU's stål- og aluminiumsderivater ligger stadig over Turnberry-aftalens 15 pct.-loft, svarende til ca. 22 mia. euro i eksport; MATCH Act vil begrænse ASML's salg af chipudstyr til Kina",
+          "sourceUrls": [
+            "https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Five trade battles that will define EU-US relations in 2027",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/five-trade-battles-that-will-define-eu-us-relations-in-2027",
+          "publishedAt": "2026-12-31T06:02:49Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-sudan-etiopien-20270101",
+      "eventKey": "sudan-ethiopia-border-escalation-2026-12",
+      "materialFacts": [
+        "IOM melder om 3.550 nyfordrevne på 48 timer fra Gadarif; ca. 8.300 fordrevne i alt siden 5. december",
+        "Sudans sikkerhedsråd har formelt erklæret Etiopien en 'aggressorstat' efter kampe ved grænsebyen Gallabat"
+      ],
+      "section": "Udenrigspolitik",
+      "headline": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+      "primarySourceUrl": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+      "subheadline": "Sudans sikkerhedsråd har formelt kaldt Etiopien en 'aggressorstat', efter kampe ved grænsebyen Gallabat har sendt tusindvis på flugt",
+      "body": [
+        "FN's migrationsorganisation IOM melder om 3.550 nyfordrevne på 48 timer i Gadarif-delstaten – i alt ca. 8.300 fordrevne fra Basunda-området siden 5. december. Kampe mellem Sudans hær og RSF-militsen ved grænsebyen Gallabat har lukket grænseovergangen.",
+        "Sudans sikkerhedsråd har formelt erklæret Etiopien en 'aggressorstat' og beskylder landet for at bakke RSF militært. Etiopien afviser direkte støtte, men henfører gruppens tilstedeværelse til porøse grænser. FN's generalsekretær advarer om 'ødelæggende konsekvenser for civile', hvis konflikten bliver mellemstatslig."
+      ],
+      "whyItMatters": "To års borgerkrig i Sudan risikerer at blive til en konflikt mellem stater, der kan true stabiliteten i regionen.",
+      "analysis": "At Sudan officielt bruger ordet 'aggressorstat', er en eskalering: det flytter konflikten fra en intern magtkamp til en mellemstatslig anklage, som er sværere at deeskalere ad diplomatisk vej.",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e6e4b12fa-1798205003.jpg?resize=1920%2C1440",
+        "credit": "Foto: AFP/Al Jazeera",
+        "alt": "Soldater fra den sudanesiske hær ved grænseområdet, hvor kampe med RSF-militsen har sendt tusindvis på flugt.",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+      },
+      "topics": [
+        "geopolitik",
+        "afrika",
+        "udenrigspolitik"
+      ],
+      "entities": [
+        "Sudan",
+        "Etiopien",
+        "RSF",
+        "FN"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 75,
+        "decisionValue": 30,
+        "novelty": 65,
+        "sourceQuality": 75,
+        "personalRelevance": 15,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "IOM melder om 3.550 nyfordrevne på 48 timer fra Gadarif; Sudans sikkerhedsråd har formelt erklæret Etiopien en 'aggressorstat' efter kampe ved Gallabat; Etiopien benægter direkte støtte",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+          "publishedAt": "2026-12-29T02:11:39Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-odense-krudtkrig-20270101",
+      "eventKey": "krudtkrig-odense-nytaarsaften-2026",
+      "materialFacts": [
+        "Flere hundrede deltog i en fyrværkerikrig i Odense natten til nytårsdag; otte anholdt for over 20 forhold",
+        "Statsminister Mette Frederiksen reagerede; borgmesteren foreslår forbud mod fyrværkeri før kl. 15"
+      ],
+      "section": "Danmark",
+      "headline": "Flere hundrede tog del i voldsom 'krudtkrig' i nat – otte personer anholdt",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/flere-hundrede-tog-del-i-voldsom-krudtkrig-i-nat-otte-personer-anholdt",
+      "subheadline": "Statsminister Mette Frederiksen kalder optøjerne i Odense nytårsnat 'grænseoverskridende og skræmmende', mens borgmesteren vil forbyde fyrværkeri før kl. 15",
+      "body": [
+        "Flere hundrede mennesker deltog i en fyrværkerikrig i centrale Odense natten til nytårsdag. Otte personer blev anholdt for over 20 forhold, heriblandt vold mod polititjenestemænd; vagtchefen oplyser, at raketter blev affyret vandret ind i folkemængden.",
+        "Statsminister Mette Frederiksen skrev, at opførslen i Odense var 'grænseoverskridende rædselsfuld', mens borgmester Peter Rahbæk Juel – der kalder det en nærmest årlig tradition – ønsker fyrværkeriforbud frem til kl. 15 den 31. december."
+      ],
+      "whyItMatters": "Når en statsminister kommenterer en lokal nytårsepisode, og en borgmester samme dag foreslår konkret lovgivning, er sagen rykket fra ordensproblem til politisk dagsorden.",
+      "analysis": "Forslaget om et tidsbegrænset forbud peger på den egentlige uenighed: om problemet er fyrværkeriet som sådan, eller den ukontrollerede brug af det i folkemængder – et skel, der afgør, om løsningen bliver et forbud eller bedre håndhævelse.",
+      "image": {
+        "url": "https://asset.dr.dk/imagemanager/magic?server=api.dr.dk&file=%2Fodacache%2Fapi%2FPublication%2FImage%2Furn%3Adr%3Aod3%3Aclippublication%3A6b3600d943c2af0001563394%3FimageId%3D28e35949-4453-45a0-b410-2f85184daa89&im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Politibil i det centrale Odense natten til nytårsdag, hvor flere hundrede deltog i en fyrværkerikrig.",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/flere-hundrede-tog-del-i-voldsom-krudtkrig-i-nat-otte-personer-anholdt"
+      },
+      "topics": [
+        "danmark",
+        "kriminalitet",
+        "fyrvaerkeri"
+      ],
+      "entities": [
+        "Odense",
+        "Mette Frederiksen",
+        "Peter Rahbæk Juel"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 35,
+        "novelty": 55,
+        "sourceQuality": 85,
+        "personalRelevance": 25,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Flere hundrede deltog i en fyrværkerikrig i Odense natten til nytårsdag; otte anholdt for over 20 forhold; statsminister Mette Frederiksen skrev, at opførslen var 'grænseoverskridende rædselsfuld', og borgmester Peter Rahbæk Juel ønsker et fyrværkeriforbud frem til kl. 15 den 31. december",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/flere-hundrede-tog-del-i-voldsom-krudtkrig-i-nat-otte-personer-anholdt",
+            "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Flere hundrede tog del i voldsom 'krudtkrig' i nat – otte personer anholdt",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/flere-hundrede-tog-del-i-voldsom-krudtkrig-i-nat-otte-personer-anholdt",
+          "publishedAt": "2026-12-31T06:23:29Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense",
+          "publishedAt": "2026-12-31T17:10:20Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-dk-sundhed-succes-20270101",
+      "eventKey": "dk-public-health-success-story-2026-12",
+      "materialFacts": [
+        "Danske mænds middellevetid er for første gang kommet over 80 år",
+        "Dagligrygning halveret til 10,5 pct. på 15 år; overdrevent alkoholforbrug faldet fra 24,6 pct. til 14,4 pct. siden 2010"
+      ],
+      "section": "Danmark",
+      "headline": "Professor peger på overset succeshistorie: - Vi har aldrig haft det så godt",
+      "primarySourceUrl": "https://nyheder.tv2.dk/samfund/2026-12-22-professor-peger-paa-overset-succeshistorie-vi-har-aldrig-haft-det-saa-godt",
+      "subheadline": "SDU-professor Kaare Christensen: Danskernes middellevetid, rygevaner og tandsundhed er alle markant forbedret over de seneste 15 år",
+      "body": [
+        "Aldringsforsker, professor Kaare Christensen fra SDU, peger på, at danske mænds middellevetid for første gang er kommet over 80 år. Dagligrygning er halveret til 10,5 pct. over 15 år, og andelen med et overdrevent alkoholforbrug er faldet fra 24,6 pct. i 2010 til 14,4 pct. i 2026.",
+        "Tandsundheden er forbedret tilsvarende: 87 pct. af voksne havde i 2025 mindst 20 egne tænder, mod 66 pct. i 1987. Omkring 51,5 pct. af danskerne lever nu op til WHO's anbefalinger for fysisk aktivitet, med særlig fremgang i styrketræning."
+      ],
+      "whyItMatters": "Fremskridtene er reelle og målbare på tværs af fire uafhængige statistikker – ikke en stemning, men en dokumenteret ændring i danskernes sundhedsadfærd over en generation.",
+      "analysis": "At historien er overset, siger noget om, hvad der tæller som nyhed: en langsom, positiv udvikling over 15 år konkurrerer dårligt med ét dramatisk tal, selvom den samlede effekt for folkesundheden er større.",
+      "image": {
+        "url": "https://cdn-free.tv2i.dk/e/d/i/editorial/8/3/2/83244352-48de-4944-b704-eef35dc69ced?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCwyOTYsNzIwMiw0MDU2&s=7c241301590a3dad318f67f258c23970",
+        "credit": "Kilde: TV 2",
+        "alt": "Arkivfoto: Morgenløb i en dansk storby – flere danskere lever i dag op til WHO's anbefalinger for fysisk aktivitet.",
+        "sourceUrl": "https://nyheder.tv2.dk/samfund/2026-12-22-professor-peger-paa-overset-succeshistorie-vi-har-aldrig-haft-det-saa-godt"
+      },
+      "topics": [
+        "danmark",
+        "sundhed",
+        "konstruktiv-journalistik"
+      ],
+      "entities": [
+        "Kaare Christensen",
+        "SDU"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 20,
+        "novelty": 48,
+        "sourceQuality": 78,
+        "personalRelevance": 30,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Professor Kaare Christensen (SDU): Danske mænds middellevetid er for første gang over 80 år; dagligrygning halveret til 10,5 pct.; overdrevent alkoholforbrug faldet fra 24,6 pct. til 14,4 pct. siden 2010",
+          "sourceUrls": [
+            "https://nyheder.tv2.dk/samfund/2026-12-22-professor-peger-paa-overset-succeshistorie-vi-har-aldrig-haft-det-saa-godt"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Professor peger på overset succeshistorie: - Vi har aldrig haft det så godt",
+          "publisher": "TV 2",
+          "url": "https://nyheder.tv2.dk/samfund/2026-12-22-professor-peger-paa-overset-succeshistorie-vi-har-aldrig-haft-det-saa-godt",
+          "publishedAt": "2026-12-30T15:36:46Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-groenland-selvmord-20270101",
+      "eventKey": "selvmord-groenland-stiger-2026",
+      "materialFacts": [
+        "50 personer tog deres eget liv i Grønland i 2025 – det højeste tal siden 2018",
+        "Stigningen er koncentreret blandt mænd på 15-24 år i yderdistrikterne"
+      ],
+      "section": "Danmark",
+      "headline": "Antallet af selvmord i Grønland stiger trods strategi",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/groenland/antallet-af-selvmord-i-groenland-stiger-trods-strategi",
+      "subheadline": "50 personer tog deres eget liv i Grønland i 2025 – det højeste tal siden 2018 – og stigningen rammer især unge mænd i yderdistrikterne",
+      "body": [
+        "50 personer tog deres eget liv i Grønland i 2025, det højeste tal siden 2018, mod 47 i 2024 og 39 i 2023. Flest selvmord er der blandt unge mænd på 15-24 år, og yderdistrikter som Qeqertarsuaq og Kangaatsiaq ligger langt over niveauet i Nuuk.",
+        "Minister Mariane Paviasen Jensen vil styrke det forebyggende program Paarisa yderligere. En forsker peger på alkohol som den udløsende faktor i langt de fleste selvmord i Grønland."
+      ],
+      "whyItMatters": "Tallet stiger på trods af en eksisterende national strategi, hvilket rejser spørgsmålet, om indsatsen når de grupper og områder, hvor problemet faktisk vokser.",
+      "analysis": "At stigningen er geografisk og aldersmæssigt koncentreret, peger på, at en ensartet national strategi ikke nødvendigvis er det rigtige svar – en målrettet indsats i yderdistrikterne kan kræve andre redskaber end en Nuuk-baseret strategi.",
+      "image": {
+        "url": "https://asset.dr.dk/drdk/umbraco-images/j4afrbu0/20260907-162158-l.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "credit": "Kilde: DR",
+        "alt": "Arkivfoto: Indlandsis og fjeldlandskab i Grønland, hvor selvmordsraten nu er højere end i 2023 og 2024.",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/groenland/antallet-af-selvmord-i-groenland-stiger-trods-strategi"
+      },
+      "topics": [
+        "danmark",
+        "groenland",
+        "sundhed"
+      ],
+      "entities": [
+        "Grønland",
+        "Mariane Paviasen Jensen",
+        "Paarisa"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 25,
+        "novelty": 42,
+        "sourceQuality": 80,
+        "personalRelevance": 10,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "50 personer tog deres eget liv i Grønland i 2025 – det højeste tal siden 2018 (mod 47 i 2024 og 39 i 2023); flest selvmord er der blandt unge mænd på 15-24 år",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/groenland/antallet-af-selvmord-i-groenland-stiger-trods-strategi"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Antallet af selvmord i Grønland stiger trods strategi",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/groenland/antallet-af-selvmord-i-groenland-stiger-trods-strategi",
+          "publishedAt": "2026-12-31T06:34:43Z",
+          "kind": "reporting"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "Kong Frederik holder nytårstale",
+      "headline": "Kong Frederik holder nytårstale",
+      "url": "https://www.dr.dk/nyheder/indland/kong-frederik-holder-nytaarstale-foelg-med-her",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-31T16:10:05Z",
+      "summary": "Kongen holdt sin tredje nytårstale og takkede i den forsvaret og sosu'erne samt gav anerkendelse til dem, der har gjort en forskel for Grønland og Kongeriget i år. Han fremhævede også den danske films Guldløve-sejr i Venedig som noget at være stolt af."
+    },
+    {
+      "text": "Myndigheder tester for ebola efter dødsfald i Danmark",
+      "headline": "Myndigheder tester for ebola efter dødsfald i Danmark",
+      "url": "https://www.dr.dk/nyheder/indland/myndigheder-tester-ebola-efter-doedsfald-i-danmark",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-31T17:41:00Z",
+      "summary": "En person, der for nylig havde opholdt sig i Uganda, er død i Danmark; myndighederne sporer nære kontakter, og Statens Serum Institut kalder risikoen meget lav. Intet ebola-tilfælde er tidligere bekræftet i Danmark, og testsvar ventedes inden for et døgn."
+    },
+    {
+      "text": "Ny certificeringsordning træder i kraft den 1. januar 2027",
+      "headline": "Ny certificeringsordning træder i kraft den 1. januar 2027",
+      "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/december/ny-certificeringsordning-trader-i-kraft-den-1.-januar-2027",
+      "publisher": "Dansk Erhverv",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-03T15:34:46Z",
+      "summary": "Fra i dag kan certificerede virksomheder med en relevant overenskomst rekruttere medarbejdere fra 16 navngivne ikke-EU-lande til en mindsteløn på 322.000 kr./år via SIRI."
+    },
+    {
+      "text": "China weighs rare earth export curbs that could disrupt global chip supply",
+      "headline": "China weighs rare earth export curbs that could disrupt global chip supply",
+      "url": "https://en.cryptonomist.ch/2026/12/23/china-rare-earth-export/",
+      "publisher": "Cryptonomist",
+      "section": "EU-US handel",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "summary": "Den amerikanske kongres vedtog 21. december en eksportkontrolpakke inkl. MATCH Act mod ASML's Kina-salg; Kina leverer 91 pct. af verdens raffinerede sjældne jordarter til magneter. Våbenhvilen om sjældne jordarter udløber 10. januar 2027."
+    },
+    {
+      "text": "Crypto Transitions",
+      "headline": "Crypto Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "publisher": "NIST",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "summary": "NIST har markeret al elliptisk-kurve-kryptografi under 384 bit, inkl. P-256 og Ed25519, som 'deprecated'. Metoderne må ikke bruges til nye signaturer fra 31. december 2027."
+    },
+    {
+      "text": "South Korea bets $7bn on AI joint venture to rival Anthropic",
+      "headline": "South Korea bets $7bn on AI joint venture to rival Anthropic",
+      "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202612300014",
+      "publisher": "KED Global",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "summary": "Sydkorea godkender et statsstøttet AI-selskab til ca. 7 mia. dollar (9.000 mia. won), hvor statens andel holdes under 30 pct."
+    },
+    {
+      "text": "River-1-Base",
+      "headline": "River-1-Base",
+      "url": "https://river.ai/river-1-base",
+      "publisher": "River AI",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "summary": "Et fire-personers team har på ca. 60 dage bygget en åben AI-model på 2,66 billioner parametre, trænet på 2.304 Nvidia GB300-GPU'er, og udgivet den under en åben licens."
+    },
+    {
+      "text": "Overblik: Dét skal stjernerne køre",
+      "headline": "Overblik: Dét skal stjernerne køre",
+      "url": "https://sport.tv2.dk/cykling/2026-12-27-overblik-det-skal-stjernerne-koere",
+      "publisher": "TV 2 Sport",
+      "section": "Sport",
+      "publishedAt": "2026-12-28T21:37:55Z",
+      "summary": "Jonas Vingegaard åbner 2027-sæsonen ved Tirreno-Adriatico frem mod Tour de France; Mads Pedersen åbner ved Étoile de Bessèges og kører begge grand tours samt Danmark Rundt."
+    },
+    {
+      "text": "Den første måned af 2027 har fokus på Arabien",
+      "headline": "Den første måned af 2027 har fokus på Arabien",
+      "url": "https://www.golfbladet.com/den-foerste-maaned-af-2027-har-fokus-paa-arabien/",
+      "publisher": "Golfbladet",
+      "section": "Sport",
+      "publishedAt": "2026-12-30T13:19:30Z",
+      "summary": "Golfsæsonen 2027 indledes med Mellemøsten-turneringer i januar, heriblandt Team Cup i Abu Dhabi med danskerne Jacob Skov Olesen og Nicolai Højgaard på Continental Europe-holdet."
+    },
+    {
+      "text": "Brand raserede 33 hjem nytårsaften: 'Hvis det sker igen, mister vi alt'",
+      "headline": "Brand raserede 33 hjem nytårsaften: 'Hvis det sker igen, mister vi alt'",
+      "url": "https://www.dr.dk/nyheder/indland/brand-raserede-33-hjem-nytaarsaften-hvis-det-sker-igen-mister-vi-alt",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-31T12:01:00Z",
+      "summary": "En brand på Platanvej i Esbjerg nytårsaften ødelagde eller beskadigede 33 lejligheder, formentlig antændt af fyrværkeri på en altan. Ingen kom til skade."
+    },
+    {
+      "text": "870 krysantemumbomber beslaglagt",
+      "headline": "870 krysantemumbomber beslaglagt",
+      "url": "https://www.dr.dk/nyheder/seneste/870-krysantemumbomber-beslaglagt",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-31T11:14:00Z",
+      "summary": "Politiet har beslaglagt 870 ulovlige 'krysantemumbomber' med over 26 kg sprængstof ved den dansk-tyske grænse som led i en efterårslang aktion."
+    },
+    {
+      "text": "Store shows erstatter privat fyrværkeri flere steder i landet",
+      "headline": "Store shows erstatter privat fyrværkeri flere steder i landet",
+      "url": "https://www.dr.dk/nyheder/indland/store-shows-erstatter-privat-fyrvaerkeri-flere-steder-i-landet",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-31T11:32:00Z",
+      "summary": "Flere byer, heriblandt Sæby, Randers og Vejle, erstattede privat nytårsfyrværkeri med crowdfundede, fælles shows – et sikrere og mere fælles alternativ, siger arrangørerne."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-matthew-wong-interiors",
+      "mode": "experience",
+      "kind": "udstilling",
+      "status": "upcoming",
+      "title": "Matthew Wong – Interiors",
+      "creator": "Matthew Wong",
+      "provider": "Louisiana Museum of Modern Art",
+      "url": "https://louisiana.dk/en/exhibition/matthew-wong/",
+      "availability": "Åbner 15. januar 2027 i Humlebæk, vises til 9. maj 2027",
+      "commitment": "1-2 timer",
+      "description": "Retrospektiv med over 30 sjældent viste malerier af den selvlærte kinesisk-canadiske maler Matthew Wong (1984-2019), der gør private rum til billeder på erindring og indre liv.",
+      "rationale": "En ren modvægt til nytårets nyhedsstrøm: ingen dagsorden, intet quartalsregnskab, bare et enkelt kunstnerskab betragtet i ro. Udstillingen kommer til Humlebæk efter sin Venedig-premiere og er let tilgængelig.",
+      "topics": [
+        "kunst",
+        "kultur",
+        "serendipitet"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://louisiana.dk/wp-content/uploads/2026/08/40123_full-huge_jpg-1.jpg",
+        "credit": "Foto: Matthew Wong, Vertigo, 2019, olie på lærred. © Matthew Wong Foundation / ARS / New York / VISDA",
+        "alt": "Maleriet 'Vertigo' (2019) af Matthew Wong, der indgår i Louisianas retrospektiv 'Interiors'.",
+        "sourceUrl": "https://louisiana.dk/en/exhibition/matthew-wong/"
+      }
+    },
+    {
+      "id": "rec-ashmore-em-outlook-2027",
+      "mode": "read",
+      "kind": "rapport",
+      "status": "available",
+      "title": "2027 Outlook for Emerging Markets: Waiting for the Pivot(s)",
+      "creator": "Ashmore Group",
+      "provider": "Ashmore Group",
+      "url": "https://www.ashmoregroup.com/en-gb/insights/2027-outlook-emerging-markets-waiting-pivots",
+      "availability": "Frit tilgængelig online",
+      "commitment": "20 minutter",
+      "description": "Scenarievægtet analyse af, hvordan energipriser og AI-investeringer afgør vækstmarkedernes afkast i 2027, med et 60 pct. basisscenarie til fordel for aktier i vækstmarkeder.",
+      "rationale": "Direkte i forlængelse af de markeder, du selv har bygget DI's tilstedeværelse i – Kina, Indien, Brasilien – og en konkret ramme for, hvilke af dem der reelt bevæger sig i 2027 frem for blot at blive nævnt i festtaler.",
+      "topics": [
+        "vaekstmarkeder",
+        "makro",
+        "investeringer"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-year-in-cheer-2026",
+      "mode": "read",
+      "kind": "artikel",
+      "status": "new",
+      "title": "The Year in Cheer",
+      "creator": "Reasons to be Cheerful",
+      "provider": "Reasons to be Cheerful",
+      "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
+      "availability": "Frit tilgængelig online",
+      "commitment": "15-20 minutter",
+      "description": "105 kildebelagte eksempler på målbar global fremgang i 2026 – fra læsekampagner i Usbekistan til byøkologiske projekter i Seoul.",
+      "rationale": "Samme disciplin som denne brief forsøger at praktisere hver dag: konstruktiv journalistik taget lige så alvorligt som de dårlige nyheder, med kilder for hvert enkelt punkt snarere end en stemningsfyldt årsoversigt.",
+      "topics": [
+        "konstruktiv-journalistik",
+        "globalt"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-cosmos-zollman-effect",
+      "mode": "read",
+      "kind": "essay",
+      "status": "new",
+      "title": "The Commons, the Pin Factory, and the Zollman Effect",
+      "creator": "Cosmos Institute",
+      "provider": "Cosmos Institute",
+      "url": "https://blog.cosmos-institute.org/p/the-commons-the-pin-factory-and-the",
+      "availability": "Frit tilgængelig online",
+      "commitment": "10 minutter",
+      "description": "Essay om, hvorvidt klynger af AI-agenter genskaber Adam Smiths arbejdsdeling eller i stedet konvergerer mod fælles fejlagtige antagelser – den såkaldte Zollman-effekt.",
+      "rationale": "Uden for den vante dagsorden, men præcis den type grundlagsspørgsmål, der bliver relevant i takt med, at flere virksomheder sætter AI-agenter til at samarbejde uden et menneske i loopet.",
+      "topics": [
+        "ai",
+        "serendipitet"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 78,
+    "freshness": 70,
+    "novelty": 62,
+    "perspectiveBalance": 80
+  }
+}
